@@ -11,6 +11,8 @@
 <meta property="og:description" content="طالب نظم معلومات حاسوبية · جامعة إقليم سبأ · مأرب، اليمن">
 <meta property="og:url" content="https://jihad-cis.github.io/jihad/">
 <meta property="og:image" content="https://jihad-cis.github.io/jihad/assets/jihad.jpg.jpeg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23d6b36a' font-family='serif' font-weight='700'%3EJ%3C/text%3E%3C/svg%3E">
+<script>try{if(localStorage.getItem('jw8_th')==='light')document.documentElement.setAttribute('data-th','light')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
@@ -18,36 +20,45 @@
 {"@context":"https://schema.org","@type":"Person","name":"Jihad Al-Wosabi","alternateName":"جهاد الوصابي","url":"https://jihad-cis.github.io/jihad/","email":"mailto:jihad7840296682005@gmail.com","telephone":"+967784029668","affiliation":{"@type":"CollegeOrUniversity","name":"Sheba Region University","url":"https://www.usr.edu.ye/"}}
 </script>
 <style>
-:root{--ink:#0a0a0b;--gold:#d6b36a;--gold2:#f2deaa;--card:rgba(20,20,23,.55);--line:rgba(214,179,106,.22);--tx:#f3efe6;--mut:#a39d8f;--r:22px}
+:root{--ink:#0a0a0b;--gold:#d6b36a;--gold2:#f2deaa;--gold3:#a8832f;--card:rgba(20,20,23,.55);--line:rgba(214,179,106,.22);--tx:#f3efe6;--mut:#a39d8f;--r:22px;--btx:#1a1405;--navbg:rgba(15,15,18,.72);--panel:rgba(14,14,17,.97);--bub:#1b1b20;--inp:rgba(0,0,0,.35);--ao:.28}
+html[data-th=light]{--ink:#f6f1e6;--gold:#a67c1f;--gold2:#6f5014;--gold3:#7d5c14;--card:rgba(255,255,255,.72);--line:rgba(140,104,28,.28);--tx:#1c170b;--mut:#6a6250;--btx:#fff;--navbg:rgba(255,252,245,.82);--panel:rgba(255,252,246,.98);--bub:#f1eadb;--inp:rgba(255,255,255,.85);--ao:.16}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--tx);font-family:'Cairo','Inter',system-ui,sans-serif;min-height:100vh;overflow-x:hidden;line-height:1.7}
+body{background:var(--ink);color:var(--tx);font-family:'Cairo','Inter',system-ui,sans-serif;min-height:100vh;overflow-x:hidden;line-height:1.7;transition:background .4s,color .4s}
 html[lang=en] body{font-family:'Inter','Cairo',system-ui,sans-serif}
 h1,h2,h3{line-height:1.3}
 html[lang=ar] h1{line-height:1.4}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
-.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden}
-.aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.28;animation:drift 22s ease-in-out infinite alternate}
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden}
+.aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:var(--ao);animation:drift 22s ease-in-out infinite alternate}
 .aurora i:nth-child(1){background:#d6b36a;top:-20vmax;left:-15vmax}
 .aurora i:nth-child(2){background:#5a3f10;bottom:-25vmax;right:-15vmax;animation-delay:-8s}
-.aurora i:nth-child(3){background:#2a2f4a;top:30%;left:40%;opacity:.2;animation-delay:-14s}
+.aurora i:nth-child(3){background:#2a2f4a;top:30%;left:40%;opacity:calc(var(--ao)*.7);animation-delay:-14s}
+#glow{position:fixed;top:0;left:0;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(214,179,106,.11),transparent 65%);pointer-events:none;z-index:-1}
+#sp{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
 @keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
 @keyframes shine{to{background-position:200% center}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes bob{50%{transform:translateY(-6px)}}
 @keyframes pop{0%{transform:scale(.94)}50%{transform:scale(1.06) translateY(-8px)}100%{transform:scale(1)}}
-@keyframes fill{to{width:100%}}
 @keyframes inv{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes mq{to{transform:translateX(-50%)}}
+@keyframes sh{to{background-position:-200% 0}}
+@keyframes up{from{transform:translateY(110%)}}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}}
+@keyframes draw{from{stroke-dashoffset:603}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes glw{to{opacity:.55;transform:scale(1.08)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(214,179,106,.5)}100%{box-shadow:0 0 0 14px rgba(214,179,106,0)}}
 .gt{background:linear-gradient(110deg,var(--gold),var(--gold2),var(--gold));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:2px;align-items:center;padding:5px;background:rgba(15,15,18,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;max-width:calc(100vw - 16px);overflow-x:auto;scrollbar-width:none}
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:2px;align-items:center;padding:5px;background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;max-width:calc(100vw - 16px);overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav a,nav button{white-space:nowrap;padding:6px 13px;border-radius:999px;font-size:.88rem;background:none;border:0;color:var(--mut);transition:.25s}
 nav a:hover,nav button:hover{color:var(--tx)}
-nav a.act{background:linear-gradient(135deg,var(--gold),#a8832f);color:#1a1405;font-weight:700}
+nav a.act{background:linear-gradient(135deg,var(--gold),var(--gold3));color:var(--btx);font-weight:700}
 nav .lg{font-family:'Playfair Display',serif;font-weight:700;color:var(--gold);letter-spacing:1px}
-nav #lb{border:1px solid var(--line);color:var(--gold)}
+nav #lb,nav #tb,nav #sb{border:1px solid var(--line);color:var(--gold);padding:6px 11px;margin-inline-start:3px}
 main{max-width:1100px;margin:0 auto;padding:88px 18px 120px}
 .view{display:none}
 .view.on{display:block;animation:inv .5s}
@@ -61,21 +72,28 @@ main{max-width:1100px;margin:0 auto;padding:88px 18px 120px}
 .eye{letter-spacing:3px;font-size:.78rem;color:var(--gold);font-weight:700}
 html[lang=ar] .eye{letter-spacing:0;font-size:.9rem}
 h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:6px 0 10px}
-h2.t{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:18px}
+h2.t{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:8px}
+.lead{color:var(--mut);margin-bottom:20px;max-width:640px}
 .sub{font-size:1.15rem;margin-bottom:4px}
 .mut{color:var(--mut)}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:0;font-weight:700;background:linear-gradient(135deg,var(--gold),#a8832f);color:#1a1405;transition:.25s}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:0;font-weight:700;background:linear-gradient(135deg,var(--gold),var(--gold3));color:var(--btx);transition:.25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(214,179,106,.3)}
 .btn.gh{background:none;border:1px solid var(--line);color:var(--gold)}
 .ph{position:relative;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,rgba(214,179,106,.18),rgba(214,179,106,.04));color:var(--gold);font-size:1.6rem}
 .ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ph video{cursor:pointer;background:#000}
+.ph video{opacity:0;transition:opacity .6s;background:#000}
+.ph video.rdy{opacity:1}
+.ph video.r90{inset:auto;top:50%;left:50%;width:75%;height:133.34%;transform:translate(-50%,-50%) rotate(90deg)}
+.ph video.r270{inset:auto;top:50%;left:50%;width:75%;height:133.34%;transform:translate(-50%,-50%) rotate(270deg)}
+.ph video.r180{transform:rotate(180deg)}
 .ph.has>span,.ph.has>.pin{display:none}
+.ph.ld::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(214,179,106,.2) 50%,transparent 70%);background-size:200% 100%;animation:sh 1.4s linear infinite}
+.tc .ph.has,.gi.has,.pj .ph.has,.about .ph.has{cursor:zoom-in}
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:36px}
 .ptw{position:relative;display:grid;place-items:center}
 .pt{width:min(300px,80%);aspect-ratio:1;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 60px rgba(214,179,106,.25);font-family:'Playfair Display',serif;font-size:4rem}
-.fl{position:absolute;padding:6px 14px;border-radius:999px;background:rgba(15,15,18,.85);border:1px solid var(--line);font-size:.8rem;color:var(--gold2);animation:bob 4s ease-in-out infinite}
+.fl{position:absolute;padding:6px 14px;border-radius:999px;background:var(--navbg);border:1px solid var(--line);font-size:.8rem;color:var(--gold2);animation:bob 4s ease-in-out infinite}
 .f1{top:6%;inset-inline-start:2%}.f2{bottom:14%;inset-inline-end:0;animation-delay:-1.5s}.f3{bottom:2%;inset-inline-start:8%;animation-delay:-3s}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:18px 0}
 .st{text-align:center;padding:18px 8px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
@@ -99,10 +117,10 @@ details p{padding:0 20px 18px;color:var(--mut)}
 .tl .card{margin-bottom:14px;display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
 .tl h3{color:var(--gold2)}
 .bd{padding:3px 14px;border-radius:999px;font-size:.8rem;border:1px solid var(--line);color:var(--mut)}
-.bd.go{color:#1a1405;background:var(--gold);border-color:var(--gold);font-weight:700}
+.bd.go{color:var(--btx);background:var(--gold);border-color:var(--gold);font-weight:700}
 .cth{display:flex;align-items:center;gap:12px;margin:26px 0 14px}
 .cth h2{font-size:1.5rem}
-.cnt{padding:2px 14px;border-radius:999px;background:var(--gold);color:#1a1405;font-weight:700}
+.cnt{padding:2px 14px;border-radius:999px;background:var(--gold);color:var(--btx);font-weight:700}
 .tc{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);transition:.3s}
 .tc:hover{transform:translateY(-4px);border-color:var(--gold)}
 .tc .ph{aspect-ratio:4/3}
@@ -115,7 +133,7 @@ details p{padding:0 20px 18px;color:var(--mut)}
 .cl small{display:block;color:var(--mut)}
 .cl b{direction:ltr;unicode-bidi:plaintext}
 form.mf{display:grid;gap:10px;margin-top:6px}
-input,textarea{width:100%;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--tx);font:inherit}
+input,textarea{width:100%;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--inp);color:var(--tx);font:inherit}
 input:focus,textarea:focus{outline:1px solid var(--gold)}
 textarea{min-height:110px;resize:vertical}
 .note{font-size:.82rem;color:var(--mut)}
@@ -129,31 +147,72 @@ textarea{min-height:110px;resize:vertical}
 .dots a.act{background:var(--gold);transform:scale(1.4)}
 footer{text-align:center;padding:30px 16px 40px;color:var(--mut);font-size:.72rem;letter-spacing:1px;border-top:1px solid var(--line)}
 footer button{display:block;margin:12px auto 0;background:none;border:1px solid var(--line);padding:5px 16px;border-radius:999px;color:var(--gold);letter-spacing:0;font-size:.8rem}
+/* page transition */
+#wipe{position:fixed;inset:0;z-index:150;pointer-events:none;display:grid;grid-template-columns:repeat(5,1fr)}
+#wipe i{background:linear-gradient(180deg,#0a0a0b,#1c1509);border-inline:1px solid rgba(214,179,106,.14);transform:scaleY(0);transform-origin:bottom;transition:transform .38s cubic-bezier(.76,0,.24,1)}
+#wipe i:nth-child(2){transition-delay:.04s}#wipe i:nth-child(3){transition-delay:.08s}#wipe i:nth-child(4){transition-delay:.12s}#wipe i:nth-child(5){transition-delay:.16s}
+#wipe.in i{transform:scaleY(1)}
+#wipe.out i{transform-origin:top;transform:scaleY(0)}
+/* lightbox */
+#lbx{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:16px}
+#lbx.on{display:flex}
+#lbxC video,#lbxC img{max-width:94vw;max-height:88vh;border-radius:14px;display:block}
+#lbxX{position:absolute;top:14px;inset-inline-end:18px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;width:40px;height:40px;border-radius:50%;font-size:1.4rem}
 /* intro */
-#intro{position:fixed;inset:0;z-index:200;background:#050506;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;transition:opacity .7s,visibility .7s;overflow:hidden}
-#intro.off{opacity:0;visibility:hidden}
-#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+#intro{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;--gold:#d6b36a;--gold2:#f2deaa;--gold3:#a8832f;--tx:#f3efe6;--mut:#a39d8f;--line:rgba(214,179,106,.22);--btx:#1a1405;--inp:rgba(0,0,0,.35);color:var(--tx)}
+#intro.off{pointer-events:none}
+.curt{position:absolute;top:0;bottom:0;width:50.5%;background:#050506;transition:transform 1s cubic-bezier(.77,0,.18,1) .12s;z-index:0}
+.curt.l{left:0;border-right:1px solid rgba(214,179,106,.4)}
+.curt.r{right:0;border-left:1px solid rgba(214,179,106,.4)}
+#intro.off .curt.l{transform:translateX(-101%)}
+#intro.off .curt.r{transform:translateX(101%)}
+#icw{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;z-index:1;transition:opacity .45s,visibility .45s}
+#icw::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 45%,rgba(214,179,106,.17),transparent 70%);animation:glw 4s ease-in-out infinite alternate}
+#intro.off #icw{opacity:0;visibility:hidden}
+#icw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+#dust{position:absolute;inset:0;width:100%;height:100%}
 .ic{position:relative;z-index:1;max-width:460px;width:100%}
-.ring{width:190px;height:190px;border-radius:50%;margin:0 auto 22px;padding:5px;background:conic-gradient(var(--gold),#3a2a08,var(--gold2),#3a2a08,var(--gold));animation:spin 6s linear infinite}
-.ring .ph{width:100%;height:100%;border-radius:50%;background:#111;animation:spin 6s linear infinite reverse;font-family:'Playfair Display',serif;font-size:3.4rem}
-#intro h1{font-size:clamp(2rem,8vw,3rem)}
-#inName{text-align:center;margin:14px 0 6px}
-.bar{height:3px;background:rgba(255,255,255,.1);border-radius:3px;margin:20px 0 6px;overflow:hidden}
+.ringw{position:relative;width:190px;height:190px;margin:0 auto 24px}
+.ringw::after{content:'';position:absolute;inset:-12px;border-radius:50%;border:1px dashed rgba(214,179,106,.3);animation:spin 18s linear infinite}
+.rsv{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.rsv circle{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:603;stroke-dashoffset:0;filter:drop-shadow(0 0 6px rgba(214,179,106,.6))}
+.rp{position:absolute;inset:12px;border-radius:50%;background:#111;font-family:'Playfair Display',serif;font-size:3.4rem}
+.nm{overflow:hidden;padding:.15em 0;font-size:clamp(2rem,8vw,3rem);margin:6px 0 0}
+.rvi{display:inline-block}
+.hl{display:block;width:140px;height:1px;margin:8px auto 12px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.tg{color:var(--mut);letter-spacing:2px;font-size:.85rem;margin-bottom:20px}
+html[lang=ar] .tg{letter-spacing:0;font-size:.95rem}
+#intro.play .rsv circle{animation:draw 2s cubic-bezier(.6,0,.2,1) .2s both}
+#intro.play .rp{animation:fi 1s ease .5s both}
+#intro.play .ew{animation:fi .9s ease 1s both}
+#intro.play .rvi{animation:up 1s cubic-bezier(.2,.7,.1,1) 1.2s both}
+#intro.play .hl{animation:grow 1s ease 1.8s both}
+#intro.play .tg{animation:fi .9s ease 2.1s both}
+.stg{display:grid;justify-items:center;align-items:center;min-height:120px}
+.pg,#act{grid-area:1/1}
+.pg{display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s}
+.lc{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold);direction:ltr}
+.bar{width:220px;height:2px;background:rgba(255,255,255,.12);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
-.bar.run i{animation:fill 6.5s linear forwards}
-#inSkip{background:none;border:0;color:var(--mut);margin-top:8px;font-size:.85rem}
+#intro.ready .pg{opacity:0}
+#act{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .6s,transform .6s}
+#intro.ready #act{opacity:1;transform:none;pointer-events:auto}
+#inName{max-width:260px;text-align:center}
+#inEnter{animation:pulse 1.8s infinite}
+#inSkip{background:none;border:0;color:var(--mut);margin-top:6px;font-size:.85rem}
+#sndI{position:absolute;top:16px;inset-inline-end:16px;z-index:3;background:none;border:1px solid var(--line);border-radius:50%;width:38px;height:38px}
 /* Kai */
 #kai{position:fixed;left:12px;bottom:0;z-index:70;width:150px;display:flex;flex-direction:column;align-items:flex-start;pointer-events:none}
 #kai>*{pointer-events:auto}
-#kb{max-width:230px;background:rgba(15,15,18,.93);border:1px solid var(--gold);border-radius:16px 16px 16px 4px;padding:9px 13px;font-size:.86rem;margin-bottom:6px;opacity:0;transform:translateY(8px);transition:.35s;pointer-events:none}
+#kb{max-width:230px;background:var(--panel);border:1px solid var(--gold);border-radius:16px 16px 16px 4px;padding:9px 13px;font-size:.86rem;margin-bottom:6px;opacity:0;transform:translateY(8px);transition:.35s;pointer-events:none}
 #kb.on{opacity:1;transform:none}
 #kaiBtn{background:none;border:0;width:150px;height:235px;display:flex;align-items:flex-end;justify-content:center}
-#kaiImg{display:none;width:100%;height:100%;object-fit:contain;object-position:bottom;mix-blend-mode:lighten;animation:bob 3.4s ease-in-out infinite}
+#kaiImg{display:none;width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45));animation:bob 3.4s ease-in-out infinite}
 #kaiImg.pop{animation:pop .5s}
 #kai.img #kaiImg{display:block}
-.kfb{width:74px;height:74px;border-radius:50%;margin-bottom:18px;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,var(--gold2),var(--gold) 55%,#7a5a1a);color:#1a1405;font:700 2rem 'Playfair Display',serif;box-shadow:0 0 30px rgba(214,179,106,.4)}
+.kfb{width:74px;height:74px;border-radius:50%;margin-bottom:18px;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,var(--gold2),var(--gold) 55%,#7a5a1a);color:var(--btx);font:700 2rem 'Playfair Display',serif;box-shadow:0 0 30px rgba(214,179,106,.4)}
 #kai.img .kfb{display:none}
-#chat{position:fixed;left:172px;bottom:16px;width:350px;max-width:calc(100vw - 20px);z-index:80;background:rgba(14,14,17,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--gold);border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.65)}
+#chat{position:fixed;left:172px;bottom:16px;width:350px;max-width:calc(100vw - 20px);z-index:80;background:var(--panel);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--gold);border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
 #chat.on{display:flex}
 .chh{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .chh b{flex:1;color:var(--gold2);letter-spacing:1px}
@@ -161,14 +220,14 @@ footer button{display:block;margin:12px auto 0;background:none;border:1px solid 
 .chh button{background:none;border:0;font-size:1.2rem;color:var(--mut)}
 .cb{padding:12px;max-height:300px;min-height:140px;overflow:auto;display:flex;flex-direction:column;gap:8px}
 .m{padding:8px 12px;border-radius:14px;max-width:88%;font-size:.92rem;white-space:pre-line;word-break:break-word}
-.m.b{background:#1b1b20;border:1px solid var(--line);align-self:flex-start}
-.m.u{background:linear-gradient(135deg,var(--gold),#a8832f);color:#1a1405;align-self:flex-end}
+.m.b{background:var(--bub);border:1px solid var(--line);align-self:flex-start}
+.m.u{background:linear-gradient(135deg,var(--gold),var(--gold3));color:var(--btx);align-self:flex-end}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px}
 .chips button{padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--gold);font-size:.8rem}
 .chips button:hover{background:rgba(214,179,106,.12)}
 #cf{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
 #cf input{padding:9px 14px}
-#cf button{border:0;border-radius:50%;width:40px;flex:none;background:var(--gold);color:#1a1405;font-weight:700}
+#cf button{border:0;border-radius:50%;width:40px;flex:none;background:var(--gold);color:var(--btx);font-weight:700}
 .cnote{padding:0 14px 10px;font-size:.7rem;color:var(--mut)}
 @media(max-width:760px){
 .hero{grid-template-columns:1fr;padding:24px}
@@ -181,7 +240,7 @@ footer button{display:block;margin:12px auto 0;background:none;border:1px solid 
 body.chatopen #kai{display:none}
 }
 @media print{
-.aurora,nav,#kai,#chat,#intro,.pager,.dots,footer button{display:none!important}
+.aurora,#glow,#sp,#wipe,nav,#kai,#chat,#intro,#lbx,.pager,.dots,footer button{display:none!important}
 .view{display:block!important;animation:none;page-break-inside:avoid;margin-bottom:20px}
 body{background:#fff;color:#000}
 .card,.st,.tc,details,.cl{background:#fff!important;border:1px solid #bbb;color:#000;backdrop-filter:none}
@@ -189,22 +248,39 @@ body{background:#fff;color:#000}
 .rv{opacity:1!important;transform:none!important}
 details p{display:block}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bar i{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="aurora"><i></i><i></i><i></i></div>
+<div id="glow"></div>
+<div id="sp"></div>
+<div id="wipe"><i></i><i></i><i></i><i></i><i></i></div>
 
 <!-- INTRO -->
-<div id="intro">
- <div class="ic">
-  <div class="ring"><div class="ph" data-img="jihad" data-alt="Jihad"><span>J</span></div></div>
-  <p class="eye">WELCOME · أهلاً بك</p>
-  <h1 class="gt" data-ar="جهاد الوصابي" data-en="Jihad Al-Wosabi"></h1>
-  <input id="inName" maxlength="40" autocomplete="off" data-ph-ar="اسمك (اختياري)" data-ph-en="Your name (optional)">
-  <button class="btn" id="inEnter" type="button"><span data-ar="ادخل الموقع" data-en="Enter site"></span> ✦</button>
-  <div class="bar" id="bar"><i></i></div>
-  <button id="inSkip" type="button" data-ar="تخطي" data-en="Skip"></button>
+<div id="intro" class="play">
+ <i class="curt l"></i><i class="curt r"></i>
+ <div id="icw">
+  <canvas id="dust"></canvas>
+  <button id="sndI" class="sndb" type="button" aria-label="Sound">🔊</button>
+  <div class="ic">
+   <div class="ringw">
+    <svg class="rsv" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96"/></svg>
+    <div class="ph rp" data-img="jihad" data-alt="Jihad"><span>J</span></div>
+   </div>
+   <p class="eye ew">WELCOME · أهلاً بك</p>
+   <h1 class="nm"><span class="rvi"><span class="gt" data-ar="جهاد الوصابي" data-en="Jihad Al-Wosabi"></span></span></h1>
+   <i class="hl"></i>
+   <p class="tg" data-ar="طالب نظم معلومات حاسوبية · مأرب، اليمن" data-en="CIS STUDENT · MARIB, YEMEN"></p>
+   <div class="stg">
+    <div class="pg"><div class="lc"><span id="pc">0</span>%</div><div class="bar"><i id="barI"></i></div></div>
+    <div id="act">
+     <input id="inName" maxlength="40" autocomplete="off" data-ph-ar="اسمك (اختياري)" data-ph-en="Your name (optional)">
+     <button class="btn" id="inEnter" type="button"><span data-ar="ادخل الموقع" data-en="Enter the site"></span> ✦</button>
+    </div>
+   </div>
+   <button id="inSkip" type="button" data-ar="تخطي" data-en="Skip"></button>
+  </div>
  </div>
 </div>
 
@@ -218,7 +294,9 @@ details p{display:block}
  <a href="#/trips" data-v="trips" data-ar="رحلاتي" data-en="Trips"></a>
  <a href="#/gallery" data-v="gallery" data-ar="المعرض" data-en="Gallery"></a>
  <a href="#/contact" data-v="contact" data-ar="تواصل" data-en="Contact"></a>
- <button id="lb" type="button"></button>
+ <button id="lb" type="button" aria-label="Language"></button>
+ <button id="tb" type="button" aria-label="Theme"></button>
+ <button id="sb" class="sndb" type="button" aria-label="Sound">🔊</button>
 </nav>
 
 <div class="dots" id="dots">
@@ -230,13 +308,14 @@ details p{display:block}
 <section class="view" id="v-home">
  <div class="card hero rv">
   <div>
-   <p class="eye" data-ar="أهلاً بك" data-en="WELCOME"></p>
+   <p class="eye" data-ar="أهلاً بك في موقعي" data-en="WELCOME TO MY SITE"></p>
    <h1 class="gt" data-ar="جهاد الوصابي" data-en="Jihad Al-Wosabi"></h1>
    <p class="sub" data-ar="طالب نظم معلومات حاسوبية · المستوى الثالث" data-en="Computer Information Systems student · Level 3"></p>
    <p class="mut" data-ar="كلية الحاسوب · جامعة إقليم سبأ · مأرب، اليمن" data-en="College of Computer · Sheba Region University · Marib, Yemen"></p>
+   <p style="margin-top:12px" data-ar="أهتم بتصميم الأنظمة وقواعد البيانات وتجارب الويب، وأسعى لتحويل الأفكار إلى حلول منظّمة وواضحة." data-en="I care about systems design, databases and web experiences, and I aim to turn ideas into clear, well-structured solutions."></p>
    <div class="row">
-    <a class="btn" href="#/projects" data-ar="شاهد مشاريعي" data-en="See my projects"></a>
-    <a class="btn gh" href="#/contact" data-ar="تواصل معي" data-en="Contact me"></a>
+    <a class="btn" href="#/projects" data-ar="استعرض أعمالي" data-en="View my work"></a>
+    <a class="btn gh" href="#/contact" data-ar="تواصل معي" data-en="Get in touch"></a>
     <a class="btn gh" href="#/trips" data-ar="رحلاتي" data-en="My trips"></a>
    </div>
   </div>
@@ -248,9 +327,9 @@ details p{display:block}
   </div>
  </div>
  <div class="stats rv">
-  <div class="st"><b>4</b><span data-ar="مشاريع" data-en="Projects"></span></div>
-  <div class="st"><b>3</b><span data-ar="المستوى الدراسي" data-en="Study level"></span></div>
-  <div class="st"><b id="nPl">20</b><span data-ar="مكان زرته" data-en="Places visited"></span></div>
+  <div class="st"><b data-cnt="4">4</b><span data-ar="مشاريع" data-en="Projects"></span></div>
+  <div class="st"><b data-cnt="3">3</b><span data-ar="المستوى الدراسي" data-en="Study level"></span></div>
+  <div class="st"><b id="nPl" data-cnt="20">20</b><span data-ar="مكان زرته" data-en="Places visited"></span></div>
   <div class="st"><b id="vc">—</b><span data-ar="زيارات" data-en="Visits"></span></div>
  </div>
  <div class="mq rv"><div class="mt"><span>CIS ✦ SHEBA REGION UNIVERSITY ✦ MARIB ✦ YEMEN ✦ DESIGNED WITH INTENTION ✦ BUILT FOR IDEAS ✦</span><span>CIS ✦ SHEBA REGION UNIVERSITY ✦ MARIB ✦ YEMEN ✦ DESIGNED WITH INTENTION ✦ BUILT FOR IDEAS ✦</span></div></div>
@@ -259,13 +338,14 @@ details p{display:block}
 <!-- ABOUT -->
 <section class="view" id="v-about">
  <h2 class="t gt rv" data-ar="من أنا" data-en="About me"></h2>
+ <p class="lead rv" data-ar="نبذة مختصرة عني وعن دراستي." data-en="A short introduction to me and my studies."></p>
  <div class="about">
   <div class="card rv">
-   <div class="ph" data-img="about" data-alt="About"><span>▶</span></div>
-   <div class="ph" data-img="college" data-alt="College"><span>▶</span></div>
+   <div class="ph" data-img="about" data-alt="About"><span>✦</span></div>
+   <div class="ph" data-img="college" data-alt="College"><span>✦</span></div>
   </div>
   <div class="card rv">
-   <p data-ar="أنا جهاد محمد سنان الوصابي، طالب في تخصص نظم المعلومات الحاسوبية (CIS) المستوى الثالث، في كلية الحاسوب بجامعة إقليم سبأ، مأرب، اليمن." data-en="I am Jihad Mohammed Sinan Al-Wosabi, a Computer Information Systems (CIS) student, Level 3, at the College of Computer, Sheba Region University, Marib, Yemen."></p>
+   <p data-ar="أنا جهاد محمد سنان الوصابي، طالب نظم معلومات حاسوبية (CIS) في المستوى الثالث بكلية الحاسوب، جامعة إقليم سبأ في مأرب. أهتم بتصميم الأنظمة وقواعد البيانات، وأحب أن أحوّل الفكرة إلى نموذج واضح ومنظّم." data-en="I am Jihad Mohammed Sinan Al-Wosabi, a Computer Information Systems (CIS) student in Level 3 at the College of Computer, Sheba Region University in Marib. I am interested in systems design and databases, and I enjoy turning an idea into a clear, structured model."></p>
    <div style="margin-top:14px">
     <div class="fact"><span data-ar="الاسم" data-en="Name"></span><span data-ar="جهاد محمد سنان الوصابي" data-en="Jihad Mohammed Sinan Al-Wosabi"></span></div>
     <div class="fact"><span data-ar="التخصص" data-en="Major"></span><span data-ar="نظم المعلومات الحاسوبية (CIS)" data-en="Computer Information Systems (CIS)"></span></div>
@@ -280,8 +360,9 @@ details p{display:block}
 <!-- SKILLS -->
 <section class="view" id="v-skills">
  <h2 class="t gt rv" data-ar="المهارات ومجالات الاهتمام" data-en="Skills & areas of interest"></h2>
+ <p class="lead rv" data-ar="المجالات التي أدرسها وأعمل عليها." data-en="The fields I study and work in."></p>
  <div class="rv">
-  <details open><summary data-ar="قواعد البيانات" data-en="Databases"></summary><p data-ar="تصميم نماذج قواعد البيانات وعلاقاتها، كما في مشاريعه المعروضة." data-en="Designing database models and relations, as shown in his projects."></p></details>
+  <details open><summary data-ar="قواعد البيانات" data-en="Databases"></summary><p data-ar="تصميم نماذج قواعد البيانات وعلاقاتها، كما في المشاريع المعروضة." data-en="Designing database models and their relations, as shown in the featured projects."></p></details>
   <details><summary data-ar="تحليل وتصميم النظم" data-en="Systems analysis & design"></summary><p data-ar="نماذج أنظمة لفندق ومستشفى وكافيه." data-en="System models for a hotel, a hospital and a café."></p></details>
   <details><summary data-ar="تطوير الويب" data-en="Web development"></summary><p data-ar="هذا الموقع مبني بـ HTML وCSS وJavaScript." data-en="This site is built with HTML, CSS and JavaScript."></p></details>
   <details><summary data-ar="اللغة والحاسوب" data-en="Language & computing"></summary><p data-ar="دبلوم اللغة الإنجليزية وشهادة ICDL مدرجان في صفحة التعليم، ووثائقهما قيد الإضافة." data-en="An English diploma and ICDL are listed on the Education page; their documents are pending."></p></details>
@@ -291,17 +372,19 @@ details p{display:block}
 <!-- PROJECTS -->
 <section class="view" id="v-projects">
  <h2 class="t gt rv" data-ar="المشاريع" data-en="Projects"></h2>
+ <p class="lead rv" data-ar="نماذج وأعمال في مجال نظم المعلومات." data-en="Models and work in the field of information systems."></p>
  <div class="g2">
-  <article class="card pj rv"><div class="ph" data-img="p-hotel" data-alt="Hotel"><span>▶</span></div><h3 data-ar="نظام فندق" data-en="Hotel system"></h3><p class="mut" data-ar="نموذج نظام لإدارة فندق." data-en="A system model for managing a hotel."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-hospital" data-alt="Hospital"><span>▶</span></div><h3 data-ar="نظام مستشفى" data-en="Hospital system"></h3><p class="mut" data-ar="نموذج نظام لإدارة مستشفى." data-en="A system model for managing a hospital."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-cafe" data-alt="Cafe"><span>▶</span></div><h3 data-ar="نظام كافيه" data-en="Café system"></h3><p class="mut" data-ar="نموذج نظام لإدارة كافيه." data-en="A system model for managing a café."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-database" data-alt="Database"><span>▶</span></div><h3 data-ar="نماذج قواعد البيانات" data-en="Database models"></h3><p class="mut" data-ar="تصميم نماذج قواعد البيانات." data-en="Database model design."></p><span class="tag">Database</span></article>
+  <article class="card pj rv"><div class="ph" data-img="p-hotel" data-alt="Hotel"><span>✦</span></div><h3 data-ar="نظام فندق" data-en="Hotel system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة فندق." data-en="An analysis and design model for a hotel management system."></p><span class="tag">CIS</span></article>
+  <article class="card pj rv"><div class="ph" data-img="p-hospital" data-alt="Hospital"><span>✦</span></div><h3 data-ar="نظام مستشفى" data-en="Hospital system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة مستشفى." data-en="An analysis and design model for a hospital management system."></p><span class="tag">CIS</span></article>
+  <article class="card pj rv"><div class="ph" data-img="p-cafe" data-alt="Cafe"><span>✦</span></div><h3 data-ar="نظام كافيه" data-en="Café system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة كافيه." data-en="An analysis and design model for a café management system."></p><span class="tag">CIS</span></article>
+  <article class="card pj rv"><div class="ph" data-img="p-database" data-alt="Database"><span>✦</span></div><h3 data-ar="نماذج قواعد البيانات" data-en="Database models"></h3><p class="mut" data-ar="تصميم نماذج قواعد البيانات وعلاقاتها." data-en="Design of database models and their relations."></p><span class="tag">Database</span></article>
  </div>
 </section>
 
 <!-- EDUCATION -->
 <section class="view" id="v-education">
  <h2 class="t gt rv" data-ar="التعليم والشهادات" data-en="Education & certificates"></h2>
+ <p class="lead rv" data-ar="مسيرتي الدراسية والشهادات." data-en="My academic path and certificates."></p>
  <div class="tl">
   <div class="card rv"><div><h3 data-ar="نظم المعلومات الحاسوبية (CIS) · المستوى الثالث" data-en="Computer Information Systems (CIS) · Level 3"></h3><p class="mut" data-ar="كلية الحاسوب · جامعة إقليم سبأ · مأرب" data-en="College of Computer · Sheba Region University · Marib"></p></div><span class="bd go" data-ar="جارٍ" data-en="In progress"></span></div>
   <div class="card rv"><div><h3>ICDL</h3></div><span class="bd" data-ar="الوثيقة قيد الإضافة" data-en="Document pending"></span></div>
@@ -313,23 +396,25 @@ details p{display:block}
 <!-- TRIPS -->
 <section class="view" id="v-trips">
  <h2 class="t gt rv" data-ar="رحلاتي" data-en="My trips"></h2>
- <p class="mut rv" data-ar="الأماكن التي زرتها في اليمن والسعودية. اضغط على أي فيديو لتشغيل الصوت." data-en="Places I have visited in Yemen and Saudi Arabia. Tap a video to toggle sound."></p>
+ <p class="lead rv" data-ar="محطات زرتها في اليمن والسعودية. اضغط على أي مقطع لتكبيره وتشغيل الصوت." data-en="Places I have visited in Yemen and Saudi Arabia. Tap any clip to enlarge it and hear the sound."></p>
  <div id="tripList"></div>
 </section>
 
 <!-- GALLERY -->
 <section class="view" id="v-gallery">
  <h2 class="t gt rv" data-ar="المعرض" data-en="Gallery"></h2>
+ <p class="lead rv" data-ar="لقطات مختارة." data-en="Selected shots."></p>
  <div class="g3" id="gal">
   <div class="ph gi" data-img="g1"></div><div class="ph gi" data-img="g2"></div><div class="ph gi" data-img="g3"></div>
   <div class="ph gi" data-img="g4"></div><div class="ph gi" data-img="g5"></div><div class="ph gi" data-img="g6"></div>
  </div>
- <div id="gempty" data-ar="الفيديوهات ستضاف قريباً." data-en="Videos coming soon."></div>
+ <div id="gempty" data-ar="الصور ستضاف قريباً." data-en="Photos coming soon."></div>
 </section>
 
 <!-- CONTACT -->
 <section class="view" id="v-contact">
- <h2 class="t gt rv" data-ar="تواصل معي" data-en="Contact me"></h2>
+ <h2 class="t gt rv" data-ar="لنتواصل" data-en="Let's connect"></h2>
+ <p class="lead rv" data-ar="يسعدني تواصلك للتعاون أو الاستفسار." data-en="I would be glad to hear from you for collaboration or questions."></p>
  <div class="g2 rv">
   <a class="cl" href="mailto:jihad7840296682005@gmail.com"><span><small data-ar="البريد الإلكتروني" data-en="Email"></small><b>jihad7840296682005@gmail.com</b></span><span>✉</span></a>
   <a class="cl" href="tel:+967784029668"><span><small data-ar="الهاتف" data-en="Phone"></small><b>+967 784 029 668</b></span><span>☏</span></a>
@@ -361,6 +446,8 @@ details p{display:block}
  <button id="rp" type="button" data-ar="إعادة المقدمة" data-en="Replay intro"></button>
 </footer>
 
+<div id="lbx"><button id="lbxX" type="button" aria-label="Close">×</button><div id="lbxC"></div></div>
+
 <!-- KAI -->
 <div id="kai">
  <div id="kb"></div>
@@ -377,98 +464,150 @@ details p{display:block}
   <button type="button" data-q="contact" data-ar="التواصل" data-en="Contact"></button>
  </div>
  <form id="cf" autocomplete="off"><input id="ci" maxlength="300" data-ph-ar="اكتب سؤالك..." data-ph-en="Type your question..."><button type="submit">↑</button></form>
- <p class="cnote" data-ar="مساعد محلي داخل الموقع، وليس ذكاءً اصطناعياً خارجياً." data-en="A local assistant inside the site, not an external AI."></p>
+ <p class="cnote" id="cnote"></p>
 </div>
 
 <script>
 (function(){
 'use strict';
-var CFG={SUPABASE_URL:'',SUPABASE_ANON_KEY:'',AI_ENDPOINT:'',BOT_NAME:'JIHAD AI',VIDEO_ONLY:true};
+var CFG={SUPABASE_URL:'',SUPABASE_ANON_KEY:'',AI_ENDPOINT:'',BOT_NAME:'JIHAD AI',ROT:{}};
 var EMAIL='jihad7840296682005@gmail.com',SITE='https://jihad-cis.github.io/jihad/';
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
-var lang=ls('jw6_lang')==='en'?'en':'ar';
+var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var lang=ls('jw8_lang')==='en'?'en':'ar';
+var intro=$('#intro');
 var V=['home','about','skills','projects','education','trips','gallery','contact'];
 var LBL={home:['الرئيسية','Home'],about:['من أنا','About'],skills:['المهارات','Skills'],projects:['المشاريع','Projects'],education:['التعليم','Education'],trips:['رحلاتي','Trips'],gallery:['المعرض','Gallery'],contact:['تواصل','Contact']};
 var TR=[
  {ar:'اليمن',en:'Yemen',p:[['sanaa','صنعاء','Sanaa'],['saada','صعدة','Saada'],['amran','عمران','Amran'],['dhamar','ذمار','Dhamar'],['marib','مأرب','Marib'],['jawf','الجوف','Al Jawf'],['tarim','تريم','Tarim'],['seiyun','سيئون','Seiyun'],['mukalla','المكلا','Mukalla'],['shabwa','شبوة','Shabwah'],['shibam','شبام حضرموت','Shibam Hadramawt'],['doan','وادي دوعن','Wadi Doan'],['mahra','المهرة (حوف)','Al Mahra (Hawf)']]},
  {ar:'المملكة العربية السعودية',en:'Saudi Arabia',p:[['makkah','مكة المكرمة','Makkah'],['madinah','المدينة المنورة','Madinah'],['jeddah','جدة','Jeddah'],['riyadh','الرياض','Riyadh'],['jazan','جازان','Jazan'],['abha','أبها','Abha'],['taif','الطائف','Taif']]}
 ];
-/* ---------- media: video first, photo only for the portrait ---------- */
+var PLN=0;TR.forEach(function(c){PLN+=c.p.length});
+/* ---------- theme ---------- */
+function setTh(t){t=t==='light'?'light':'dark';document.documentElement.setAttribute('data-th',t);ls('jw8_th',t);$('#tb').textContent=t==='light'?'☾':'☀';var m=$('meta[name=theme-color]');if(m)m.content=t==='light'?'#f6f1e6':'#0a0a0b'}
+$('#tb').onclick=function(){setTh(document.documentElement.getAttribute('data-th')==='light'?'dark':'light')};
+setTh(ls('jw8_th'));
+/* ---------- sounds (generated, no files) ---------- */
+var AC=null,SND=ls('jw8_snd')!=='off';
+function ac(){try{if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){AC=null}return AC}
+function ready(){return SND&&AC&&AC.state==='running'}
+function tone(f,t,d,v,ty){if(!ready())return;var o=AC.createOscillator(),g=AC.createGain(),s=AC.currentTime+(t||0);o.type=ty||'sine';o.frequency.setValueAtTime(f,s);g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(v,s+.03);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g);g.connect(AC.destination);o.start(s);o.stop(s+d+.05)}
+function whoosh(){if(!ready())return;var n=(AC.sampleRate*.7)|0,b=AC.createBuffer(1,n,AC.sampleRate),d=b.getChannelData(0),i;for(i=0;i<n;i++)d[i]=Math.random()*2-1;var s=AC.createBufferSource();s.buffer=b;var f=AC.createBiquadFilter();f.type='bandpass';f.Q.value=.8;var g=AC.createGain(),t=AC.currentTime;f.frequency.setValueAtTime(250,t);f.frequency.exponentialRampToValueAtTime(1400,t+.6);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.08,t+.2);g.gain.exponentialRampToValueAtTime(.0001,t+.65);s.connect(f);f.connect(g);g.connect(AC.destination);s.start(t)}
+var S={tick:function(){tone(700,0,.09,.025)},nav:whoosh,enter:function(){[261.6,329.6,392,523.3].forEach(function(f,i){tone(f,i*.11,1.6,.04)})},chime:function(){tone(880,0,.45,.03);tone(1318,.09,.55,.02)}};
+function snIcon(){$$('.sndb').forEach(function(b){b.textContent=SND?'🔊':'🔇'})}
+function setSnd(on){SND=on;ls('jw8_snd',on?'on':'off');snIcon();if(on){ac();setTimeout(S.chime,150)}}
+$$('.sndb').forEach(function(b){b.onclick=function(){setSnd(!SND)}});snIcon();
+['pointerdown','keydown'].forEach(function(ev){document.addEventListener(ev,function f(){ac();document.removeEventListener(ev,f)})});
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('button,.btn,nav a,.pager a,.chips button');if(t&&!/^(inEnter|inSkip|sb|sndI)$/.test(t.id))S.tick()});
+/* ---------- media ---------- */
 var EXT=['.jpg','.jpeg','.png','.webp','.JPG','.JPEG','.PNG','.jpg.jpg','.jpg.jpeg','.jpeg.jpeg','.png.png'];
-var VEXT=['.mp4','.webm','.mp4.mp4','.mp4.mov'];
-var PHOTO={jihad:1};
-function probe(name,cb){var i=0;(function next(){if(i>=EXT.length){cb(null);return}var u='assets/'+name+EXT[i++];var im=new Image();im.onload=function(){cb(u)};im.onerror=next;im.src=u})()}
+var PE=['.png','.webp','.jpg','.jpeg','.PNG','.JPG','.JPEG','.png.png','.jpg.jpg','.jpg.jpeg','.jpeg.jpeg'];
+var VEXT=['.mp4','.MP4','.webm','.mov','.MOV','.m4v','.mp4.mp4'];
+function probe(name,cb,ex){ex=ex||EXT;var i=0;(function next(){if(i>=ex.length){cb(null);return}var u='assets/'+name+ex[i++];var im=new Image();im.onload=function(){cb(u)};im.onerror=next;im.src=u})()}
 function probeVid(name,cb){if(!window.fetch){cb(null);return}var i=0;(function next(){if(i>=VEXT.length){cb(null);return}var u='assets/'+name+VEXT[i++];fetch(u,{method:'HEAD'}).then(function(r){if(r.ok)cb(u);else next()}).catch(next)})()}
-var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var vio=null;
 if('IntersectionObserver' in window){vio=new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;
- if(x.isIntersecting){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src');if(!RM){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{v.pause()}})},{threshold:.25})}
-function mountVideo(el,u){var v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.setAttribute('data-src',u);
- v.title=lang==='ar'?'اضغط لتشغيل الصوت':'Tap to toggle sound';
- v.onclick=function(){v.muted=!v.muted;if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}};
- if(RM)v.controls=true;
- el.appendChild(v);el.classList.add('has');
- if(vio)vio.observe(v);else{v.src=u;var p=v.play();if(p&&p.catch)p.catch(function(){})}}
+ if(x.isIntersecting){if(!v.getAttribute('src')){v.preload='auto';v.src=v.getAttribute('data-src')+'#t=0.1'}if(!RM){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{v.pause()}})},{threshold:.25,rootMargin:'120px'})}
+function mountVideo(el,u,n){var v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='none';v.setAttribute('data-src',u);
+ var rot=CFG.ROT[n];if(rot)v.className='r'+rot;
+ el.classList.add('ld');
+ v.addEventListener('loadeddata',function(){el.classList.remove('ld');el.classList.add('has');v.classList.add('rdy')});
+ v.addEventListener('error',function(){if(v.getAttribute('src')){v.remove();el.classList.remove('ld')}});
+ el.appendChild(v);
+ if(vio)vio.observe(v);else{v.src=u+'#t=0.1';var p=v.play();if(p&&p.catch)p.catch(function(){})}}
 function galCheck(){if($('#gal')){$('#gempty').style.display=$$('#gal .miss').length===6?'block':'none'}}
 function hydrate(root){if(!root)return;$$('[data-img]',root).forEach(function(el){if(el._h)return;el._h=1;var n=el.getAttribute('data-img');
  function asImg(){probe(n,function(u){if(u){var im=document.createElement('img');im.alt=el.getAttribute('data-alt')||'';im.src=u;el.appendChild(im);el.classList.add('has')}else{el.classList.add('miss')}galCheck()})}
- if(PHOTO[n]){asImg();return}
- probeVid(n,function(u){if(u){mountVideo(el,u);galCheck()}else if(CFG.VIDEO_ONLY){el.classList.add('miss');galCheck()}else asImg()})})}
+ if(/^t-/.test(n)){probeVid(n,function(u){if(u)mountVideo(el,u,n);else asImg()})}else asImg()})}
+/* lightbox */
+function openLbx(p){var c=$('#lbxC'),v=p.querySelector('video'),im=p.querySelector('img'),n;c.innerHTML='';
+ if(v&&v.getAttribute('data-src')){n=document.createElement('video');n.src=v.getAttribute('data-src');n.controls=true;n.autoplay=true;n.loop=true;n.playsInline=true}
+ else if(im){n=document.createElement('img');n.src=im.src;n.alt=im.alt}else return;
+ c.appendChild(n);$('#lbx').classList.add('on')}
+function closeLbx(){$('#lbx').classList.remove('on');$('#lbxC').innerHTML=''}
+document.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.tc .ph.has,.gi.has,.pj .ph.has,.about .ph.has');if(p)openLbx(p)});
+$('#lbx').onclick=function(e){if(e.target.id==='lbx'||e.target.id==='lbxX')closeLbx()};
 /* ---------- language ---------- */
 function applyLang(){var d=document.documentElement;d.lang=lang;d.dir=lang==='ar'?'rtl':'ltr';
  $$('[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+lang)});
  $$('[data-ph-ar]').forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+lang)});
- $('#lb').textContent=lang==='ar'?'EN':'ع';ls('jw6_lang',lang);renderPager()}
+ $('#lb').textContent=lang==='ar'?'EN':'ع';ls('jw8_lang',lang);renderPager()}
 $('#lb').onclick=function(){lang=lang==='ar'?'en':'ar';applyLang()};
+$('#cnote').setAttribute('data-ar',CFG.AI_ENDPOINT?'ذكاء اصطناعي، قد يخطئ أحياناً. تأكد من المعلومات المهمة.':'مساعد داخل الموقع يجاوب عن جهاد وموقعه.');
+$('#cnote').setAttribute('data-en',CFG.AI_ENDPOINT?'AI assistant. It can make mistakes, so double-check important details.':'An assistant inside the site that answers about Jihad and this site.');
 /* ---------- trips ---------- */
-function buildTrips(){var h='',n=0,pin='<svg class="pin" viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+function buildTrips(){var h='',pin='<svg class="pin" viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
  TR.forEach(function(c){h+='<div class="cth rv"><h2 class="gt" data-ar="'+c.ar+'" data-en="'+c.en+'"></h2><span class="cnt">'+c.p.length+'</span></div><div class="g4">';
-  c.p.forEach(function(p){n++;h+='<div class="tc rv"><div class="ph" data-img="t-'+p[0]+'" data-alt="'+p[2]+'">'+pin+'</div><b data-ar="'+p[1]+'" data-en="'+p[2]+'"></b></div>'});h+='</div>'});
- $('#tripList').innerHTML=h;$('#nPl').textContent=n}
-/* ---------- router ---------- */
+  c.p.forEach(function(p){h+='<div class="tc rv"><div class="ph" data-img="t-'+p[0]+'" data-alt="'+p[2]+'">'+pin+'</div><b data-ar="'+p[1]+'" data-en="'+p[2]+'"></b></div>'});h+='</div>'});
+ $('#tripList').innerHTML=h;$('#nPl').setAttribute('data-cnt',PLN);$('#nPl').textContent=PLN}
+/* ---------- router with curtain transition ---------- */
 function cur(){var h=(location.hash||'').replace(/^#\/?/,'');return V.indexOf(h)>-1?h:'home'}
 function renderPager(){var i=V.indexOf(cur()),p=V[(i+V.length-1)%V.length],n=V[(i+1)%V.length],L=lang==='ar'?0:1;
  $('#pager').innerHTML='<a href="#/'+p+'"><small>'+(L?'Previous':'السابق')+'</small><b>'+LBL[p][L]+'</b></a><a href="#/'+n+'"><small>'+(L?'Next':'التالي')+'</small><b>'+LBL[n][L]+'</b></a>';
  $$('#dots a').forEach(function(a){a.title=LBL[a.getAttribute('data-v')][L]})}
-function route(){var v=cur();
+function countUp(root){$$('[data-cnt]',root).forEach(function(b){var T=+b.getAttribute('data-cnt');if(RM){b.textContent=T;return}var t0=null;(function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/900);b.textContent=Math.round(T*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(performance.now())})}
+function render(){var v=cur(),vw=$('#v-'+v);
  $$('.view').forEach(function(e){e.classList.toggle('on',e.id==='v-'+v)});
  $$('[data-v]').forEach(function(a){a.classList.toggle('act',a.getAttribute('data-v')===v)});
- renderPager();hydrate($('#v-'+v));window.scrollTo(0,0);tip(v)}
+ $$('.rv',vw).forEach(function(e,i){if(!e.classList.contains('in'))e.style.transitionDelay=(i%4)*70+'ms'});
+ renderPager();hydrate(vw);window.scrollTo(0,0);tip(v);if(v==='home')countUp(vw)}
+var busy=false,pend=false,first=true;
+function route(){if(first){first=false;render();return}
+ if(busy){pend=true;return}
+ if(RM){render();return}
+ busy=true;var w=$('#wipe');w.className='in';S.nav();
+ setTimeout(function(){render();w.className='out';setTimeout(function(){w.className='';busy=false;if(pend){pend=false;route()}},620)},560)}
 window.addEventListener('hashchange',route);
 document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){closeLbx();closeChat();return}
  if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;
- if($('#intro').style.display!=='none'&&!$('#intro').classList.contains('off'))return;
- if(e.key==='Escape'){closeChat();return}
+ if(intro.style.display!=='none'&&!intro.classList.contains('off')){if(e.key==='Enter'&&intro.classList.contains('ready'))closeIntro();return}
  var d=0;if(e.key==='ArrowRight')d=lang==='ar'?-1:1;if(e.key==='ArrowLeft')d=lang==='ar'?1:-1;if(!d)return;
  var i=V.indexOf(cur());location.hash='#/'+V[(i+d+V.length)%V.length]});
-/* ---------- reveal ---------- */
+/* ---------- reveal, progress, glow ---------- */
 var io=null;
 if('IntersectionObserver' in window){io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08})}
 function observe(){$$('.rv').forEach(function(e){if(io)io.observe(e);else e.classList.add('in')})}
+window.addEventListener('scroll',function(){var h=document.documentElement,m=h.scrollHeight-innerHeight;$('#sp').style.width=(m>0?h.scrollTop/m*100:0)+'%'},{passive:true});
+if(window.matchMedia&&matchMedia('(hover:hover)').matches&&!RM){var gl=$('#glow'),gx=0,gy=0,gt=false;window.addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY;if(!gt){gt=true;requestAnimationFrame(function(){gl.style.transform='translate('+(gx-250)+'px,'+(gy-250)+'px)';gt=false})}})}
 /* ---------- visitors (optional) ---------- */
 function hdr(){return{'apikey':CFG.SUPABASE_ANON_KEY,'Authorization':'Bearer '+CFG.SUPABASE_ANON_KEY,'Content-Type':'application/json'}}
 function loadCount(){if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY)return;
  fetch(CFG.SUPABASE_URL+'/rest/v1/rpc/visit_count',{method:'POST',headers:hdr(),body:'{}'}).then(function(r){return r.json()}).then(function(n){if(typeof n==='number')$('#vc').textContent=n}).catch(function(){})}
-function logVisit(name){if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY||ss('jw6_log')){loadCount();return}ss('jw6_log','1');
+function logVisit(name){if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY||ss('jw8_log')){loadCount();return}ss('jw8_log','1');
  var h=hdr();h['Prefer']='return=minimal';
  fetch(CFG.SUPABASE_URL+'/rest/v1/visits',{method:'POST',headers:h,body:JSON.stringify({name:(name||'').slice(0,60)||null,page:cur(),lang:lang,referrer:(document.referrer||'').slice(0,200),device:/Mobi|Android/i.test(navigator.userAgent)?'mobile':'desktop'})}).then(loadCount).catch(function(){})}
-/* ---------- Kai ---------- */
-var POSES={idle:null,hello:null,think:null,happy:null,wave:null},pT,bT;
-function loadPoses(){Object.keys(POSES).forEach(function(k){probe('kai-'+k,function(u){POSES[k]=u;if(k==='idle'||k==='hello')setPose('idle')})})}
-function setPose(k,ms){clearTimeout(pT);var u=POSES[k]||POSES.idle||POSES.hello,im=$('#kaiImg');
+/* ---------- Kai: poses with background removal ---------- */
+function cutout(url,cb){var im=new Image();im.onload=function(){try{
+ var s=Math.min(1,720/im.naturalHeight),w=Math.round(im.naturalWidth*s),h=Math.round(im.naturalHeight*s),c=document.createElement('canvas');c.width=w;c.height=h;
+ var x=c.getContext('2d');x.drawImage(im,0,0,w,h);var d=x.getImageData(0,0,w,h),p=d.data,N=w*h,seen=new Uint8Array(N),st=new Int32Array(N),sp=0,T=12,i,X;
+ var c0=Math.max(p[0],p[1],p[2]),o1=(w-1)*4,c1=Math.max(p[o1],p[o1+1],p[o1+2]);
+ if(p[3]<250||c0>T+6||c1>T+6){cb(url);return}
+ var push=function(k){if(!seen[k]){var o=k*4;if(Math.max(p[o],p[o+1],p[o+2])<=T){seen[k]=1;st[sp++]=k}}};
+ for(i=0;i<w;i++){push(i);push((h-1)*w+i)}for(i=0;i<h;i++){push(i*w);push(i*w+w-1)}
+ while(sp){i=st[--sp];X=i%w;if(X>0)push(i-1);if(X<w-1)push(i+1);if(i>=w)push(i-w);if(i<N-w)push(i+w)}
+ for(i=0;i<N;i++)if(seen[i])p[i*4+3]=0;
+ for(i=0;i<N;i++){if(seen[i])continue;X=i%w;if((X>0&&seen[i-1])||(X<w-1&&seen[i+1])||(i>=w&&seen[i-w])||(i<N-w&&seen[i+w]))p[i*4+3]=190}
+ x.putImageData(d,0,0);
+ c.toBlob(function(b){cb(b?URL.createObjectURL(b):url)},'image/png')
+ }catch(e){cb(url)}};im.onerror=function(){cb(url)};im.src=url}
+var POSES={idle:null,hello:null,think:null,happy:null,wave:null},FB={wave:'hello'},pT,bT;
+function loadPoses(){Object.keys(POSES).forEach(function(k){probe('kai-'+k,function(u){if(!u)return;cutout(u,function(r){POSES[k]=r;if(k==='idle'||!$('#kai').classList.contains('img'))setPose('idle')})},PE)})}
+function setPose(k,ms){clearTimeout(pT);var u=POSES[k]||POSES[FB[k]]||POSES.idle||POSES.hello,im=$('#kaiImg');
  if(u){if(im.getAttribute('src')!==u){im.src=u;im.classList.remove('pop');void im.offsetWidth;im.classList.add('pop')}$('#kai').classList.add('img')}else{$('#kai').classList.remove('img')}
  if(ms)pT=setTimeout(function(){setPose('idle')},ms)}
 function say(t,ms){if($('#chat').classList.contains('on'))return;var b=$('#kb');b.textContent=t;b.classList.add('on');clearTimeout(bT);bT=setTimeout(function(){b.classList.remove('on')},ms||5000)}
-var TIPS={home:['اضغط عليّ واسألني أي شيء عن جهاد.','Tap me and ask anything about Jihad.'],about:['هذا تعريف سريع بجهاد.','A quick intro to Jihad.'],skills:['هذه مجالات دراسته واهتمامه.','These are his study and interest areas.'],projects:['أربعة مشاريع تنتظرك.','Four projects are waiting for you.'],education:['دراسته وشهاداته هنا.','His studies and certificates are here.'],trips:['جهاد زار 20 مكاناً بين اليمن والسعودية!','Jihad has visited 20 places across Yemen and Saudi Arabia!'],gallery:['معرض الفيديو.','The video gallery.'],contact:['تقدر تتواصل معه من هنا.','You can reach him from here.']};
-var tipT;function tip(v){clearTimeout(tipT);tipT=setTimeout(function(){say(TIPS[v][lang==='ar'?0:1],4500)},1300)}
-function greet(){var n=ss('jw6_name'),t=lang==='ar'?'أهلاً '+(n?n+' ':'')+'بك! أنا '+CFG.BOT_NAME+'، اضغط عليّ واسألني.':'Hi '+(n?n+', ':'')+'welcome! I am '+CFG.BOT_NAME+'. Tap me and ask away.';
- setTimeout(function(){setPose('hello',3800);say(t,6000)},700)}
-/* chat */
+var TIPS={home:['اضغط عليّ وإسألني أي شي عن جهاد.','Tap me and ask anything about Jihad.'],about:['ذا تعريف سريع بجهاد.','A quick intro to Jihad.'],skills:['ذي مجالات دراسته واهتمامه.','These are his study and interest areas.'],projects:['أربعة مشاريع تنتظرك.','Four projects are waiting for you.'],education:['دراسته وشهاداته هنا.','His studies and certificates are here.'],trips:['جهاد زار '+PLN+' مكان بين اليمن والسعودية!','Jihad has visited '+PLN+' places across Yemen and Saudi Arabia!'],gallery:['معرض اللقطات.','The photo gallery.'],contact:['تقدر تتواصل معه من هنا.','You can reach him from here.']};
+var tipT;function tip(v){clearTimeout(tipT);tipT=setTimeout(function(){if(intro.classList.contains('off'))say(TIPS[v][lang==='ar'?0:1],4500)},1300)}
+function greet(){var n=ss('jw8_name'),t=lang==='ar'?'يا هلا '+(n?n+' ':'')+'ومرحبا! أنا '+CFG.BOT_NAME+'، اضغط عليّ وإسألني أي شي.':'Hi '+(n?n+', ':'')+'welcome! I am '+CFG.BOT_NAME+'. Tap me and ask away.';
+ setTimeout(function(){setPose('hello',3800);say(t,6000)},900)}
+$('#kaiBtn').addEventListener('mouseenter',function(){if(!$('#chat').classList.contains('on'))setPose('wave',1600)});
+/* ---------- chat ---------- */
 function openChat(){$('#chat').classList.add('on');document.body.classList.add('chatopen');$('#kb').classList.remove('on');
- if(!$('#cb').children.length)addMsg(lang==='ar'?'أهلاً! اسألني عن جهاد: مشاريعه، دراسته، رحلاته أو طريقة التواصل.':'Hi! Ask me about Jihad: his projects, studies, trips or how to contact him.','b');
+ if(!$('#cb').children.length)addMsg(lang==='ar'?'يا هلا ومرحبا! إسألني عن جهاد: مشاريعه، دراسته، رحلاته أو طريقة التواصل.':'Hi! Ask me about Jihad: his projects, studies, trips or how to contact him.','b');
  setPose('hello',2500);setTimeout(function(){$('#ci').focus()},50)}
 function closeChat(){$('#chat').classList.remove('on');document.body.classList.remove('chatopen')}
 $('#kaiBtn').onclick=function(){if($('#chat').classList.contains('on'))closeChat();else openChat()};
@@ -477,19 +616,19 @@ function addMsg(t,w){var d=document.createElement('div');d.className='m '+w;d.te
 function norm(s){return s.toLowerCase().replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[٠-٩]/g,function(d){return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))}).trim()}
 function tripNames(l){return TR.map(function(c){return (l==='ar'?c.ar:c.en)+': '+c.p.map(function(p){return p[l==='ar'?1:2]}).join(l==='ar'?'، ':', ')}).join('\n\n')}
 function R(k,l){var a=l==='ar';var m={
- about:a?'جهاد محمد سنان الوصابي، طالب نظم معلومات حاسوبية (CIS) المستوى الثالث، في كلية الحاسوب بجامعة إقليم سبأ، مأرب، اليمن.':'Jihad Mohammed Sinan Al-Wosabi is a Computer Information Systems (CIS) student, Level 3, at the College of Computer, Sheba Region University, Marib, Yemen.',
- projects:a?'المعروض أربعة مشاريع: نظام فندق، نظام مستشفى، نظام كافيه، ونماذج قواعد بيانات. التفاصيل في صفحة المشاريع.':'Four projects are shown: a hotel system, a hospital system, a café system and database models. See the Projects page.',
- skills:a?'مجالاته: قواعد البيانات، تحليل وتصميم النظم، وتطوير الويب. التفاصيل في صفحة المهارات.':'His areas: databases, systems analysis and design, and web development. See the Skills page.',
- education:a?'يدرس نظم المعلومات الحاسوبية (CIS) المستوى الثالث، والدراسة جارية. ICDL ودبلوم اللغة الإنجليزية ودبلوم الكهرباء مدرجة ووثائقها قيد الإضافة.':'He studies CIS, Level 3, and studies are in progress. ICDL, an English diploma and an Electricity diploma are listed, with documents pending.',
- contact:a?'البريد: '+EMAIL+'\nالهاتف: +967 784 029 668\nتلجرام: @ji7840\nانستغرام: @Ji.20h':'Email: '+EMAIL+'\nPhone: +967 784 029 668\nTelegram: @ji7840\nInstagram: @Ji.20h',
- trips:(a?'الأماكن التي زارها جهاد:\n\n':'Places Jihad has visited:\n\n')+tripNames(l),
+ about:a?'جهاد محمد سنان الوصابي، طالب نظم معلومات حاسوبية (CIS) في المستوى الثالث بكلية الحاسوب، جامعة إقليم سبأ في مأرب، اليمن.':'Jihad Mohammed Sinan Al-Wosabi is a Computer Information Systems (CIS) student, Level 3, at the College of Computer, Sheba Region University, Marib, Yemen.',
+ projects:a?'عنده أربعة مشاريع معروضة: نظام فندق، نظام مستشفى، نظام كافيه، ونماذج قواعد بيانات. تلقى تفاصيلها في صفحة المشاريع.':'Four projects are shown: a hotel system, a hospital system, a café system and database models. See the Projects page.',
+ skills:a?'مجالاته: قواعد البيانات، وتحليل وتصميم النظم، وتطوير الويب. تلقى التفاصيل في صفحة المهارات.':'His areas: databases, systems analysis and design, and web development. See the Skills page.',
+ education:a?'يدرس نظم المعلومات الحاسوبية (CIS) المستوى الثالث، والدراسة جارية. شهادة ICDL ودبلوم اللغة الإنجليزية ودبلوم الكهرباء مدرجة، ووثائقها لسا قيد الإضافة.':'He studies CIS, Level 3, and studies are in progress. ICDL, an English diploma and an Electricity diploma are listed, with documents pending.',
+ contact:a?'تقدر تتواصل معه من هنا:\nالبريد: '+EMAIL+'\nالهاتف: +967 784 029 668\nتلجرام: @ji7840\nانستغرام: @Ji.20h':'You can reach him here:\nEmail: '+EMAIL+'\nPhone: +967 784 029 668\nTelegram: @ji7840\nInstagram: @Ji.20h',
+ trips:(a?'الأماكن اللي زارها جهاد:\n\n':'Places Jihad has visited:\n\n')+tripNames(l),
  cv:a?'تقدر تحمّل السيرة من صفحة التواصل بزر تحميل السيرة (PDF).':'You can get the CV from the Contact page with the Download CV (PDF) button.',
  loc:a?'جهاد يدرس في مأرب، اليمن.':'Jihad studies in Marib, Yemen.',
- me:a?'أنا '+CFG.BOT_NAME+'، مساعد محلي داخل موقع جهاد. أجاوب عن جهاد وموقعه فقط، وما أخمّن.':'I am '+CFG.BOT_NAME+', a local assistant inside Jihad\'s site. I only answer about Jihad and this site, and I do not guess.',
- hi:a?'أهلاً وسهلاً! كيف أخدمك؟':'Hello! How can I help?',
- thx:a?'العفو! أي سؤال ثاني؟':'You are welcome! Any other question?',
- bye:a?'مع السلامة! نورت الموقع.':'Goodbye! Thanks for visiting.',
- no:a?'ما عندي إجابة مؤكدة على هذا ولا أحب أخمّن. أنا مساعد محلي وليس ذكاءً اصطناعياً خارجياً. جرّب تسأل عن جهاد أو مشاريعه أو دراسته أو رحلاته أو التواصل.':'I do not have a confirmed answer and I do not like to guess. I am a local assistant, not an external AI. Try asking about Jihad, his projects, studies, trips or contact.'};
+ me:a?'أنا '+CFG.BOT_NAME+'، مساعد جهاد داخل الموقع. أجاوبك عن جهاد وعن الموقع، وما أخمّن.':'I am '+CFG.BOT_NAME+', Jihad\'s assistant inside this site. I answer about Jihad and the site, and I do not guess.',
+ hi:a?'يا هلا ومرحبا! إيش أقدر أخدمك؟':'Hello! How can I help?',
+ thx:a?'العفو، على الرحب والسعة! في شي ثاني؟':'You are welcome! Anything else?',
+ bye:a?'الله معك! نوّرت الموقع.':'Goodbye! Thanks for visiting.',
+ no:a?'والله ما عندي جواب مؤكد على ذا، وما أحب أخمّن وأغلّطك. اسألني عن جهاد أو مشاريعه أو دراسته أو رحلاته أو التواصل.':'I do not have a confirmed answer and I would rather not guess. Try asking about Jihad, his projects, studies, trips or contact.'};
  return m[k]}
 function local(q,l,key){var t=norm(q),n;
  if(key&&R(key,l))return R(key,l);
@@ -505,16 +644,17 @@ function local(q,l,key){var t=norm(q),n;
  if(/(دراس|تعليم|جامع|كليه|مستوي|شهاد|education|study|studies|university|college|level|certificate|degree)/.test(t))return R('education',l);
  if(/(تواصل|ايميل|بريد|رقم|هاتف|جوال|تلجرام|انستغرام|انستقرام|contact|email|phone|telegram|instagram|reach)/.test(t))return R('contact',l);
  if(/(سيره|cv|resume)/.test(t))return R('cv',l);
- if(/(الساعه|الوقت|time)/.test(t))return (l==='ar'?'الوقت الآن على جهازك: ':'Time on your device: ')+new Date().toLocaleTimeString(l==='ar'?'ar':'en-US');
- if(/(التاريخ|اليوم|date|today)/.test(t))return (l==='ar'?'التاريخ اليوم: ':'Today is: ')+new Date().toLocaleDateString(l==='ar'?'ar':'en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+ if(/(الساعه|الوقت|time)/.test(t))return (l==='ar'?'الوقت ذحين على جهازك: ':'Time on your device: ')+new Date().toLocaleTimeString(l==='ar'?'ar':'en-US');
+ if(/(التاريخ|اليوم|date|today)/.test(t))return (l==='ar'?'تاريخ اليوم: ':'Today is: ')+new Date().toLocaleDateString(l==='ar'?'ar':'en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
  if(/(وين|اين|مارب|يمن|location|where|live)/.test(t))return R('loc',l);
  if(/(جهاد|jihad|about|من هو|تعريف)/.test(t))return R('about',l);
  return R('no',l)}
+var HIST=[];
 function ask(q,key){q=(q||'').trim();if(!q)return;addMsg(q,'u');
  var l=/[\u0600-\u06FF]/.test(q)?'ar':(/[a-z]/i.test(q)?'en':lang);
  var typing=addMsg('…','b');setPose('think');
- function done(t){typing.textContent=t;$('#cb').scrollTop=$('#cb').scrollHeight;setPose('happy',2400)}
- if(CFG.AI_ENDPOINT&&!key){fetch(CFG.AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,lang:l})}).then(function(r){return r.json()}).then(function(d){done(d&&d.reply?String(d.reply):local(q,l))}).catch(function(){done(local(q,l))})}
+ function done(t){typing.textContent=t;$('#cb').scrollTop=$('#cb').scrollHeight;setPose('happy',2400);S.chime();HIST.push({role:'user',content:q},{role:'assistant',content:t});HIST=HIST.slice(-8)}
+ if(CFG.AI_ENDPOINT&&!key){fetch(CFG.AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,lang:l,history:HIST})}).then(function(r){return r.json()}).then(function(d){done(d&&d.reply?String(d.reply):local(q,l))}).catch(function(){done(local(q,l))})}
  else setTimeout(function(){done(local(q,l,key))},700)}
 $('#cf').onsubmit=function(e){e.preventDefault();var i=$('#ci');var v=i.value;i.value='';ask(v)};
 $$('.chips button').forEach(function(b){b.onclick=function(){ask(b.getAttribute('data-'+lang),b.getAttribute('data-q'))}});
@@ -529,20 +669,26 @@ $('#bCv').onclick=function(){window.print()};
 $('#mf').onsubmit=function(e){e.preventDefault();var n=$('#fn').value.trim(),m=$('#fm').value.trim();if(!m)return;
  location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(lang==='ar'?'رسالة من موقعك':'Message from your site')+'&body='+encodeURIComponent(m+(n?'\n\n— '+n:''))};
 /* ---------- intro ---------- */
-var intro=$('#intro'),bar=$('#bar');
-function afterEnter(){logVisit(ss('jw6_name')||'');loadCount();greet()}
-function closeIntro(){if(intro.classList.contains('off'))return;intro.classList.add('off');ss('jw6_intro','1');
- var n=$('#inName').value.trim().slice(0,40);if(n)ss('jw6_name',n);
- setTimeout(function(){intro.style.display='none'},750);afterEnter()}
-function openIntro(){intro.style.display='flex';void intro.offsetWidth;intro.classList.remove('off');bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run')}
-bar.firstElementChild.addEventListener('animationend',function(){if(!$('#inName').value&&document.activeElement!==$('#inName'))closeIntro()});
+var dustOn=false,DP=[];
+function startDust(){if(dustOn||RM)return;var c=$('#dust'),x=c.getContext('2d'),W=c.width=innerWidth,H=c.height=innerHeight;dustOn=true;
+ if(!DP.length)for(var i=0;i<70;i++)DP.push({x:Math.random(),y:Math.random(),r:Math.random()*1.6+.4,v:Math.random()*.0004+.00008,a:Math.random()*.5+.2});
+ (function f(){if(intro.classList.contains('off')){dustOn=false;return}
+  x.clearRect(0,0,W,H);DP.forEach(function(p){p.y-=p.v*16;if(p.y<0){p.y=1;p.x=Math.random()}x.globalAlpha=p.a*(.6+.4*Math.sin(p.y*20+p.x*9));x.fillStyle='#e8cd8a';x.beginPath();x.arc(p.x*W,p.y*H,p.r,0,6.283);x.fill()});requestAnimationFrame(f)})()}
+function runProgress(){var t0=null,D=RM?500:3400,pc=$('#pc'),bi=$('#barI');pc.textContent='0';bi.style.width='0';
+ (function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/D),n=Math.round((1-Math.pow(1-k,2))*100);pc.textContent=n;bi.style.width=n+'%';if(k<1)requestAnimationFrame(f);else intro.classList.add('ready')})(performance.now())}
+function afterEnter(){logVisit(ss('jw8_name')||'');loadCount();greet();if(cur()==='home')countUp($('#v-home'))}
+function closeIntro(){if(intro.classList.contains('off'))return;ac();
+ var n=$('#inName').value.trim().slice(0,40);if(n)ss('jw8_name',n);ss('jw8_intro','1');
+ intro.classList.add('off');setTimeout(S.enter,150);
+ setTimeout(function(){if(intro.classList.contains('off'))intro.style.display='none'},1200);afterEnter()}
+function openIntro(){intro.style.display='flex';intro.classList.remove('play','ready');void intro.offsetWidth;intro.classList.remove('off');intro.classList.add('play');runProgress();startDust()}
 $('#inEnter').onclick=closeIntro;$('#inSkip').onclick=closeIntro;
 $('#inName').addEventListener('keydown',function(e){if(e.key==='Enter')closeIntro()});
 $('#rp').onclick=function(){window.scrollTo(0,0);openIntro()};
-if(window.fetch){fetch('assets/intro.mp4',{method:'HEAD'}).then(function(r){if(r.ok){var v=document.createElement('video');v.src='assets/intro.mp4';v.muted=true;v.autoplay=true;v.loop=true;v.setAttribute('playsinline','');intro.insertBefore(v,intro.firstChild);if(v.play)v.play().catch(function(){})}}).catch(function(){})}
+if(window.fetch){fetch('assets/intro.mp4',{method:'HEAD'}).then(function(r){if(r.ok){var v=document.createElement('video');v.src='assets/intro.mp4';v.muted=true;v.autoplay=true;v.loop=true;v.setAttribute('playsinline','');var w=$('#icw');w.insertBefore(v,w.firstChild);if(v.play)v.play().catch(function(){})}}).catch(function(){})}
 /* ---------- init ---------- */
 buildTrips();applyLang();hydrate(intro);loadPoses();route();observe();
-if(ss('jw6_intro')||/^#\//.test(location.hash)){intro.style.display='none';intro.classList.add('off');afterEnter()}else{openIntro()}
+if(ss('jw8_intro')||/^#\//.test(location.hash)){intro.style.display='none';intro.classList.add('off');afterEnter()}else{openIntro()}
 })();
 </script>
 </body>
