@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -11,642 +11,534 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jihad-cis.github.io/jihad/">
 <meta property="og:image" content="https://jihad-cis.github.io/jihad/assets/jihad.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jihad Mohammed Sinan Al-Wosabi","url":"https://jihad-cis.github.io/jihad/","email":"jihad7840296682005@gmail.com","jobTitle":"Computer Information Systems student","affiliation":{"@type":"CollegeOrUniversity","name":"Sheba Region University"},"address":{"@type":"PostalAddress","addressLocality":"Marib","addressCountry":"YE"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jihad Mohammed Sinan Al-Wosabi","url":"https://jihad-cis.github.io/jihad/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800;900&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0a0a0b;--gold:#d6b36a;--gold2:#f2deaa;--card:#141417;--text:#f4efe6;--mute:#a39d90;--line:rgba(214,179,106,.2);--r:22px}
+:root{--ink:#0a0a0b;--gold:#d6b36a;--gold2:#f2deaa;--card:rgba(20,20,23,.55);--line:rgba(214,179,106,.16);--txt:#f4efe6;--mut:#a39d90;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--text);font:400 16px/1.75 Inter,Cairo,system-ui,sans-serif;overflow-x:hidden}
-html[lang=ar] body{font-family:Cairo,Inter,system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px circle at var(--mx,70%) var(--my,10%),rgba(214,179,106,.10),transparent 60%)}
-.serif{font-family:'Playfair Display',Cairo,serif}
-html[lang=ar] .serif{font-family:Cairo,serif;font-weight:800}
-.wrap{max-width:1180px;margin:auto;padding:0 24px;position:relative;z-index:1}
-.mu{color:var(--mute)}
-.gold{background:linear-gradient(120deg,var(--gold2),var(--gold) 50%,#a9853f);-webkit-background-clip:text;background-clip:text;color:transparent}
-.eyebrow{color:var(--gold);letter-spacing:.28em;font-size:12px;text-transform:uppercase;font-weight:600}
-html[lang=ar] .eyebrow{letter-spacing:0;font-size:14px}
-h1{font-size:clamp(46px,8vw,104px);line-height:1.05;margin:18px 0}
-html[lang=ar] h1{line-height:1.3}
-h2{font-size:clamp(34px,5vw,60px);line-height:1.25;margin:12px 0 18px}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:99px;border:1px solid var(--gold);color:var(--text);background:transparent;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;transition:.3s}
-.btn.pri{background:linear-gradient(120deg,var(--gold2),var(--gold));color:#1a1407;border-color:transparent}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(214,179,106,.25)}
-.ib{border:1px solid var(--line);background:rgba(16,16,18,.6);color:var(--text);border-radius:99px;padding:8px 16px;font:inherit;font-size:13px;cursor:pointer;transition:.25s}
-.ib:hover{border-color:var(--gold);color:var(--gold2)}
-.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b1810,#0e0d0a);display:grid;place-items:center}
-.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(214,179,106,.06) 14px 15px)}
-.ph svg{width:44px;height:44px;stroke:var(--gold);fill:none;stroke-width:1.2;opacity:.7;position:relative}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s}
-img:not([src]){display:none}
-nav{position:fixed;top:0;inset-inline:0;z-index:50;transition:.3s}
-nav.sc{background:rgba(10,10,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
-.logo{font-weight:900;font-size:22px;color:var(--gold);text-decoration:none}
-.links{display:flex;gap:22px}
-.links a{color:var(--mute);text-decoration:none;font-size:14px;transition:.2s}
-.links a:hover,.links a.on{color:var(--gold2)}
-.tools{display:flex;gap:8px;align-items:center}
-#bg{display:none}
-@media(max-width:980px){.links{display:none}#bg{display:block}
-nav.open{background:rgba(10,10,11,.97)}
-nav.open .links{display:flex;position:absolute;top:72px;inset-inline:0;flex-direction:column;background:rgba(10,10,11,.97);padding:20px 24px;gap:16px;border-bottom:1px solid var(--line)}}
-#dots{position:fixed;inset-inline-end:16px;top:50%;transform:translateY(-50%);display:grid;gap:12px;z-index:40}
-#dots a{width:9px;height:9px;border-radius:50%;border:1px solid var(--gold);display:block;transition:.3s}
-#dots a.on{background:var(--gold);transform:scale(1.5)}
-@media(max-width:980px){#dots{display:none}}
-/* الواجهات */
-.view{min-height:100vh;padding:112px 0 50px;animation:vin .9s cubic-bezier(.2,.7,.2,1)}
-.view.leave{opacity:0;transform:translateY(-24px);filter:blur(8px);transition:.26s}
-@keyframes vin{from{opacity:0;transform:translateY(46px) scale(.98);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
-.r{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
-.r.in{opacity:1;transform:none}
-.pager{display:flex;justify-content:space-between;gap:20px;margin-top:70px;padding-top:26px;border-top:1px solid var(--line)}
-.pager a{text-decoration:none;display:block}
-.pager small{color:var(--mute);display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.pager b{font-size:24px;color:var(--gold2);transition:.3s}
-.pager a:hover b{color:var(--gold)}
-.pager .nx{text-align:end}
-/* الرئيسية */
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;min-height:68vh}
-.sub{color:var(--mute);max-width:520px;font-size:18px;margin-top:6px}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.frame{position:relative;aspect-ratio:4/5;max-width:420px;width:100%;margin-inline:auto;border-radius:240px 240px 28px 28px}
-.frame::before{content:"";position:absolute;inset:-14px;border:1px solid var(--gold);border-radius:inherit;transform:translate(18px,18px);opacity:.5}
-.frame .ph{position:absolute;inset:0;border-radius:inherit}
-.badge{position:absolute;z-index:2;background:rgba(16,16,18,.88);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-size:13px;animation:fl 6s ease-in-out infinite}
-.b1{inset-inline-start:-26px;bottom:16%}.b2{inset-inline-end:-18px;top:14%;animation-delay:-3s}
-.badge b{color:var(--gold2);display:block;font-size:15px}
-@keyframes fl{50%{transform:translateY(-10px)}}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.frame{max-width:300px}.b1{inset-inline-start:0}.b2{inset-inline-end:0}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);margin-top:50px}
-.stat{padding:30px 14px;text-align:center;border-inline-end:1px solid var(--line)}
-.stat:last-child{border:0}
-.stat b{font-size:44px;display:block;line-height:1.3}
-.stat span{color:var(--mute);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.mq{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);padding:20px 0;direction:ltr}
-.mq div{display:inline-block;animation:mq 32s linear infinite;font-size:clamp(28px,5vw,52px);font-weight:900}
-.mq span{margin:0 26px;color:transparent;-webkit-text-stroke:1px var(--gold)}
-.mq i{color:var(--gold);font-style:normal}
+body{background:var(--ink);color:var(--txt);font-family:Cairo,Inter,system-ui,sans-serif;overflow-x:hidden}
+::selection{background:rgba(214,179,106,.35)}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-thumb{background:#26262b;border-radius:9px}
+html[lang=ar] h1{line-height:1.4}
+a{color:var(--gold2)}
+.gt{background:linear-gradient(90deg,#f2deaa,#d6b36a,#f6e7c0,#d6b36a);background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 7s linear infinite}
+@keyframes shim{to{background-position:250%}}
+.aur{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.4;background:radial-gradient(circle,rgba(214,179,106,.5),transparent 70%);animation:flo 16s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:44vw;height:44vw;top:-12vw;inset-inline-start:-10vw}
+.aur i:nth-child(2){width:36vw;height:36vw;bottom:-10vw;inset-inline-end:-8vw;animation-delay:-6s}
+.aur i:nth-child(3){width:26vw;height:26vw;top:38%;inset-inline-start:44%;opacity:.18;animation-delay:-11s}
+@keyframes flo{to{transform:translate(50px,-36px) scale(1.18)}}
+.g{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.nav{position:fixed;top:14px;inset-inline:0;margin:auto;width:min(1000px,94vw);z-index:50;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:18px;background:rgba(12,12,14,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.logo{font-family:'Playfair Display',serif;font-weight:900;font-size:1.2rem;color:var(--gold2);letter-spacing:2px;text-decoration:none}
+.nlinks{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.nlinks a{padding:7px 12px;border-radius:12px;color:var(--mut);font-size:13.5px;text-decoration:none;transition:.25s}
+.nlinks a:hover{color:var(--gold2);background:rgba(214,179,106,.08)}
+.nlinks a.on{color:#0a0a0b;background:linear-gradient(135deg,var(--gold2),var(--gold));font-weight:800}
+#langb{border:1px solid var(--line);background:transparent;color:var(--gold2);border-radius:12px;padding:7px 12px;cursor:pointer;font-family:inherit;font-weight:700}
+main{width:min(1100px,92vw);margin:0 auto;padding:112px 0 80px}
+.view{display:none}
+.view.act{display:block;animation:vin .7s cubic-bezier(.2,.7,.2,1)}
+@keyframes vin{from{opacity:0;transform:translateY(26px) scale(.985)}}
+.kicker{color:var(--gold);letter-spacing:3px;font-size:.78rem;font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:900;margin:10px 0 6px}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:900;margin:6px 0 4px}
+.sub{color:var(--mut);font-size:1.05rem;max-width:640px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}
+.brow{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.8rem;color:var(--gold2);background:rgba(214,179,106,.06)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;text-decoration:none;font-family:inherit;font-weight:800;border-radius:14px;padding:12px 22px;font-size:.95rem;transition:.25s}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#0a0a0b}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(214,179,106,.25)}
+.btn.line{background:transparent;border:1px solid var(--line);color:var(--gold2)}
+.btn.line:hover{border-color:var(--gold)}
+.imgbox{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(160deg,#181820,#101014);border:1px solid var(--line);min-height:200px}
+.imgbox img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .6s}
+.imgbox img.ok{opacity:1}
+.phj{position:absolute;inset:0;display:grid;place-items:center;font-size:3rem;color:var(--gold);font-weight:900;font-family:'Playfair Display',serif;opacity:.5}
+.imgbox img.ok+.phj{display:none}
+.arch{width:min(340px,86%);aspect-ratio:3/4;border-radius:170px 170px 26px 26px;overflow:hidden;margin:22px auto;border:2px solid rgba(214,179,106,.55);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.arch .imgbox,.arch .phj{border:none;border-radius:0;min-height:0}
+.arch .imgbox{position:absolute;inset:0;border-radius:0}
+.flo{position:absolute;background:rgba(12,12,14,.85);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:.8rem;color:var(--gold2);backdrop-filter:blur(8px)}
+.f1{top:14%;inset-inline-start:6%}.f2{bottom:16%;inset-inline-end:4%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{text-align:center;padding:16px 8px}
+.stat b{display:block;font-size:1.7rem;color:var(--gold2);font-family:'Playfair Display',serif}
+.stat span{font-size:.78rem;color:var(--mut)}
+.marquee{overflow:hidden;border-block:1px solid var(--line);margin-top:28px;padding:13px 0}
+.mtrack{display:flex;gap:44px;white-space:nowrap;direction:ltr;animation:mq 24s linear infinite;color:var(--mut);font-weight:700;letter-spacing:4px;font-size:.85rem}
 @keyframes mq{to{transform:translateX(-50%)}}
-/* نبذة */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-@media(max-width:860px){.about{grid-template-columns:1fr}}
-.about>.ph{aspect-ratio:4/5;border-radius:var(--r);border:1px solid var(--line)}
-.facts{margin-top:26px;display:grid;gap:12px}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
-.facts span{color:var(--mute)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
-.steps div{border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;font-size:14px}
-.steps b{display:block;color:var(--gold);font-size:22px}
-/* مهارات */
-.acc{display:flex;gap:14px;height:420px;margin-top:34px}
-.pn{flex:1;border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:28px;overflow:hidden;cursor:pointer;transition:flex .6s cubic-bezier(.2,.7,.2,1),border-color .3s;display:flex;flex-direction:column;justify-content:flex-end}
-.pn.on{flex:3;border-color:var(--gold);background:linear-gradient(160deg,#1b1810,var(--card))}
-.pn .num{font-size:64px;line-height:1;margin-bottom:auto}
-.pn h3{font-size:26px}
-.pn p{opacity:0;max-height:0;transition:.5s;color:var(--mute)}
-.pn.on p{opacity:1;max-height:200px;margin-top:8px}
-@media(max-width:860px){.acc{flex-direction:column;height:auto}.pn,.pn.on{flex:none}.pn p{opacity:1;max-height:none;margin-top:8px}.pn .num{font-size:44px}}
-/* مشاريع */
-.grid{display:grid;gap:22px}
-.g2{grid-template-columns:1fr 1fr}
-@media(max-width:700px){.g2{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.4s}
-.card:hover{transform:translateY(-6px);border-color:var(--gold)}
-.card:hover .ph img{transform:scale(1.07)}
-.card .bd{padding:24px}
-.card h3{font-size:22px;margin-bottom:6px}
-.tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:99px;padding:3px 12px;margin-bottom:12px}
-/* تعليم */
-.banner{aspect-ratio:21/8;border-radius:var(--r);border:1px solid var(--line);margin:34px 0}
-.tl{display:grid;gap:16px;position:relative}
-.row{display:flex;gap:18px;align-items:flex-start;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--gold);margin-top:9px;flex:none;box-shadow:0 0 0 6px rgba(214,179,106,.15)}
-.dot.p{background:transparent;border:1px solid var(--gold);box-shadow:none}
-.row h3{font-size:19px}
-.chip{margin-inline-start:auto;font-size:12px;color:var(--gold2);border:1px solid var(--line);border-radius:99px;padding:3px 12px;white-space:nowrap}
-/* معرض */
-.gal{columns:3;column-gap:16px;margin-top:34px}
-@media(max-width:760px){.gal{columns:2}}
-.gal figure{break-inside:avoid;margin-bottom:16px;border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
-.gal img{width:100%;display:block;transition:transform .8s}
-.gal figure:hover img{transform:scale(1.05)}
-#gempty{margin-top:34px;padding:50px 20px;border:1px dashed var(--line);border-radius:var(--r);text-align:center}
-#lb{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.92);display:grid;place-items:center;cursor:zoom-out}
-#lb img{max-width:92vw;max-height:90vh;border-radius:14px}
-/* تواصل */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:34px}
-@media(max-width:860px){.contact{grid-template-columns:1fr}}
-.ch{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none;transition:.3s;margin-bottom:12px}
-a.ch:hover{border-color:var(--gold)}
-.ch small{color:var(--mute);display:block;font-size:12px}
-.ch span.v{direction:ltr;unicode-bidi:plaintext}
-input,textarea{width:100%;background:#0d0d0f;border:1px solid var(--line);border-radius:14px;color:var(--text);padding:14px 16px;font:inherit;margin-top:6px}
-input:focus,textarea:focus{border-color:var(--gold);outline:0}
-label{display:block;margin-bottom:14px;font-size:14px;color:var(--mute)}
-footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--mute);font-size:12px;letter-spacing:.12em;position:relative;z-index:1;direction:ltr}
-footer button{background:none;border:0;color:var(--gold);cursor:pointer;font:inherit;margin-top:10px;letter-spacing:0}
-#toast{position:fixed;bottom:26px;inset-inline:0;margin:auto;width:max-content;max-width:90vw;background:var(--gold);color:#1a1407;padding:10px 22px;border-radius:99px;font-weight:600;z-index:200;opacity:0;pointer-events:none;transition:.3s}
-#toast.on{opacity:1}
-/* الافتتاحية */
-#intro{position:fixed;inset:0;z-index:100;background:#050505;display:grid;place-items:center;text-align:center;overflow:hidden;transition:opacity .9s,visibility .9s}
-#intro.out{opacity:0;visibility:hidden}
-#intro .bg{position:absolute;inset:0;background:url(assets/jihad.jpg) center/cover;filter:blur(32px) brightness(.38) saturate(1.2);transform:scale(1.25);animation:kb 24s ease-out forwards}
-@keyframes kb{to{transform:scale(1.05)}}
-#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s}
-#intro video.on{opacity:.6}
-#intro::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 45%,transparent 0,rgba(5,5,5,.88) 78%)}
-#dust{position:absolute;inset:0;z-index:1}
-.ic{position:relative;z-index:2;padding:24px}
-.rv{opacity:0;animation:up 1.2s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)}
-@keyframes up{from{opacity:0;transform:translateY(34px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
-.ring{position:relative;width:170px;height:170px;margin:0 auto 26px}
-.ring::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--gold),transparent 35%,var(--gold2),transparent 75%,var(--gold));animation:spin 5s linear infinite}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:start}
+@media(max-width:860px){.hero,.split{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{padding:18px}
+.step b{color:var(--gold2);font-size:1.05rem}
+.step p{color:var(--mut);font-size:.85rem;margin-top:6px}
+.facts{margin-top:14px;display:grid;gap:8px}
+.facts div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:8px;font-size:.9rem}
+.facts span{color:var(--mut)}
+details{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;padding:16px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--gold);font-size:1.3rem}
+details[open] summary::after{content:'–'}
+details p{padding:0 18px 16px;color:var(--mut);font-size:.9rem;line-height:1.9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.pcard{padding:0;overflow:hidden;transition:.3s}
+.pcard:hover{transform:translateY(-4px);border-color:rgba(214,179,106,.45)}
+.pcard .imgbox{border:none;border-radius:0;height:150px}
+.pcard .in{padding:16px}
+.pcard b{color:var(--gold2)}
+.pcard p{color:var(--mut);font-size:.85rem;margin-top:6px;line-height:1.8}
+.wall{columns:3;column-gap:12px;margin-top:16px}
+@media(max-width:860px){.wall{columns:2}}@media(max-width:560px){.wall{columns:1}}
+.wall .imgbox{margin-bottom:12px;break-inside:avoid}
+.note{color:var(--mut);font-size:.85rem;margin-top:10px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.cl{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--txt);transition:.25s}
+.cl:hover{border-color:var(--gold);transform:translateY(-2px)}
+.cl .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(214,179,106,.1);color:var(--gold2);font-size:1.15rem;flex:none}
+.cl b{display:block;font-size:.9rem}.cl span{color:var(--mut);font-size:.8rem;direction:ltr;unicode-bidi:embed}
+.cbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+form{display:grid;gap:10px;margin-top:14px}
+input,textarea{background:rgba(10,10,12,.6);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--txt);font-family:inherit;font-size:.92rem}
+input:focus,textarea:focus{outline:none;border-color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:26px 0 90px;text-align:center;color:var(--mut);font-size:.75rem;letter-spacing:1.5px}
+#rp{margin-top:10px;background:none;border:1px solid var(--line);color:var(--gold2);border-radius:10px;padding:7px 14px;cursor:pointer;font-family:inherit;font-size:.78rem}
+.pager{display:flex;justify-content:space-between;margin-top:44px;gap:10px}
+.pager a{text-decoration:none;color:var(--mut);border:1px solid var(--line);border-radius:14px;padding:10px 18px;font-size:.85rem;transition:.25s}
+.pager a:hover{color:var(--gold2);border-color:var(--gold)}
+.dots{position:fixed;inset-inline-end:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:40}
+.dots a{width:9px;height:9px;border-radius:50%;background:rgba(214,179,106,.25);transition:.3s}
+.dots a.on{background:var(--gold);box-shadow:0 0 12px rgba(214,179,106,.8)}
+@media(max-width:960px){.dots{display:none}}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(1100px 700px at 50% -10%,#17130c,#0a0a0b 62%);display:flex;align-items:center;justify-content:center;transition:opacity .8s}
+#intro.out{opacity:0;pointer-events:none}
+#iv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.iwrap{position:relative;text-align:center;width:min(480px,92vw)}
+.ring{width:180px;height:180px;margin:0 auto 22px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,transparent 0 38%,#d6b36a 50%,transparent 62% 100%);animation:spin 5s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.ring .ph{position:absolute;inset:0;border-radius:50%;border:5px solid #050505}
-#intro h1{margin:10px 0;font-size:clamp(44px,10vw,110px)}
-#intro .line{color:var(--mute);font-size:clamp(15px,2.2vw,20px)}
-.nm{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.nm input{max-width:260px;text-align:center;border-radius:99px;margin:0}
-#intro .acts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-#intro .pv{font-size:12px;color:var(--mute);margin-top:16px;max-width:430px;margin-inline:auto}
-#skip{position:absolute;top:22px;inset-inline-end:22px;z-index:3}
-/* الحساب */
-dialog{margin:auto;border:1px solid var(--gold);border-radius:26px;background:rgba(16,16,18,.97);color:var(--text);width:min(440px,92vw);padding:34px 30px;overflow:visible}
-dialog::backdrop{background:rgba(0,0,0,.75);backdrop-filter:blur(6px)}
-.x{position:absolute;top:12px;inset-inline-end:16px;background:none;border:0;color:var(--mute);font-size:28px;cursor:pointer}
-.tabs{display:grid;grid-template-columns:1fr 1fr;margin:20px 0;border:1px solid var(--line);border-radius:99px;padding:4px}
-.tabs button{background:none;border:0;color:var(--mute);padding:9px;border-radius:99px;font:inherit;cursor:pointer}
-.tabs button.on{background:var(--gold);color:#1a1407;font-weight:700}
-#amsg,#cmsg{min-height:22px;font-size:13px;color:var(--gold2);margin:8px 0}
-.sm{font-size:12px;color:var(--mute);margin-top:14px;line-height:1.6}
-/* كاي */
-#kai{position:fixed;bottom:16px;left:16px;z-index:80}
-#kav{width:92px;height:108px;cursor:pointer;display:block;animation:bob 3.6s ease-in-out infinite;filter:drop-shadow(0 8px 16px rgba(0,0,0,.65));overflow:visible}
-#kav.jump{animation:jump .7s ease}
+.ring>div{width:100%;height:100%;border-radius:50%;overflow:hidden;position:relative;background:#141417}
+.ring img{width:100%;height:100%;object-fit:cover;opacity:0}.ring img.ok{opacity:1}
+.itxt{font-size:.85rem;color:var(--gold);letter-spacing:4px;font-weight:700}
+#intro h1{font-size:clamp(2.6rem,8vw,4rem);margin:8px 0}
+#inName{width:100%;text-align:center;margin-top:18px}
+.ibtns{display:flex;gap:10px;justify-content:center;margin-top:14px}
+#inSkip{position:absolute;top:22px;inset-inline-end:22px;background:none;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:8px 18px;cursor:pointer;font-family:inherit;font-size:.85rem}
+.ibar{height:2px;background:rgba(214,179,106,.2);border-radius:2px;margin-top:26px;overflow:hidden}
+.ibar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold2),var(--gold));animation:load 5.5s linear forwards}
+@keyframes load{to{width:100%}}
+.kai{position:fixed;bottom:18px;inset-inline-start:18px;z-index:60}
+#kaiBtn{width:66px;height:66px;border-radius:50%;border:1px solid var(--line);background:rgba(12,12,14,.85);backdrop-filter:blur(10px);cursor:pointer;animation:bob 3.4s ease-in-out infinite;transition:.3s;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+#kaiBtn:hover{transform:scale(1.07)}
 @keyframes bob{50%{transform:translateY(-6px)}}
-@keyframes jump{0%,100%{transform:none}35%{transform:translateY(-34px) scale(1.06)}60%{transform:translateY(0) scaleY(.92)}}
-#kav .eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
-@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
-#kav .arm{transform-origin:88px 108px;animation:armi 3.6s ease-in-out infinite}
-@keyframes armi{50%{transform:rotate(-6deg)}}
-#kav.wave .arm{animation:wv .45s ease-in-out 4}
-@keyframes wv{0%,100%{transform:rotate(8deg)}50%{transform:rotate(-34deg)}}
-#kav.talk .mo{display:block!important}
-#kav.talk .sm2{display:none}
-#kav .mo{transform-box:fill-box;transform-origin:center;animation:tk .26s ease-in-out infinite alternate}
-@keyframes tk{from{transform:scaleY(.25)}to{transform:scaleY(1.1)}}
-#kb{position:absolute;bottom:112px;left:0;width:max-content;max-width:230px;background:var(--gold);color:#1a1407;padding:8px 14px;border-radius:16px 16px 16px 4px;font-size:13px;font-weight:600;line-height:1.5;opacity:0;transform:translateY(8px);transition:.35s;pointer-events:none}
-#kb.on{opacity:1;transform:none}
-#kc{position:fixed;bottom:134px;left:16px;width:min(360px,calc(100vw - 32px));height:min(470px,62vh);background:rgba(16,16,18,.97);border:1px solid var(--gold);border-radius:22px;display:flex;flex-direction:column;z-index:80;overflow:hidden;backdrop-filter:blur(10px)}
-#kc header{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--gold2)}
-#kc header button{background:none;border:0;color:var(--mute);font-size:22px;cursor:pointer}
-#kmsg{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
-#kmsg div{max-width:86%;padding:9px 13px;border-radius:14px;font-size:14px;line-height:1.6;white-space:pre-wrap}
-#kmsg .b{background:#1c1b17;border:1px solid var(--line);align-self:flex-start}
-#kmsg .m{background:var(--gold);color:#1a1407;align-self:flex-end}
-#kchips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}
-#kchips button{font:inherit;font-size:12px;background:none;border:1px solid var(--line);color:var(--gold2);border-radius:99px;padding:4px 11px;cursor:pointer}
-#kchips button:hover{border-color:var(--gold)}
-#kf{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
-#kf input{margin:0;padding:10px 14px;border-radius:99px}
-#kf button{padding:8px 16px}
-.note{font-size:11px;color:var(--mute);padding:0 14px 8px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.r{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
-@media print{#intro,nav,#dots,#kai,#kc,.btn,.ib,dialog,.mq,#lb,#toast,body::before,footer button,.noprint{display:none!important}
-.view[hidden]{display:block!important}.view{min-height:0;padding:20px 0;page-break-inside:avoid}
-body{background:#fff;color:#000}.gold{background:none;color:#7a5c14;-webkit-text-fill-color:#7a5c14}
-.r{opacity:1!important;transform:none!important}.card,.row,.ch,.pn{background:#fff;border-color:#ccc}.mu,.sub{color:#444}.pn p{opacity:1;max-height:none}.acc{height:auto;flex-wrap:wrap}}
+#kaiBtn.hi{animation:jump .8s ease}
+@keyframes jump{30%{transform:translateY(-14px)}60%{transform:translateY(0)}80%{transform:translateY(-6px)}}
+.eye{transform-origin:center;transform-box:fill-box;animation:blink 4.6s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.mouth{transform-origin:center;transform-box:fill-box}
+.talking .mouth{animation:talk .3s alternate infinite}
+@keyframes talk{to{transform:scaleY(1.6)}}
+.tip{position:absolute;bottom:76px;inset-inline-start:0;max-width:250px;background:rgba(12,12,14,.94);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:12.5px;color:var(--gold2);opacity:0;transform:translateY(8px);transition:.4s;pointer-events:none}
+.tip.on{opacity:1;transform:none}
+#chat{position:fixed;bottom:96px;inset-inline-start:18px;width:min(350px,92vw);max-height:70vh;z-index:70;display:flex;flex-direction:column;background:rgba(12,12,14,.94);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.chead{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-weight:800;color:var(--gold2);font-size:.9rem}
+.chead button{background:none;border:none;color:var(--mut);cursor:pointer;font-size:1.1rem}
+#log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:9px;min-height:200px}
+.msg{max-width:85%;padding:9px 13px;border-radius:14px;font-size:.85rem;line-height:1.7;white-space:pre-line}
+.m-k{background:#191920;border:1px solid var(--line);align-self:flex-start}
+.m-u{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#0a0a0b;align-self:flex-end;font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.chips button{background:rgba(214,179,106,.08);border:1px solid var(--line);color:var(--gold2);border-radius:999px;padding:5px 12px;font-size:.75rem;cursor:pointer;font-family:inherit}
+.crow{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--line)}
+#chatIn{flex:1}
+#chatSend{background:linear-gradient(135deg,var(--gold2),var(--gold));border:none;border-radius:12px;padding:0 18px;font-weight:800;cursor:pointer;color:#0a0a0b;font-family:inherit}
+.rv{opacity:0;transform:translateY(22px);transition:all .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.nav,.dots,.kai,.tip,#chat,#intro,.pager,.marquee,.aur{display:none!important}.view{display:block!important}body{background:#fff;color:#111}.g,.pcard{background:#fff;border-color:#ddd}.gt{color:#8a6a2f;-webkit-text-fill-color:#8a6a2f}.sub,.note,p,span{color:#333}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M3 17l5-5 4 4 3-3 6 6"/></symbol></svg>
+<div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
 
-<!-- الافتتاحية -->
-<div id="intro" role="dialog" aria-label="Welcome">
-  <div class="bg"></div>
-  <video id="iv" muted playsinline loop autoplay preload="metadata"><source src="assets/intro.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
-  <canvas id="dust"></canvas>
-  <button class="ib" id="skip" data-ar="تخطّي ←" data-en="Skip →"></button>
-  <div class="ic">
-    <div class="ring rv" style="--d:.4s"><div class="ph"><b class="serif gold" style="font-size:70px;position:relative">J</b><img data-img="jihad" alt=""></div></div>
-    <div class="eyebrow rv" style="--d:1s" data-ar="أهلاً بك · WELCOME" data-en="WELCOME · أهلاً بك"></div>
-    <h1 class="serif rv" style="--d:1.5s"><span data-ar="جهاد" data-en="Jihad"></span> <span class="gold" data-ar="الوصابي" data-en="Al-Wosabi"></span></h1>
-    <p class="line rv" style="--d:2.2s" data-ar="طالب نظم معلومات حاسوبية · مأرب، اليمن" data-en="Computer Information Systems · Marib, Yemen"></p>
-    <div class="nm rv" style="--d:2.8s"><input id="vn" maxlength="40" autocomplete="given-name" placeholder="" aria-label="name"></div>
-    <div class="acts rv" style="--d:3.1s">
-      <button class="btn pri" id="enter" data-ar="ادخل الموقع" data-en="Enter the site"></button>
-      <button class="btn" id="acc" data-ar="حساب (اختياري)" data-en="Account (optional)"></button>
+<section id="intro">
+  <video id="iv" muted loop playsinline hidden></video>
+  <button id="inSkip" data-ar="تخطّي ←" data-en="Skip →">تخطّي ←</button>
+  <div class="iwrap">
+    <div class="ring"><div>
+      <img data-img="jihad" alt="">
+      <span class="phj">ج</span>
+    </div></div>
+    <div class="itxt">WELCOME · أهلاً بك</div>
+    <h1><span data-ar="جهاد" data-en="Jihad">جهاد</span> <span class="gt" data-ar="الوصابي" data-en="Al-Wosabi">الوصابي</span></h1>
+    <p class="sub" style="margin:0 auto" data-ar="طالب نظم معلومات حاسوبية · مأرب، اليمن" data-en="Computer Information Systems student · Marib, Yemen">طالب نظم معلومات حاسوبية · مأرب، اليمن</p>
+    <input id="inName" data-ph-ar="اسمك (اختياري)" data-ph-en="Your name (optional)" placeholder="اسمك (اختياري)">
+    <div class="ibtns">
+      <button class="btn gold" id="inEnter" data-ar="ادخل الموقع ✦" data-en="Enter site ✦">ادخل الموقع ✦</button>
     </div>
-    <p class="pv rv" style="--d:3.4s" id="pv"></p>
+    <div class="ibar"><i></i></div>
   </div>
-</div>
+</section>
 
-<nav id="nav">
-  <div class="wrap">
-    <a class="logo serif" href="#/home">J·W</a>
-    <div class="links">
-      <a href="#/home" data-ar="الرئيسية" data-en="Home"></a>
-      <a href="#/about" data-ar="نبذة" data-en="About"></a>
-      <a href="#/skills" data-ar="المهارات" data-en="Skills"></a>
-      <a href="#/projects" data-ar="المشاريع" data-en="Projects"></a>
-      <a href="#/education" data-ar="التعليم" data-en="Education"></a>
-      <a href="#/gallery" data-ar="المعرض" data-en="Gallery"></a>
-      <a href="#/contact" data-ar="تواصل" data-en="Contact"></a>
-    </div>
-    <div class="tools">
-      <button class="ib" id="ub"></button>
-      <button class="ib" id="lg">EN</button>
-      <button class="ib" id="bg" aria-label="menu">☰</button>
-    </div>
+<nav class="nav">
+  <a class="logo" href="#/home">J·W</a>
+  <div class="nlinks" id="nl">
+    <a href="#/home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+    <a href="#/about" data-ar="عني" data-en="About">عني</a>
+    <a href="#/skills" data-ar="المهارات" data-en="Skills">المهارات</a>
+    <a href="#/projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+    <a href="#/education" data-ar="الدراسة" data-en="Education">الدراسة</a>
+    <a href="#/gallery" data-ar="المعرض" data-en="Gallery">المعرض</a>
+    <a href="#/contact" data-ar="تواصل" data-en="Contact">تواصل</a>
   </div>
+  <button id="langb">EN</button>
 </nav>
-<div id="dots"></div>
+
+<div class="dots" id="dots"></div>
 
 <main>
-<!-- 1 الرئيسية -->
-<section class="view" id="v-home"><div class="wrap">
+<!-- HOME -->
+<section class="view" id="v-home">
   <div class="hero">
-    <div>
-      <div class="eyebrow r" data-ar="CIS · المستوى الثالث · جامعة إقليم سبأ" data-en="CIS · LEVEL 3 · SHEBA REGION UNIVERSITY"></div>
-      <h1 class="serif r"><span data-ar="جهاد" data-en="Jihad"></span><br><span class="gold" data-ar="الوصابي" data-en="Al-Wosabi"></span></h1>
-      <p class="sub r" data-ar="طالب نظم معلومات حاسوبية. أحلّل، أنظّم، أطوّر وأصمّم حلولاً رقمية واضحة." data-en="Computer Information Systems student. I analyze, structure, develop and design clear digital solutions."></p>
-      <div class="cta r">
-        <a class="btn pri" href="#/projects" data-ar="شاهد أعمالي" data-en="View my work"></a>
-        <a class="btn" href="#/contact" data-ar="تواصل معي" data-en="Get in touch"></a>
+    <div class="g rv">
+      <div class="kicker">CIS · CLASS L3</div>
+      <h1><span data-ar="جهاد" data-en="Jihad">جهاد</span> <span class="gt" data-ar="الوصابي" data-en="Al-Wosabi">الوصابي</span></h1>
+      <p class="sub" data-ar="طالب نظم معلومات حاسوبية في كلية الحاسوب — جامعة إقليم سبأ. أحلل المشكلات، أصمّم قواعد البيانات، وأبني حلولاً واضحة." data-en="Computer Information Systems student at the College of Computer — Sheba Region University. I analyze problems, design databases, and build clear solutions.">طالب نظم معلومات حاسوبية في كلية الحاسوب — جامعة إقليم سبأ. أحلل المشكلات، أصمّم قواعد البيانات، وأبني حلولاً واضحة.</p>
+      <div class="brow"><span class="chip">CIS · L3</span><span class="chip" data-ar="كلية الحاسوب" data-en="College of Computer">كلية الحاسوب</span><span class="chip" data-ar="مأرب · اليمن" data-en="Marib · Yemen">مأرب · اليمن</span></div>
+      <div class="brow">
+        <a class="btn gold" href="#/projects" data-ar="استكشف أعمالي" data-en="Explore my work">استكشف أعمالي</a>
+        <a class="btn line" href="#/contact" data-ar="تواصل معي" data-en="Contact me">تواصل معي</a>
       </div>
     </div>
-    <div class="frame r">
-      <div class="ph"><b class="serif gold" style="font-size:120px;position:relative">J</b><img data-img="jihad" alt="Jihad Al-Wosabi"></div>
-      <div class="badge b1"><b>CIS · L3</b><span class="mu" data-ar="كلية الحاسوب" data-en="College of Computer"></span></div>
-      <div class="badge b2"><b data-ar="مأرب" data-en="Marib"></b><span class="mu" data-ar="اليمن" data-en="Yemen"></span></div>
+    <div class="imgbox rv" style="min-height:420px">
+      <img data-img="jihad" alt="Jihad Al-Wosabi">
+      <span class="phj">ج</span>
+      <div class="flo f1" data-ar="نظم معلومات حاسوبية" data-en="Computer Information Systems">نظم معلومات حاسوبية</div>
+      <div class="flo f2" data-ar="مأرب · اليمن 🇾🇪" data-en="Marib · Yemen 🇾🇪">مأرب · اليمن 🇾🇪</div>
     </div>
   </div>
-  <div class="stats r">
-    <div class="stat"><b class="serif gold">4</b><span data-ar="مشاريع" data-en="Projects"></span></div>
-    <div class="stat"><b class="serif gold">3</b><span data-ar="المستوى الدراسي" data-en="Study level"></span></div>
-    <div class="stat"><b class="serif gold">4</b><span data-ar="ركائز مهارية" data-en="Skill pillars"></span></div>
-    <div class="stat"><b class="serif gold" id="vcount">2</b><span id="vlabel" data-ar="لغتان للموقع" data-en="Site languages"></span></div>
+  <div class="stats rv">
+    <div class="g stat"><b>4</b><span data-ar="مشاريع معروضة" data-en="Projects shown">مشاريع معروضة</span></div>
+    <div class="g stat"><b>3</b><span data-ar="المستوى الدراسي" data-en="Academic level">المستوى الدراسي</span></div>
+    <div class="g stat"><b>4</b><span data-ar="مسارات مهارية" data-en="Skill pillars">مسارات مهارية</span></div>
+    <div class="g stat"><b id="vc">—</b><span data-ar="زيارات الموقع" data-en="Site visits">زيارات الموقع</span></div>
   </div>
-  <div class="mq" aria-hidden="true"><div><span>ANALYZE</span><i>✦</i><span>STRUCTURE</span><i>✦</i><span>DEVELOP</span><i>✦</i><span>DESIGN</span><i>✦</i><span>ANALYZE</span><i>✦</i><span>STRUCTURE</span><i>✦</i><span>DEVELOP</span><i>✦</i><span>DESIGN</span><i>✦</i></div></div>
-</div></section>
+  <div class="marquee rv"><div class="mtrack">
+    <span>ANALYZE ✦ STRUCTURE ✦ DEVELOP ✦ DESIGN ✦</span><span>ANALYZE ✦ STRUCTURE ✦ DEVELOP ✦ DESIGN ✦</span>
+  </div></div>
+</section>
 
-<!-- 2 نبذة -->
-<section class="view" id="v-about" hidden><div class="wrap">
-  <div class="about">
-    <div class="ph r"><svg><use href="#i-img"/></svg><img data-img="about" alt=""></div>
-    <div>
-      <div class="eyebrow r" data-ar="نبذة" data-en="About"></div>
-      <h2 class="serif gold r" data-ar="أفهم المشكلة أولاً" data-en="Understanding comes first"></h2>
-      <p class="mu r" data-ar="أنا جهاد محمد سنان الوصابي، طالب في المستوى الثالث بتخصص نظم المعلومات الحاسوبية (CIS) في كلية الحاسوب بجامعة إقليم سبأ، مأرب. أبدأ بفهم المشكلة، ثم أنظّمها في نموذج واضح، ثم أبنيها وأصمّمها." data-en="I'm Jihad Mohammed Sinan Al-Wosabi, a Level 3 Computer Information Systems (CIS) student at the College of Computer, Sheba Region University, Marib. I start by understanding the problem, then structure it into a clear model, then build and design it."></p>
-      <div class="steps r"><div><b>01</b><span data-ar="أفهم" data-en="Understand"></span></div><div><b>02</b><span data-ar="أنظّم" data-en="Structure"></span></div><div><b>03</b><span data-ar="أبني" data-en="Build"></span></div></div>
-      <div class="facts r">
-        <div><span data-ar="الاسم" data-en="Name"></span><b data-ar="جهاد محمد سنان الوصابي" data-en="Jihad Mohammed Sinan Al-Wosabi"></b></div>
-        <div><span data-ar="الجامعة" data-en="University"></span><a href="https://www.usr.edu.ye/" target="_blank" rel="noopener" data-ar="جامعة إقليم سبأ" data-en="Sheba Region University"></a></div>
-        <div><span data-ar="التخصص" data-en="Major"></span><b data-ar="نظم المعلومات الحاسوبية · المستوى 3" data-en="CIS · Level 3"></b></div>
-        <div><span data-ar="المكان" data-en="Location"></span><b data-ar="مأرب، اليمن" data-en="Marib, Yemen"></b></div>
+<!-- ABOUT -->
+<section class="view" id="v-about">
+  <div class="kicker rv">ABOUT · من أنا</div>
+  <h2 class="rv"><span data-ar="طالب يحب" data-en="A student who loves">طالب يحب</span> <span class="gt" data-ar="الأنظمة والبيانات" data-en="systems & data">الأنظمة والبيانات</span></h2>
+  <div class="split" style="margin-top:16px">
+    <div class="imgbox rv" style="min-height:340px">
+      <img data-img="about" alt=""><span class="phj">ع</span>
+    </div>
+    <div class="g rv">
+      <p style="line-height:2;color:#d9d3c7" data-ar="أنا جهاد محمد سنان الوصابي، طالب في المستوى الثالث — قسم نظم المعلومات الحاسوبية (CIS)، كلية الحاسوب، جامعة إقليم سبأ في مأرب، اليمن. اهتمامي هو فهم المشكلة أولًا، ثم تحويلها إلى نموذج بيانات واضح، ثم واجهة سهلة تعرض المعلومة الصح في وقتها." data-en="I am Jihad Mohammed Sinan Al-Wosabi, a Level 3 student in Computer Information Systems (CIS) at the College of Computer, Sheba Region University, Marib, Yemen. My focus: understand the problem first, turn it into a clean data model, then an easy interface that shows the right information at the right time.">أنا جهاد محمد سنان الوصابي، طالب في المستوى الثالث — قسم نظم المعلومات الحاسوبية (CIS)، كلية الحاسوب، جامعة إقليم سبأ في مأرب، اليمن. اهتمامي هو فهم المشكلة أولًا، ثم تحويلها إلى نموذج بيانات واضح، ثم واجهة سهلة تعرض المعلومة الصح في وقتها.</p>
+      <div class="facts">
+        <div><span data-ar="الاسم الكامل" data-en="Full name">الاسم الكامل</span><b>Jihad Mohammed Sinan Al-Wosabi</b></div>
+        <div><span data-ar="التخصص" data-en="Major">التخصص</span><b data-ar="نظم المعلومات الحاسوبية" data-en="Computer Information Systems">نظم المعلومات الحاسوبية</b></div>
+        <div><span data-ar="الجامعة" data-en="University">الجامعة</span><b data-ar="جامعة إقليم سبأ — مأرب" data-en="Sheba Region University — Marib">جامعة إقليم سبأ — مأرب</b></div>
+        <div><span data-ar="الحالة" data-en="Status">الحالة</span><b data-ar="طالب — المستوى الثالث" data-en="Student — Level 3">طالب — المستوى الثالث</b></div>
       </div>
+      <div style="margin-top:14px"><a class="btn line" href="https://www.usr.edu.ye/" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗" data-en="University site ↗">موقع الجامعة ↗</a></div>
     </div>
   </div>
-</div></section>
-
-<!-- 3 مهارات -->
-<section class="view" id="v-skills" hidden><div class="wrap">
-  <div class="eyebrow r" data-ar="المهارات" data-en="Skills"></div>
-  <h2 class="serif gold r" data-ar="أربع ركائز" data-en="Four pillars"></h2>
-  <div class="acc r" id="acc4">
-    <div class="pn on" tabindex="0"><div class="num serif gold">01</div><h3>ANALYZE</h3><p data-ar="فهم المتطلبات وتفكيك النظام إلى أجزاء واضحة." data-en="Understanding requirements and breaking a system into clear parts."></p></div>
-    <div class="pn" tabindex="0"><div class="num serif gold">02</div><h3>STRUCTURE</h3><p data-ar="تنظيم البيانات والعلاقات في نماذج قواعد بيانات." data-en="Organizing data and relations into database models."></p></div>
-    <div class="pn" tabindex="0"><div class="num serif gold">03</div><h3>DEVELOP</h3><p data-ar="تحويل النماذج إلى صفحات وحلول تعمل." data-en="Turning models into working pages and solutions."></p></div>
-    <div class="pn" tabindex="0"><div class="num serif gold">04</div><h3>DESIGN</h3><p data-ar="واجهات نظيفة وتجربة استخدام مريحة." data-en="Clean interfaces and a comfortable experience."></p></div>
+  <div class="steps">
+    <div class="g step rv"><b>01 · <span data-ar="أحلل" data-en="Analyze">أحلل</span></b><p data-ar="أفهم المتطلب الحقيقي قبل أي كود أو مخطط." data-en="Understand the real requirement before any code or diagram.">أفهم المتطلب الحقيقي قبل أي كود أو مخطط.</p></div>
+    <div class="g step rv"><b>02 · <span data-ar="أُنظّم" data-en="Structure">أُنظّم</span></b><p data-ar="أحوّل الفكرة إلى كيانات وعلاقات ومخطط ERD مرتب." data-en="Turn the idea into entities, relations and a clean ERD.">أحوّل الفكرة إلى كيانات وعلاقات ومخطط ERD مرتب.</p></div>
+    <div class="g step rv"><b>03 · <span data-ar="أبني" data-en="Build">أبني</span></b><p data-ar="أنفّذ الحل وأعرضه بواجهة واضحة تحترم المستخدم." data-en="Implement the solution and present it in a clear interface.">أنفّذ الحل وأعرضه بواجهة واضحة تحترم المستخدم.</p></div>
   </div>
-</div></section>
+</section>
 
-<!-- 4 مشاريع -->
-<section class="view" id="v-projects" hidden><div class="wrap">
-  <div class="eyebrow r" data-ar="المشاريع" data-en="Projects"></div>
-  <h2 class="serif gold r" data-ar="أعمال مختارة" data-en="Selected work"></h2>
-  <div class="grid g2" style="margin-top:34px">
-    <article class="card r"><div class="ph" style="aspect-ratio:16/10"><svg><use href="#i-img"/></svg><img data-img="p-hotel" alt=""></div><div class="bd"><span class="tag" data-ar="نموذج مفاهيمي" data-en="Conceptual model"></span><h3 data-ar="نظام فندق" data-en="Hotel system"></h3><p class="mu" data-ar="نموذج مفاهيمي لنظام إدارة فندق." data-en="A conceptual model of a hotel management system."></p></div></article>
-    <article class="card r"><div class="ph" style="aspect-ratio:16/10"><svg><use href="#i-img"/></svg><img data-img="p-hospital" alt=""></div><div class="bd"><span class="tag" data-ar="نموذج مفاهيمي" data-en="Conceptual model"></span><h3 data-ar="نظام مستشفى" data-en="Hospital system"></h3><p class="mu" data-ar="نموذج مفاهيمي لنظام إدارة مستشفى." data-en="A conceptual model of a hospital management system."></p></div></article>
-    <article class="card r"><div class="ph" style="aspect-ratio:16/10"><svg><use href="#i-img"/></svg><img data-img="p-cafe" alt=""></div><div class="bd"><span class="tag" data-ar="نموذج مفاهيمي" data-en="Conceptual model"></span><h3 data-ar="نظام مقهى" data-en="Café system"></h3><p class="mu" data-ar="نموذج مفاهيمي لنظام مقهى." data-en="A conceptual model of a café system."></p></div></article>
-    <article class="card r"><div class="ph" style="aspect-ratio:16/10"><svg><use href="#i-img"/></svg><img data-img="p-database" alt=""></div><div class="bd"><span class="tag" data-ar="تطبيقي" data-en="Applied"></span><h3 data-ar="نماذج قواعد بيانات" data-en="Database models"></h3><p class="mu" data-ar="نماذج قواعد بيانات تطبيقية." data-en="Applied database models."></p></div></article>
+<!-- SKILLS -->
+<section class="view" id="v-skills">
+  <div class="kicker rv">SKILLS · القدرات</div>
+  <h2 class="rv"><span data-ar="أربع مسارات" data-en="Four pillars">أربع مسارات</span> <span class="gt" data-ar="أعمل عليها" data-en="I work on">أعمل عليها</span></h2>
+  <div style="margin-top:16px" class="rv">
+    <details open><summary data-ar="تحليل النظم" data-en="Systems analysis">تحليل النظم</summary><p data-ar="جمع المتطلبات من المستخدم، دراسة سير العمل الحالي، وتحديد المدخلات والمخرجات والعمليات قبل البناء." data-en="Gathering user requirements, studying the current workflow, and defining inputs, outputs and processes before building.">جمع المتطلبات من المستخدم، دراسة سير العمل الحالي، وتحديد المدخلات والمخرجات والعمليات قبل البناء.</p></details>
+    <details><summary data-ar="تصميم قواعد البيانات" data-en="Database design">تصميم قواعد البيانات</summary><p data-ar="مخططات ERD، تحديد الكيانات والعلاقات، التطبيع (Normalization) لتجنب تكرار البيانات وضمان سلامتها." data-en="ERD diagrams, entities and relations, and normalization to avoid duplication and keep data consistent.">مخططات ERD، تحديد الكيانات والعلاقات، التطبيع (Normalization) لتجنب تكرار البيانات وضمان سلامتها.</p></details>
+    <details><summary data-ar="التطوير" data-en="Development">التطوير</summary><p data-ar="أساسيات SQL والتعامل مع الجداول والاستعلامات، وأساسيات الويب HTML لبناء صفحات منظمة." data-en="SQL basics with tables and queries, plus web basics with HTML to build organized pages.">أساسيات SQL والتعامل مع الجداول والاستعلامات، وأساسيات الويب HTML لبناء صفحات منظمة.</p></details>
+    <details><summary data-ar="التصميم والعرض" data-en="Design & presentation">التصميم والعرض</summary><p data-ar="ترتيب المعلومة بشكل واضح، اختيار الألوان والخطوط، وتقديم المشروع بعرض مقنع." data-en="Organizing information clearly, choosing colors and fonts, and presenting projects convincingly.">ترتيب المعلومة بشكل واضح، اختيار الألوان والخطوط، وتقديم المشروع بعرض مقنع.</p></details>
   </div>
-</div></section>
+</section>
 
-<!-- 5 تعليم -->
-<section class="view" id="v-education" hidden><div class="wrap">
-  <div class="eyebrow r" data-ar="التعليم" data-en="Education"></div>
-  <h2 class="serif gold r" data-ar="الدراسة والشهادات" data-en="Study & certificates"></h2>
-  <div class="ph banner r"><svg><use href="#i-img"/></svg><img data-img="college" alt=""></div>
-  <div class="tl">
-    <div class="row r"><i class="dot"></i><div><h3 data-ar="نظم المعلومات الحاسوبية · المستوى 3" data-en="Computer Information Systems · Level 3"></h3><p class="mu" data-ar="كلية الحاسوب، جامعة إقليم سبأ، مأرب" data-en="College of Computer, Sheba Region University, Marib"></p></div><span class="chip" data-ar="قيد الدراسة" data-en="In progress"></span></div>
-    <div class="row r"><i class="dot p"></i><div><h3>ICDL</h3></div><span class="chip" data-ar="الوثيقة قيد الإضافة" data-en="Document pending"></span></div>
-    <div class="row r"><i class="dot p"></i><div><h3 data-ar="دبلوم اللغة الإنجليزية" data-en="English diploma"></h3></div><span class="chip" data-ar="الوثيقة قيد الإضافة" data-en="Document pending"></span></div>
-    <div class="row r"><i class="dot p"></i><div><h3 data-ar="دبلوم الكهرباء" data-en="Electricity diploma"></h3></div><span class="chip" data-ar="الوثيقة قيد الإضافة" data-en="Document pending"></span></div>
+<!-- PROJECTS -->
+<section class="view" id="v-projects">
+  <div class="kicker rv">PROJECTS · الأعمال</div>
+  <h2 class="rv"><span data-ar="نماذج" data-en="Conceptual">نماذج</span> <span class="gt" data-ar="تطبيقية" data-en="models I built">تطبيقية</span></h2>
+  <p class="sub rv" data-ar="نماذج مفاهيمية صمّمتها ضمن دراسة قواعد البيانات وتحليل النظم." data-en="Conceptual models I designed within database and systems-analysis coursework.">نماذج مفاهيمية صمّمتها ضمن دراسة قواعد البيانات وتحليل النظم.</p>
+  <div class="cards">
+    <div class="g pcard rv"><div class="imgbox"><img data-img="p-hotel" alt=""><span class="phj">ف</span></div><div class="in"><b data-ar="نموذج نظام فندق" data-en="Hotel system model">نموذج نظام فندق</b><p data-ar="كيانات: النزلاء، الغرف، الحجوزات، الفواتير — مع العلاقات وحالات الغرفة." data-en="Entities: guests, rooms, bookings, invoices — with relations and room states.">كيانات: النزلاء، الغرف، الحجوزات، الفواتير — مع العلاقات وحالات الغرفة.</p></div></div>
+    <div class="g pcard rv"><div class="imgbox"><img data-img="p-hospital" alt=""><span class="phj">م</span></div><div class="in"><b data-ar="نموذج نظام مستشفى" data-en="Hospital system model">نموذج نظام مستشفى</b><p data-ar="المرضى، الأطباء، المواعيد، الملف الطبي — تركيز على الخصوصية ودقة السجلات." data-en="Patients, doctors, appointments, medical records — focused on privacy and record accuracy.">المرضى، الأطباء، المواعيد، الملف الطبي — تركيز على الخصوصية ودقة السجلات.</p></div></div>
+    <div class="g pcard rv"><div class="imgbox"><img data-img="p-cafe" alt=""><span class="phj">ق</span></div><div class="in"><b data-ar="نموذج نظام مقهى" data-en="Café system model">نموذج نظام مقهى</b><p data-ar="المنيو، الطلبات، الطاولات، المدفوعات — نموذج خفيف يشرح دورة الطلب كاملة." data-en="Menu, orders, tables, payments — a light model covering the full order cycle.">المنيو، الطلبات، الطاولات، المدفوعات — نموذج خفيف يشرح دورة الطلب كاملة.</p></div></div>
+    <div class="g pcard rv"><div class="imgbox"><img data-img="p-database" alt=""><span class="phj">ق‌پ</span></div><div class="in"><b data-ar="نماذج قواعد بيانات" data-en="Database models">نماذج قواعد بيانات</b><p data-ar="تطبيقات على التطبيع والعلاقات وضمان عدم تكرار البيانات داخل الجداول." data-en="Applied work on normalization, relations, and keeping tables duplication-free.">تطبيقات على التطبيع والعلاقات وضمان عدم تكرار البيانات داخل الجداول.</p></div></div>
   </div>
-</div></section>
+</section>
 
-<!-- 6 معرض -->
-<section class="view" id="v-gallery" hidden><div class="wrap">
-  <div class="eyebrow r" data-ar="المعرض" data-en="Gallery"></div>
-  <h2 class="serif gold r" data-ar="لحظات ومحطات" data-en="Moments & places"></h2>
-  <div class="gal" id="gal">
-    <figure hidden><img data-img="g1" alt=""></figure><figure hidden><img data-img="g2" alt=""></figure><figure hidden><img data-img="g3" alt=""></figure>
-    <figure hidden><img data-img="g4" alt=""></figure><figure hidden><img data-img="g5" alt=""></figure><figure hidden><img data-img="g6" alt=""></figure>
-  </div>
-  <p id="gempty" class="mu" data-ar="المعرض قيد الإعداد، ستظهر الصور هنا قريباً." data-en="The gallery is being prepared. Photos will appear here soon."></p>
-</div></section>
-
-<!-- 7 تواصل -->
-<section class="view" id="v-contact" hidden><div class="wrap">
-  <div class="eyebrow r" data-ar="تواصل" data-en="Contact"></div>
-  <h2 class="serif gold r" data-ar="خلنا نتكلم" data-en="Let's talk"></h2>
-  <div class="contact">
-    <div class="r">
-      <a class="ch" href="mailto:jihad7840296682005@gmail.com"><div><small data-ar="البريد" data-en="Email"></small><span class="v">jihad7840296682005@gmail.com</span></div><span>✉</span></a>
-      <a class="ch" href="tel:+967784029668"><div><small data-ar="الهاتف" data-en="Phone"></small><span class="v">+967 784 029 668</span></div><span>☎</span></a>
-      <a class="ch" href="https://t.me/ji7840" target="_blank" rel="noopener"><div><small>Telegram</small><span class="v">@ji7840</span></div><span>↗</span></a>
-      <a class="ch" href="https://www.instagram.com/Ji.20h/" target="_blank" rel="noopener"><div><small>Instagram</small><span class="v">@Ji.20h</span></div><span>↗</span></a>
-      <div class="cta noprint">
-        <button class="btn" id="cp" data-ar="نسخ البريد" data-en="Copy email"></button>
-        <button class="btn" id="vc" data-ar="حفظ جهة الاتصال" data-en="Save contact"></button>
-        <button class="btn" id="sh" data-ar="مشاركة" data-en="Share"></button>
-        <button class="btn pri" id="pr" data-ar="تحميل السيرة (PDF)" data-en="Download CV (PDF)"></button>
-      </div>
+<!-- EDUCATION -->
+<section class="view" id="v-education">
+  <div class="kicker rv">EDUCATION · التعليم</div>
+  <h2 class="rv"><span data-ar="مسيرتي" data-en="My academic">مسيرتي</span> <span class="gt" data-ar="الدراسية" data-en="path">الدراسية</span></h2>
+  <div class="imgbox rv" style="margin-top:16px;height:200px"><img data-img="college" alt=""><span class="phj">🎓</span></div>
+  <div class="g rv" style="margin-top:14px">
+    <b style="color:var(--gold2);font-size:1.1rem" data-ar="بكالوريوس نظم المعلومات الحاسوبية — قيد الدراسة" data-en="BSc Computer Information Systems — in progress">بكالوريوس نظم المعلومات الحاسوبية — قيد الدراسة</b>
+    <p class="note" data-ar="كلية الحاسوب · جامعة إقليم سبأ · مأرب، اليمن — المستوى الثالث." data-en="College of Computer · Sheba Region University · Marib, Yemen — Level 3.">كلية الحاسوب · جامعة إقليم سبأ · مأرب، اليمن — المستوى الثالث.</p>
+    <div class="brow">
+      <span class="chip">ICDL — <span data-ar="الوثيقة قيد الإضافة" data-en="document pending">الوثيقة قيد الإضافة</span></span>
+      <span class="chip"><span data-ar="دبلوم إنجليزي" data-en="English diploma">دبلوم إنجليزي</span> — <span data-ar="الوثيقة قيد الإضافة" data-en="document pending">الوثيقة قيد الإضافة</span></span>
+      <span class="chip"><span data-ar="دبلوم كهرباء" data-en="Electricity diploma">دبلوم كهرباء</span> — <span data-ar="الوثيقة قيد الإضافة" data-en="document pending">الوثيقة قيد الإضافة</span></span>
     </div>
-    <form class="card r noprint" id="cf"><div class="bd">
-      <h3 class="serif" style="margin-bottom:16px" data-ar="أرسل رسالة" data-en="Send a message"></h3>
-      <label><span data-ar="الاسم" data-en="Name"></span><input id="cn" required autocomplete="name"></label>
-      <label><span data-ar="رسالتك" data-en="Your message"></span><textarea id="cm" rows="5" required></textarea></label>
-      <button class="btn pri" type="submit" data-ar="جهّز الرسالة" data-en="Prepare message"></button>
-      <div id="cmsg" role="status"></div>
-      <p class="sm" data-ar="الزر يفتح تطبيق البريد عندك والرسالة جاهزة، ولا يُرسل شيء حتى تضغط إرسال هناك." data-en="This opens your mail app with the message ready. Nothing is sent until you press send there."></p>
-    </div></form>
   </div>
-</div></section>
+</section>
+
+<!-- GALLERY -->
+<section class="view" id="v-gallery">
+  <div class="kicker rv">GALLERY · المعرض</div>
+  <h2 class="rv"><span class="gt" data-ar="لقطات وأعمال" data-en="Shots & work">لقطات وأعمال</span></h2>
+  <div class="wall rv">
+    <div class="imgbox" style="height:210px"><img data-img="g1" alt=""><span class="phj">1</span></div>
+    <div class="imgbox" style="height:260px"><img data-img="g2" alt=""><span class="phj">2</span></div>
+    <div class="imgbox" style="height:190px"><img data-img="g3" alt=""><span class="phj">3</span></div>
+    <div class="imgbox" style="height:240px"><img data-img="g4" alt=""><span class="phj">4</span></div>
+    <div class="imgbox" style="height:200px"><img data-img="g5" alt=""><span class="phj">5</span></div>
+    <div class="imgbox" style="height:230px"><img data-img="g6" alt=""><span class="phj">6</span></div>
+  </div>
+  <p class="note" data-ar="الصور قيد التجهيز — ارفع صورك داخل مجلد assets بأسماء g1 إلى g6 (jpg أو png)." data-en="Images being prepared — upload yours inside assets as g1 to g6 (jpg or png).">الصور قيد التجهيز — ارفع صورك داخل مجلد assets بأسماء g1 إلى g6 (jpg أو png).</p>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+  <div class="kicker rv">CONTACT · تواصل</div>
+  <h2 class="rv"><span data-ar="خلينا" data-en="Let's">خلينا</span> <span class="gt" data-ar="نتكلم" data-en="talk">نتكلم</span></h2>
+  <div class="cgrid">
+    <a class="g cl rv" href="mailto:jihad7840296682005@gmail.com"><span class="ic">✉</span><div><b data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</b><span>jihad7840296682005@gmail.com</span></div></a>
+    <a class="g cl rv" href="tel:+967784029668"><span class="ic">☎</span><div><b data-ar="الهاتف" data-en="Phone">الهاتف</b><span>+967 784 029 668</span></div></a>
+    <a class="g cl rv" href="https://t.me/ji7840" target="_blank" rel="noopener"><span class="ic">✈</span><div><b>Telegram</b><span>@ji7840</span></div></a>
+    <a class="g cl rv" href="https://www.instagram.com/Ji.20h/" target="_blank" rel="noopener"><span class="ic">◍</span><div><b>Instagram</b><span>@Ji.20h</span></div></a>
+  </div>
+  <div class="cbtns rv">
+    <button class="btn gold" id="copyEmail" data-ar="نسخ البريد" data-en="Copy email">نسخ البريد</button>
+    <button class="btn line" id="vcard" data-ar="حفظ جهة الاتصال" data-en="Save contact">حفظ جهة الاتصال</button>
+    <button class="btn line" id="shareBtn" data-ar="مشاركة الموقع" data-en="Share site">مشاركة الموقع</button>
+    <button class="btn line" id="cvBtn" data-ar="تحميل CV (PDF)" data-en="Download CV (PDF)">تحميل CV (PDF)</button>
+  </div>
+  <div class="g rv" style="margin-top:18px">
+    <b style="color:var(--gold2)" data-ar="أرسل رسالة سريعة" data-en="Send a quick message">أرسل رسالة سريعة</b>
+    <form id="cform">
+      <input id="fn" required data-ph-ar="اسمك" data-ph-en="Your name" placeholder="اسمك">
+      <textarea id="fm" rows="4" required data-ph-ar="رسالتك..." data-ph-en="Your message..." placeholder="رسالتك..."></textarea>
+      <button class="btn gold" type="submit" data-ar="فتح البريد وإرسال" data-en="Open email app">فتح البريد وإرسال</button>
+    </form>
+    <p class="note" id="fnote" data-ar="ملاحظة صادقة: هذا النموذج يفتح تطبيق البريد عندك والرسالة جاهزة — لا يُرسل شيء تلقائيًا من الموقع." data-en="Honest note: this form opens your email app with the message ready — nothing is sent automatically from the site.">ملاحظة صادقة: هذا النموذج يفتح تطبيق البريد عندك والرسالة جاهزة — لا يُرسل شيء تلقائيًا من الموقع.</p>
+  </div>
+</section>
+
+<div class="pager"><a id="pgPrev" href="#/home">→</a><a id="pgNext" href="#/about">←</a></div>
 </main>
 
 <footer>
   <div>© 2026–2027 JIHAD AL-WOSABI · DESIGNED WITH INTENTION · BUILT FOR IDEAS · MARIB / YEMEN</div>
-  <button id="rp" data-ar="↺ أعد الافتتاحية" data-en="↺ Replay intro"></button>
+  <button id="rp">↺ <span data-ar="إعادة المقدمة" data-en="Replay intro">إعادة المقدمة</span></button>
 </footer>
 
-<!-- كاي: المساعد -->
-<div id="kai">
-  <div id="kb" role="status"></div>
-  <svg id="kav" viewBox="0 0 120 140" role="button" tabindex="0" aria-label="Kai">
-    <path d="M28 140 Q28 98 60 98 Q92 98 92 140Z" fill="#1d2433"/>
-    <path d="M42 100 Q60 114 78 100 L80 110 Q60 126 40 110Z" fill="#d6b36a"/>
-    <g class="arm"><path d="M86 108 Q104 98 106 80" stroke="#1d2433" stroke-width="10" stroke-linecap="round" fill="none"/><circle cx="106" cy="75" r="6.5" fill="#f2c9a0"/></g>
-    <ellipse cx="60" cy="62" rx="30" ry="32" fill="#f2c9a0"/>
-    <path d="M29 60 Q24 22 60 20 Q96 22 91 60 Q86 42 74 44 L66 52 L60 42 L52 52 L46 44 Q34 42 29 60Z" fill="#14110d"/>
-    <path d="M34 34 L26 16 L46 28Z M54 26 L58 8 L68 26Z M76 28 L94 14 L90 36Z" fill="#14110d"/>
-    <rect x="29" y="37" width="62" height="7" rx="3.5" fill="#d6b36a"/>
-    <circle cx="46" cy="40.5" r="6" fill="#38bdf8" stroke="#8a6a2b" stroke-width="2"/><circle cx="74" cy="40.5" r="6" fill="#38bdf8" stroke="#8a6a2b" stroke-width="2"/>
-    <g class="eye"><ellipse cx="48" cy="65" rx="5.5" ry="8" fill="#1b1410"/><circle cx="50" cy="62" r="2.2" fill="#fff"/></g>
-    <g class="eye"><ellipse cx="72" cy="65" rx="5.5" ry="8" fill="#1b1410"/><circle cx="74" cy="62" r="2.2" fill="#fff"/></g>
-    <circle cx="40" cy="77" r="4" fill="#ff8a8a" opacity=".45"/><circle cx="80" cy="77" r="4" fill="#ff8a8a" opacity=".45"/>
-    <path class="sm2" d="M53 80 Q60 86 67 80" stroke="#7a3b2a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-    <ellipse class="mo" cx="60" cy="82" rx="4.5" ry="3.5" fill="#7a3b2a" style="display:none"/>
-  </svg>
+<div class="kai">
+  <div class="tip" id="kaiTip"></div>
+  <button id="kaiBtn" aria-label="Kai">
+    <svg viewBox="0 0 64 64" width="46" height="46" style="display:block;margin:auto">
+      <path d="M10 27 Q7 7 32 5 Q57 7 54 27 L50 21 L45 26 L40 19 L35 24 L32 17 L28 24 L24 19 L19 26 L14 21 Z" fill="#17181c"/>
+      <ellipse cx="32" cy="36" rx="17" ry="15" fill="#f2c99a"/>
+      <rect x="14" y="23" width="36" height="6" rx="3" fill="#d6b36a"/>
+      <circle cx="24" cy="36" r="6.5" fill="#0b1220" stroke="#3aa0ff" stroke-width="2.6"/>
+      <circle cx="40" cy="36" r="6.5" fill="#0b1220" stroke="#3aa0ff" stroke-width="2.6"/>
+      <line x1="30.5" y1="36" x2="33.5" y2="36" stroke="#3aa0ff" stroke-width="2"/>
+      <circle class="eye" cx="24" cy="36" r="2.1" fill="#eaf6ff"/>
+      <circle class="eye" cx="40" cy="36" r="2.1" fill="#eaf6ff"/>
+      <path class="mouth" d="M28 46 Q32 49.5 36 46" stroke="#8a5a3b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <path d="M10 53 Q32 63 54 53 L54 59 Q32 69 10 59 Z" fill="#d6b36a"/>
+    </svg>
+  </button>
 </div>
-<section id="kc" hidden aria-label="Kai chat">
-  <header><span>✦ <span data-ar="كاي · مساعد جهاد" data-en="Kai · Jihad's assistant"></span></span><button id="kx" aria-label="close">×</button></header>
-  <div id="kmsg" aria-live="polite"></div>
-  <div class="note" id="knote"></div>
-  <div id="kchips"></div>
-  <form id="kf"><input id="kin" autocomplete="off" aria-label="message"><button class="btn pri" type="submit">➤</button></form>
-</section>
 
-<div id="lb" hidden><img alt=""></div>
-<div id="toast" role="status"></div>
-
-<dialog id="auth">
-  <button class="x" id="ax" aria-label="close">×</button>
-  <div class="serif gold" style="font-size:34px" data-ar="حيّاك الله" data-en="Welcome"></div>
-  <p class="mu" data-ar="الدخول اختياري. الموقع كله متاح بدونه." data-en="Signing in is optional. The whole site works without it."></p>
-  <div class="tabs"><button type="button" id="tin" class="on" data-ar="دخول" data-en="Sign in"></button><button type="button" id="tup" data-ar="حساب جديد" data-en="Sign up"></button></div>
-  <form id="af">
-    <label id="nrow" hidden><span data-ar="الاسم" data-en="Name"></span><input id="an" autocomplete="name"></label>
-    <label><span data-ar="البريد" data-en="Email"></span><input id="am" type="email" required autocomplete="email"></label>
-    <label><span data-ar="كلمة المرور" data-en="Password"></span><input id="ap" type="password" required minlength="8" autocomplete="current-password"></label>
-    <label style="display:flex;gap:8px;align-items:center"><input id="sp" type="checkbox" style="width:auto;margin:0"><span data-ar="إظهار كلمة المرور" data-en="Show password"></span></label>
-    <div id="amsg" role="alert"></div>
-    <button class="btn pri" style="width:100%;justify-content:center" type="submit" id="asub"></button>
-  </form>
-  <p class="sm" data-ar="الحساب هنا محفوظ في متصفحك أنت فقط (كلمة المرور مشفّرة)، وليس على سيرفر. إذا مسحت بيانات المتصفح أو غيّرت الجهاز يختفي ولا توجد استعادة." data-en="This account lives only in your own browser (password hashed), not on a server. Clearing browser data or switching device removes it, and there is no recovery."></p>
-  <button class="btn" style="width:100%;justify-content:center;margin-top:14px" id="guest" data-ar="أكمل كضيف" data-en="Continue as guest"></button>
-</dialog>
+<div id="chat" hidden>
+  <div class="chead"><span>كاي · Kai ✦</span><button id="chatX">✕</button></div>
+  <div id="log"></div>
+  <div class="chips">
+    <button data-q="من أنت؟">من أنت؟</button>
+    <button data-q="مشاريعه؟">مشاريعه؟</button>
+    <button data-q="مهاراته؟">مهاراته؟</button>
+    <button data-q="تواصل">تواصل</button>
+  </div>
+  <div class="crow"><input id="chatIn" placeholder="اكتب سؤالك..."><button id="chatSend">➤</button></div>
+</div>
 
 <script>
-/* ===== الإعدادات: اتركها فارغة إلى أن تربط الخدمات ===== */
 var CFG={SUPABASE_URL:'',SUPABASE_ANON_KEY:'',AI_ENDPOINT:''};
-
-var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
-var lang=localStorage.getItem('jw4_lang')||'ar';
-function t(a,e){return lang=='ar'?a:e}
-function toast(m){var e=$('#toast');e.textContent=m;e.classList.add('on');setTimeout(function(){e.classList.remove('on')},2200)}
-var CLOUD=!!(CFG.SUPABASE_URL&&CFG.SUPABASE_ANON_KEY);
-
-/* الصور: يجرّب عدة امتدادات تلقائياً */
-var EXT=['.jpg','.jpeg','.png','.webp','.JPG','.JPEG','.PNG','.jpg.jpg'];
-function probe(base,cb){var i=0;(function n(){if(i>=EXT.length)return cb(null);var im=new Image();im.onload=function(){cb(im.src)};im.onerror=function(){i++;n()};im.src='assets/'+base+EXT[i]})()}
-function resolveImgs(root){$$.call?0:0;[].slice.call((root||document).querySelectorAll('img[data-img]')).forEach(function(img){
- if(img.dataset.done)return;img.dataset.done='1';
- probe(img.dataset.img,function(src){if(!src)return;img.src=src;var f=img.closest('figure');if(f){f.hidden=false;var e=$('#gempty');if(e)e.hidden=true}})})}
-
-/* اللغة */
-function setLang(l){lang=l;localStorage.setItem('jw4_lang',l);var h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';
- $$('[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
- $('#lg').textContent=l=='ar'?'EN':'عربي';
- $('#vn').placeholder=t('اسمك (اختياري)','Your name (optional)');
- $('#kin').placeholder=t('اكتب سؤالك…','Type your question…');
- $('#pv').textContent=CLOUD?t('إذا كتبت اسمك سيصل لجهاد مع وقت الزيارة. بدون اسم تُسجَّل زيارة مجهولة.','If you enter your name, Jihad will see it with the visit time. Without a name the visit is anonymous.'):t('اسمك يبقى في متصفحك فقط لتحيّتك.','Your name stays in your browser, only to greet you.');
- $('#knote').textContent=CFG.AI_ENDPOINT?'':t('كاي مساعد محلي يجيب من محتوى الموقع، وليس ذكاءً اصطناعياً خارجياً.','Kai is a local assistant answering from this site, not an external AI.');
- renderChips();setMode(mode);renderUser()}
-$('#lg').onclick=function(){setLang(lang=='ar'?'en':'ar')};
-
-/* الواجهات */
 var VIEWS=['home','about','skills','projects','education','gallery','contact'];
-var TITLES={home:['الرئيسية','Home'],about:['نبذة','About'],skills:['المهارات','Skills'],projects:['المشاريع','Projects'],education:['التعليم','Education'],gallery:['المعرض','Gallery'],contact:['تواصل','Contact']};
-VIEWS.forEach(function(id,i){var pv=VIEWS[i-1],nx=VIEWS[i+1],p=document.createElement('div');p.className='pager noprint';
- function a(x,c,l){return '<a class="'+c+'" href="#/'+x+'"><small data-ar="'+l[0]+'" data-en="'+l[1]+'"></small><b data-ar="'+TITLES[x][0]+'" data-en="'+TITLES[x][1]+'"></b></a>'}
- p.innerHTML=(pv?a(pv,'pv',['السابق','Previous']):'<span></span>')+(nx?a(nx,'nx',['التالي','Next']):'<span></span>');
- $('#v-'+id+' .wrap').appendChild(p);
- var d=document.createElement('a');d.href='#/'+id;d.title=TITLES[id][1];d.setAttribute('aria-label',TITLES[id][1]);$('#dots').appendChild(d)});
-var cur=null;
-function reveal(v){var els=[].slice.call(v.querySelectorAll('.r'));els.forEach(function(e){e.classList.remove('in');e.style.transitionDelay=''});
- setTimeout(function(){els.forEach(function(e,i){e.style.transitionDelay=Math.min(i*80,600)+'ms';e.classList.add('in')})},40)}
-function show(id){if(cur===id)return;var old=cur?$('#v-'+cur):null,nv=$('#v-'+id);cur=id;
- function enter(){$$('.view').forEach(function(v){v.hidden=v!==nv});nv.classList.remove('leave');scrollTo(0,0);
-  $$('.links a,#dots a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')=='#/'+id)});
-  resolveImgs(nv);reveal(nv);kaiTip(id)}
- if(old){old.classList.add('leave');setTimeout(enter,260)}else enter()}
-function route(){var h=(location.hash||'').replace('#/','').replace('#','');if(VIEWS.indexOf(h)<0)h='home';show(h)}
-addEventListener('hashchange',route);
-addEventListener('keydown',function(e){if(!intro.hidden||/INPUT|TEXTAREA/.test(document.activeElement.tagName)||$('#auth').open)return;
- var i=VIEWS.indexOf(cur),rtl=document.dir=='rtl',n=(e.key=='ArrowLeft')==rtl;
- if(e.key=='ArrowLeft'||e.key=='ArrowRight'){var j=i+(n?1:-1);if(VIEWS[j])location.hash='#/'+VIEWS[j]}});
-var nav=$('#nav');
-addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>20)},{passive:true});
-$('#bg').onclick=function(){nav.classList.toggle('open')};
-$$('.links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
-addEventListener('pointermove',function(e){document.body.style.setProperty('--mx',e.clientX+'px');document.body.style.setProperty('--my',e.clientY+'px')});
-$$('#acc4 .pn').forEach(function(p){function on(){$$('#acc4 .pn').forEach(function(x){x.classList.toggle('on',x===p)})}p.onclick=on;p.onmouseenter=on;p.onfocus=on});
+var curLang=localStorage.getItem('jw5_lang')||'ar';
+var curView='home';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
 
-/* المعرض */
-$('#gal').addEventListener('click',function(e){if(e.target.tagName=='IMG'){$('#lb img').src=e.target.src;$('#lb').hidden=false}});
-$('#lb').onclick=function(){this.hidden=true};
+/* language */
+function applyLang(){
+  document.documentElement.lang=curLang;
+  document.documentElement.dir=(curLang==='ar'?'rtl':'ltr');
+  $('#langb').textContent=(curLang==='ar'?'EN':'ع');
+  $$('[data-ar]').forEach(function(e){e.textContent=(curLang==='ar'?e.dataset.ar:e.dataset.en)});
+  $$('[data-ph-ar]').forEach(function(e){e.placeholder=(curLang==='ar'?e.dataset.phAr:e.dataset.phEn)});
+  localStorage.setItem('jw5_lang',curLang);
+}
+$('#langb').onclick=function(){curLang=(curLang==='ar'?'en':'ar');applyLang();route(true)};
 
-/* الزوار */
-function sbh(){return {apikey:CFG.SUPABASE_ANON_KEY,Authorization:'Bearer '+CFG.SUPABASE_ANON_KEY,'Content-Type':'application/json',Prefer:'return=minimal'}}
-function logVisit(name){if(!CLOUD||sessionStorage.getItem('jw4_log'))return;sessionStorage.setItem('jw4_log','1');
- fetch(CFG.SUPABASE_URL+'/rest/v1/visits',{method:'POST',headers:sbh(),body:JSON.stringify({name:name||null,page:location.hash||'#/home',lang:lang,referrer:(document.referrer||'').slice(0,200),device:innerWidth<700?'mobile':'desktop'})}).catch(function(){})}
-function loadCount(){if(!CLOUD)return;fetch(CFG.SUPABASE_URL+'/rest/v1/rpc/visit_count',{method:'POST',headers:sbh(),body:'{}'}).then(function(r){return r.json()}).then(function(n){
- if(typeof n=='number'){$('#vcount').textContent=n;var l=$('#vlabel');l.setAttribute('data-ar','زيارات الموقع');l.setAttribute('data-en','Site visits');l.textContent=t('زيارات الموقع','Site visits')}}).catch(function(){})}
+/* images: try many names incl. jihad.jpg.jpeg */
+$$('img[data-img]').forEach(function(im){
+  var n=im.dataset.img;
+  var exts=['.jpg','.jpeg','.png','.webp','.JPG','.JPEG','.PNG','.jpg.jpg','.jpg.jpeg','.jpeg.jpeg','.png.png'];
+  var i=0;
+  (function t(){
+    if(i>=exts.length)return;
+    var u='assets/'+n+exts[i++];
+    var x=new Image();
+    x.onload=function(){im.src=u;im.classList.add('ok')};
+    x.onerror=t;
+    x.src=u;
+  })();
+});
+var iv=$('#iv');
+(new Image()).onload=function(){iv.hidden=false;iv.src='assets/intro.mp4';iv.play().catch(function(){})};
+(new Image()).onerror=function(){};
+iv.onerror=function(){iv.hidden=true};
 
-/* الافتتاحية */
-var intro=$('#intro'),visitor=sessionStorage.getItem('jw4_name')||'';
-function closeIntro(){if(intro.hidden)return;var n=$('#vn').value.trim();if(n){visitor=n;sessionStorage.setItem('jw4_name',n)}
- intro.classList.add('out');document.body.style.overflow='';sessionStorage.setItem('jw4_intro','1');var v=$('#iv');if(v)v.pause();
- setTimeout(function(){intro.hidden=true;greet()},1000);logVisit(visitor);loadCount()}
-if(sessionStorage.getItem('jw4_intro')||location.hash){intro.hidden=true;logVisit(visitor);loadCount()}else{document.body.style.overflow='hidden'}
-$('#enter').onclick=closeIntro;$('#skip').onclick=closeIntro;
-$('#vn').addEventListener('keydown',function(e){if(e.key=='Enter')closeIntro()});
-addEventListener('keydown',function(e){if(e.key=='Escape'&&!intro.hidden&&!$('#auth').open)closeIntro()});
-$('#acc').onclick=function(){$('#auth').showModal()};
-$('#rp').onclick=function(){sessionStorage.removeItem('jw4_intro');history.replaceState(null,'',location.pathname);location.reload()};
-var iv=$('#iv');if(iv)iv.addEventListener('playing',function(){iv.classList.add('on')});
-(function(){var c=$('#dust'),x=c.getContext('2d'),W,H,P=[];
- if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
- function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
- for(var i=0;i<70;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.4,v:Math.random()*.45+.1,a:Math.random()*6});
- function f(){if(intro.hidden)return;x.clearRect(0,0,W,H);x.fillStyle='#e9cf94';
-  P.forEach(function(p){p.y-=p.v;p.a+=.02;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}x.globalAlpha=.25+.55*Math.abs(Math.sin(p.a));x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill()});
-  requestAnimationFrame(f)}f()})();
+/* intro */
+function hideIntro(){var I=$('#intro');I.classList.add('out');setTimeout(function(){I.hidden=true},800);sessionStorage.setItem('jw5_intro','1')}
+var skip=!sessionStorage.getItem('jw5_intro')?false:true;
+if(skip||location.hash){$('#intro').classList.add('out');$('#intro').hidden=true;sessionStorage.setItem('jw5_intro','1')}
+$('#inEnter').onclick=function(){var v=$('#inName').value.trim();if(v)sessionStorage.setItem('jw5_name',v);hideIntro();kaiGreet()};
+$('#inSkip').onclick=hideIntro;
+$('#rp').onclick=function(){sessionStorage.removeItem('jw5_intro');var I=$('#intro');I.hidden=false;I.classList.remove('out')};
 
-/* كاي */
-var av=$('#kav'),bub=$('#kb'),kc=$('#kc'),kmsg=$('#kmsg');
-function say(m,ms){bub.textContent=m;bub.classList.add('on');clearTimeout(say.t);say.t=setTimeout(function(){bub.classList.remove('on')},ms||4300)}
-function act(c,ms){av.classList.remove(c);void av.getBoundingClientRect();av.classList.add(c);setTimeout(function(){av.classList.remove(c)},ms)}
-var TIPS={home:['أهلاً! أنا كاي، مساعد جهاد 👋','Hi! I\'m Kai, Jihad\'s assistant 👋'],about:['هذا هو جهاد… تعرّف عليه!','This is Jihad… get to know him!'],skills:['مرّر الماوس على كل ركيزة 👆','Hover each pillar 👆'],projects:['أعمال جهاد المختارة ✨','Jihad\'s selected work ✨'],education:['الدراسة والشهادات 🎓','Study and certificates 🎓'],gallery:['لحظات من الرحلة 📸','Moments from the journey 📸'],contact:['تبي تتواصل؟ اكتب لجهاد! ✉️','Want to reach out? Write to Jihad! ✉️']};
-function kaiTip(id){if(!intro.hidden)return;var k='jw4_tip_'+id;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');
- setTimeout(function(){say(t(TIPS[id][0],TIPS[id][1]));act('wave',1900);if(id!='home')act('jump',700)},700)}
-function greet(){say(visitor?t('أهلاً '+visitor+'! نورت الموقع 👋','Welcome '+visitor+'! 👋'):t(TIPS.home[0],TIPS.home[1]),5000);act('wave',1900)}
-av.onclick=function(){kc.hidden=!kc.hidden;act('jump',700);if(!kc.hidden){if(!kmsg.children.length)addMsg(t('أهلاً'+(visitor?' '+visitor:'')+'! أنا كاي. اسألني عن جهاد، دراسته، مشاريعه، أو طريقة التواصل معه.','Hi'+(visitor?' '+visitor:'')+'! I\'m Kai. Ask me about Jihad, his studies, projects, or how to contact him.'),false);$('#kin').focus()}};
-av.addEventListener('keydown',function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();av.onclick()}});
-$('#kx').onclick=function(){kc.hidden=true};
-function addMsg(txt,me){var d=document.createElement('div');d.className=me?'m':'b';d.textContent=txt;kmsg.appendChild(d);kmsg.scrollTop=kmsg.scrollHeight;return d}
-var CH=[['من هو جهاد؟','Who is Jihad?'],['مشاريعه','His projects'],['كيف أتواصل معه؟','How to contact him?'],['قل لي نكتة','Tell me a joke']];
-function renderChips(){var c=$('#kchips');c.innerHTML='';CH.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=t(x[0],x[1]);b.onclick=function(){reply(b.textContent)};c.appendChild(b)})}
-function norm(s){return ' '+s.toLowerCase().replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[؟?!.,،:;]/g,' ').replace(/\s+/g,' ')+' '}
-var JOKES=[['ليش المبرمج ما يطلع من البيت؟ لأن مافي Exception يطلعه! 😄','Why do programmers prefer dark mode? Because light attracts bugs! 😄'],['قاعدة بيانات دخلت مطعم وقالت: أبي جدول لشخصين… بس مع علاقة! 😄','Why was the database admin calm? He had everything under control… with a backup! 😄']];
-function ans(raw){var q=norm(raw);function h(){return [].slice.call(arguments).some(function(w){return q.indexOf(w)>-1})}
- if(/^[\d\s+\-*\/().x×÷]+$/.test(raw.trim())&&/\d/.test(raw)&&/[+\-*\/×÷x]/.test(raw)){try{var v=Function('"use strict";return ('+raw.replace(/×|x/gi,'*').replace(/÷/g,'/')+')')();if(typeof v=='number'&&isFinite(v))return '= '+v}catch(_){}}
- if(h(' كيف حالك','how are you','اخبارك','شلونك'))return t('بخير والحمد لله، وأنت؟ تفضل اسأل 😊','Doing great, thanks! How about you? Ask away 😊');
- if(h('من انت','اسمك','who are you','your name','what are you'))return t('أنا كاي، مساعد أنمي لموقع جهاد. أجاوب من محتوى الموقع وأسولف معك قليلاً.','I\'m Kai, an anime assistant for Jihad\'s site. I answer from the site\'s content and chat a little.');
- if(h('ذكاء','gpt','real ai',' ai ','حقيقي'))return CFG.AI_ENDPOINT?t('أنا مساعد مرتبط بخدمة ذكاء اصطناعي خارجية للأسئلة العامة.','I\'m connected to an external AI service for general questions.'):t('أنا مساعد محلي بدون ذكاء اصطناعي خارجي: أجيب من بيانات الموقع وأعرف أمور بسيطة. ربط ذكاء حقيقي ممكن لجهاد لاحقاً.','I\'m a local assistant without an external AI: I answer from the site\'s data and a few simple things. Jihad can connect a real AI later.');
- if(h('من صنعك','من برمجك','who made you','who built','who created'))return t('صمّمني جهاد لهذا الموقع.','Jihad had me made for this site.');
- if(h('شكرا','thanks','thank'))return t('العفو! أي شي ثاني؟','You\'re welcome! Anything else?');
- if(h('مع السلامه','باي','bye','وداعا'))return t('مع السلامة! نورتنا 👋','Goodbye! Thanks for visiting 👋');
- if(h('نكته','نكت','joke')){var j=JOKES[Math.floor(Math.random()*JOKES.length)];act('jump',700);return t(j[0],j[1])}
- if(h('الساعه','الوقت',' time '))return t('الساعة عندك الآن: ','Your local time: ')+new Date().toLocaleTimeString(lang=='ar'?'ar':'en');
- if(h('التاريخ','اليوم كم',' date ','today'))return new Date().toLocaleDateString(lang=='ar'?'ar':'en',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
- if(h('تواصل','ايميل','بريد','رقم','هاتف','جوال','تلغرام','تيليجرام','انستغرام','انستا','contact','email','phone','telegram','instagram','reach'))return t('طرق التواصل مع جهاد:\n✉ jihad7840296682005@gmail.com\n☎ +967 784 029 668\nTelegram: @ji7840\nInstagram: @Ji.20h','Ways to reach Jihad:\n✉ jihad7840296682005@gmail.com\n☎ +967 784 029 668\nTelegram: @ji7840\nInstagram: @Ji.20h');
- if(h('سيره','cv','resume'))return t('تقدر تحمّل سيرته من واجهة «تواصل» بزر «تحميل السيرة (PDF)».','You can download his CV from the Contact view via “Download CV (PDF)”.');
- if(h('مشروع','مشاريع','project','فندق','مستشفي','مقهي','hotel','hospital','cafe'))return t('مشاريع جهاد: نظام فندق، نظام مستشفى، نظام مقهى (نماذج مفاهيمية)، ونماذج قواعد بيانات تطبيقية. تلقاها في واجهة «المشاريع».','Jihad\'s projects: hotel, hospital and café systems (conceptual models) plus applied database models. See the Projects view.');
- if(h('مهار','skill','يجيد','يعرف يسوي'))return t('مهاراته أربع ركائز: التحليل، التنظيم، التطوير، والتصميم.','His skills are four pillars: Analyze, Structure, Develop and Design.');
- if(h('شهاد','دبلوم','icdl','certificate','diploma','تعليم','education'))return t('يدرس نظم المعلومات الحاسوبية المستوى الثالث. وشهاداته: ICDL ودبلوم لغة إنجليزية ودبلوم كهرباء، ووثائقها قيد الإضافة.','He studies CIS, Level 3. Certificates: ICDL, an English diploma and an Electricity diploma; documents are pending upload.');
- if(h('جامع','كليه','سبا','university','college','sheba'))return t('يدرس في كلية الحاسوب بجامعة إقليم سبأ في مأرب.','He studies at the College of Computer, Sheba Region University, Marib.');
- if(h('مارب','وين يسكن','اين','وين','location','where','اليمن','yemen'))return t('جهاد من مأرب، اليمن.','Jihad is based in Marib, Yemen.');
- if(h('توظيف','وظيف','فرصه','hire','job','freelance','work with','available'))return t('ما عندي معلومة عن تفرّغه للعمل. الأفضل تراسله مباشرة وهو يرد عليك.','I don\'t have info on his availability. Best to message him directly.');
- if(h('ماذا تستطيع','help','مساعده','وش تقدر'))return t('أقدر أعرّفك بجهاد ودراسته ومشاريعه وطرق التواصل، وأقول الوقت والتاريخ، وأحسب عمليات بسيطة، وأقول نكتة.','I can tell you about Jihad, his studies, projects and contact info, give time/date, do simple math and tell a joke.');
- if(h('مرحبا','السلام','هلا','اهلا','هاي',' hello ',' hi ',' hey '))return t('أهلاً وسهلاً'+(visitor?' '+visitor:'')+'! كيف أقدر أساعدك؟','Hello'+(visitor?' '+visitor:'')+'! How can I help?');
- if(h('من هو','نبذ','عن جهاد','who is','about','جهاد','jihad'))return t('جهاد محمد سنان الوصابي، طالب نظم معلومات حاسوبية (CIS) في المستوى الثالث بجامعة إقليم سبأ، مأرب. يبدأ بفهم المشكلة ثم ينظّمها ثم يبنيها ويصمّمها.','Jihad Mohammed Sinan Al-Wosabi, a Level 3 Computer Information Systems (CIS) student at Sheba Region University, Marib. He understands the problem, structures it, then builds and designs it.');
- return null}
-function FALL(){return t('ما عندي إجابة دقيقة على هذا السؤال، وما أبي أخمّن. جرّب تسألني عن جهاد أو مشاريعه، أو راسله مباشرة.','I don\'t have a reliable answer to that and I won\'t guess. Try asking about Jihad or his projects, or message him directly.')}
-function reply(q){addMsg(q,true);var d=addMsg('…',false);av.classList.add('talk');var a=ans(q);
- function fin(txt){setTimeout(function(){d.textContent=txt;kmsg.scrollTop=kmsg.scrollHeight;setTimeout(function(){av.classList.remove('talk')},Math.min(3000,txt.length*35))},450)}
- if(a!==null)fin(a);
- else if(CFG.AI_ENDPOINT)fetch(CFG.AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,lang:lang})}).then(function(r){return r.json()}).then(function(j){fin(j.reply||FALL())}).catch(function(){fin(FALL())});
- else fin(FALL())}
-$('#kf').onsubmit=function(e){e.preventDefault();var v=$('#kin').value.trim();if(!v)return;$('#kin').value='';reply(v)};
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+$$('.rv').forEach(function(e){io.observe(e)});
 
-/* أدوات التواصل */
-var MAIL='jihad7840296682005@gmail.com';
-$('#cp').onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(MAIL):Promise.reject()).then(function(){toast(t('تم نسخ البريد','Email copied'))},function(){prompt('Email',MAIL)})};
-$('#vc').onclick=function(){var v='BEGIN:VCARD\nVERSION:3.0\nFN:Jihad Mohammed Sinan Al-Wosabi\nN:Al-Wosabi;Jihad Mohammed Sinan;;;\nTEL;TYPE=CELL:+967784029668\nEMAIL:'+MAIL+'\nURL:https://jihad-cis.github.io/jihad/\nADR;TYPE=HOME:;;;Marib;;;Yemen\nEND:VCARD';var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));a.download='Jihad-Al-Wosabi.vcf';a.click()};
-$('#sh').onclick=function(){var u=location.origin+location.pathname;if(navigator.share){navigator.share({title:'Jihad Al-Wosabi',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){toast(t('تم نسخ الرابط','Link copied'))})}};
-$('#pr').onclick=function(){closeIntro();setTimeout(function(){window.print()},300)};
-$('#cf').onsubmit=function(e){e.preventDefault();var n=$('#cn').value.trim();
- location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(t('رسالة من الموقع — ','Message from your site — ')+n)+'&body='+encodeURIComponent($('#cm').value+'\n\n— '+n);
- $('#cmsg').textContent=t('لم يُرسل شيء بعد. أكمل الإرسال من تطبيق البريد.','Nothing was sent yet. Finish sending in your mail app.')};
+/* router */
+function route(silent){
+  var h=(location.hash||'#/home').replace('#/','');
+  if(VIEWS.indexOf(h)<0)h='home';
+  curView=h;
+  $$('.view').forEach(function(v){v.classList.remove('act')});
+  var el=document.getElementById('v-'+h);if(el)el.classList.add('act');
+  $$('#nl a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+h)});
+  $$('#dots a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+h)});
+  var i=VIEWS.indexOf(h);
+  var p=VIEWS[(i-1+VIEWS.length)%VIEWS.length],n=VIEWS[(i+1)%VIEWS.length];
+  var pp=$('#pgPrev'),pn=$('#pgNext');
+  pp.setAttribute('href','#/'+p);pn.setAttribute('href','#/'+n);
+  pp.textContent=(curLang==='ar'?'→ ':'→ ')+p; pn.textContent=(curLang==='ar'?n+' ←':n+' →');
+  window.scrollTo({top:0,behavior:'smooth'});
+  logVisit(h);
+  if(!silent)kaiTip(h);
+}
+window.addEventListener('hashchange',function(){route(false)});
+$$('[data-q]').forEach(function(b){b.onclick=function(){send(b.dataset.q)}});
 
-/* الحساب (محلي في المتصفح) */
-var A=$('#auth'),mode='in';
-function setMode(m){mode=m;$('#tin').classList.toggle('on',m=='in');$('#tup').classList.toggle('on',m=='up');$('#nrow').hidden=m!='up';
- $('#asub').textContent=m=='in'?t('دخول','Sign in'):t('إنشاء الحساب','Create account');$('#amsg').textContent='';$('#ap').autocomplete=m=='in'?'current-password':'new-password'}
-$('#tin').onclick=function(){setMode('in')};$('#tup').onclick=function(){setMode('up')};
-$('#ax').onclick=function(){A.close()};
-A.addEventListener('click',function(e){if(e.target===A)A.close()});
-$('#sp').onchange=function(){$('#ap').type=this.checked?'text':'password'};
-$('#guest').onclick=function(){A.close();closeIntro()};
-$('#ub').onclick=function(){var s=JSON.parse(localStorage.getItem('jw4_session')||'null');
- if(s){if(confirm(t('تسجيل الخروج؟','Sign out?'))){localStorage.removeItem('jw4_session');renderUser()}}else A.showModal()};
-function renderUser(){var s=JSON.parse(localStorage.getItem('jw4_session')||'null');$('#ub').textContent=s?'👤 '+s.n:t('دخول','Sign in')}
-function b64(u){return btoa(String.fromCharCode.apply(0,new Uint8Array(u)))}
-function u8(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
-async function hash(p,salt){var k=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveBits']);return b64(await crypto.subtle.deriveBits({name:'PBKDF2',salt:salt,iterations:150000,hash:'SHA-256'},k,256))}
-$('#af').onsubmit=async function(e){e.preventDefault();
- var n=$('#an').value.trim(),m=$('#am').value.trim().toLowerCase(),p=$('#ap').value,msg=$('#amsg'),U=JSON.parse(localStorage.getItem('jw4_users')||'{}');
- if(p.length<8){msg.textContent=t('كلمة المرور 8 أحرف على الأقل','Password must be at least 8 characters');return}
- if(!window.crypto||!crypto.subtle){msg.textContent=t('المتصفح لا يدعم التشفير','Browser lacks crypto support');return}
- try{
-  if(mode=='up'){
-   if(!n){msg.textContent=t('اكتب اسمك','Enter your name');return}
-   if(U[m]){msg.textContent=t('هذا البريد مسجّل هنا من قبل','This email already exists here');return}
-   var s=crypto.getRandomValues(new Uint8Array(16));U[m]={n:n,s:b64(s),h:await hash(p,s)};localStorage.setItem('jw4_users',JSON.stringify(U));
-   localStorage.setItem('jw4_session',JSON.stringify({n:n,m:m}));visitor=n;sessionStorage.setItem('jw4_name',n)
-  }else{
-   var u=U[m];if(!u||u.h!==await hash(p,u8(u.s))){msg.textContent=t('البريد أو كلمة المرور غير صحيحة','Wrong email or password');return}
-   localStorage.setItem('jw4_session',JSON.stringify({n:u.n,m:m}));visitor=u.n;sessionStorage.setItem('jw4_name',u.n)
-  }
-  A.close();renderUser();closeIntro();toast(t('أهلاً بك','Welcome'))
- }catch(x){msg.textContent=t('حدث خطأ، حاول مرة ثانية','Something went wrong, try again')}
+/* dots */
+var dots=$('#dots');
+VIEWS.forEach(function(v){var a=document.createElement('a');a.href='#/'+v;dots.appendChild(a)});
+
+/* visits */
+function logVisit(page){
+  if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY)return;
+  try{fetch(CFG.SUPABASE_URL+'/rest/v1/visits',{method:'POST',headers:{'apikey':CFG.SUPABASE_ANON_KEY,'Content-Type':'application/json'},
+  body:JSON.stringify({name:(sessionStorage.getItem('jw5_name')||'').slice(0,60),page:String(page).slice(0,60),lang:curLang,referrer:(document.referrer||'direct').slice(0,200),device:/Mobi|Android/i.test(navigator.userAgent)?'mobile':'pc'})})}catch(e){}
+}
+function getCount(){
+  if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY)return;
+  fetch(CFG.SUPABASE_URL+'/rest/v1/rpc/visit_count',{method:'POST',headers:{'apikey':CFG.SUPABASE_ANON_KEY,'Content-Type':'application/json'}})
+  .then(function(r){return r.text()}).then(function(t){$('#vc').textContent=t.replace(/"/g,'')}).catch(function(){});
+}
+getCount();
+
+/* Kai */
+function kaiSay(txt){$('#kaiTip').textContent=txt;$('#kaiTip').classList.add('on');$('#kaiBtn').classList.add('hi');$('#kaiBtn').classList.add('talking');setTimeout(function(){$('#kaiBtn').classList.remove('hi');$('#kaiBtn').classList.remove('talking')},1400);setTimeout(function(){$('#kaiTip').classList.remove('on')},5200)}
+function kaiTip(v){
+  var T={ar:{home:'أهلاً! أنا كاي ✦ اضغط علي في أي وقت وأساعدك.',about:'هذي صفحة تعريف بجهاد — جرّب أسهم الكيبورد للتنقل!',skills:'هنا قدراته الأربع. افتح كل مسار تشوف التفاصيل.',projects:'أعماله الدراسية الأربعة — كل واحد بنموذج بيانات.',education:'مسيرته في جامعة إقليم سبأ، والمستوى الثالث.',gallery:'المعرض قيد التجهيز — ارفع صور g1 إلى g6.',contact:'كل طرق التواصل هنا، وتقدر تحفظ جهة الاتصال.'},
+  en:{home:'Hi! I am Kai ✦ tap me anytime for help.',about:'This is the about page — try keyboard arrows!',skills:'His four pillars. Open each one for details.',projects:'His four coursework models — each with a data model.',education:'His path at Sheba Region University, Level 3.',gallery:'Gallery is being prepared — upload g1..g6.',contact:'All contact links here, plus save-contact.'}};
+  kaiSay(T[curLang][v]||T[curLang].home);
+}
+function kaiGreet(){var n=sessionStorage.getItem('jw5_name');kaiSay(n?(curLang==='ar'?'أهلاً '+n+'! أنا كاي ✦ اسألني أي شيء.':'Welcome '+n+'! I am Kai ✦ ask me anything.'):(curLang==='ar'?'أهلاً! أنا كاي، مساعد جهاد ✦':'Welcome! I am Kai, Jihad\'s assistant ✦'))}
+$('#kaiBtn').onclick=function(){
+  var c=$('#chat');
+  if(c.hidden){c.hidden=false;$('#kaiBtn').classList.add('hi');if(!$('#log').children.length)addMsg(curLang==='ar'?'أنا كاي ✦ مساعد جهاد المحلي. اسألني عنه، عن مشاريعه، مهاراته، أو قل "الوقت". (مساعد محلي داخل الصفحة، مو ذكاء خارجي)':'I am Kai ✦ Jihad\'s local assistant. Ask about him, his projects, skills, or say "time". (A local in-page assistant, not an external AI)','k')}
+  else c.hidden=true;
 };
+$('#chatX').onclick=function(){$('#chat').hidden=true};
+function addMsg(t,who){var d=document.createElement('div');d.className='msg '+(who==='k'?'m-k':'m-u');d.textContent=t;$('#log').appendChild(d);$('#log').scrollTop=99999}
+function answer(q){
+  var s=q.toLowerCase(),A=curLang==='ar';
+  if(/^[\d\s+\-*/().%]+$/.test(q)&&/\d/.test(q)){try{var r=Function('"use strict";return ('+q+')')();if(r!==undefined)return A?'الناتج: '+r:'Result: '+r}catch(e){}}
+  if(/الوقت|الساعه|الساعة|time/.test(s))return A?'الوقت الآن: '+new Date().toLocaleTimeString('ar'):'Now: '+new Date().toLocaleTimeString('en');
+  if(/التاريخ|اليوم|date|today/.test(s))return A?'التاريخ: '+new Date().toLocaleDateString('ar'):'Date: '+new Date().toLocaleDateString('en');
+  if(/مرحبا|هلا|هاي|سلام|hi|hello/.test(s))return A?'هلا والله! ✦':'Hey there! ✦';
+  if(/من انت|من أنت|who are/.test(s))return A?'أنا كاي، مساعد جهاد داخل الموقع ✦ أحاول أساعد في أي شيء يخص الموقع أو أسئلة عامة بسيطة.':'I am Kai, the assistant inside Jihad\'s site ✦ I try to help with anything about the site or simple general questions.';
+  if(/جهاد|من هو|عنه|about|jihad/.test(s))return A?'جهاد محمد سنان الوصابي — طالب مستوى ثالث، نظم معلومات حاسوبية، كلية الحاسوب، جامعة إقليم سبأ، مأرب / اليمن.':'Jihad Mohammed Sinan Al-Wosabi — Level 3 CIS student, College of Computer, Sheba Region University, Marib / Yemen.';
+  if(/مشروع|مشاريع|project/.test(s))return A?'لديه 4 نماذج: نظام فندق، نظام مستشفى، نظام مقهى، ونماذج قواعد بيانات تطبيقية — شوف صفحة المشاريع.':'He has 4 models: hotel, hospital, café systems, and applied database models — see the Projects page.';
+  if(/مهار|skill/.test(s))return A?'مساراته: تحليل النظم، تصميم قواعد البيانات، التطوير، والتصميم والعرض.':'His pillars: systems analysis, database design, development, and design & presentation.';
+  if(/دراس|جامع|تعليم|educat|univers/.test(s))return A?'مستوى ثالث — بكالوريوس نظم معلومات حاسوبية في كلية الحاسوب، جامعة إقليم سبأ (usr.edu.ye).':'Level 3 — BSc CIS at the College of Computer, Sheba Region University (usr.edu.ye).';
+  if(/تواصل|ايميل|بريد|رقم|contact|email|phone|telegram|insta/.test(s))return A?'البريد: jihad7840296682005@gmail.com · الهاتف: ‎+967 784 029 668 · تيليجرام: @ji7840 · إنستقرام: @Ji.20h — وكلها في صفحة تواصل.':'Email: jihad7840296682005@gmail.com · Phone: +967 784 029 668 · Telegram: @ji7840 · Instagram: @Ji.20h — all on the Contact page.';
+  if(/cv|سي في|سيرة/.test(s))return A?'من صفحة تواصل اضغط "تحميل CV (PDF)" وبيطلع ملف PDF بكل صفحات الموقع.':'On the Contact page press "Download CV (PDF)" — it prints every view as a PDF.';
+  if(/وين|مكان|location|where/.test(s))return A?'مأرب، اليمن 🇾🇪':'Marib, Yemen 🇾🇪';
+  if(CFG.AI_ENDPOINT){
+    try{fetch(CFG.AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,lang:curLang})}).then(function(r){return r.json()}).then(function(j){if(j&&j.reply)addMsg(j.reply,'k');else addMsg(A?'ما قدرت أوصل لخدمة الذكاء الآن.':'AI service unreachable right now.')})}catch(e){}
+    return null;
+  }
+  return A?'هذا السؤال خارج معرفتي حاليًا، وأنا ما أحب أتوقع ✦ جرّب الأزرار الجاهزة تحت، أو اسأل عن جهاد أو الموقع.':'That is outside my knowledge for now, and I don\'t guess ✦ try the quick chips below, or ask about Jihad or the site.';
+}
+function send(t){if(!t)return;addMsg(t,'u');var a=answer(t);if(a)addMsg(a,'k')}
+function ask(){send($('#chatIn').value.trim());$('#chatIn').value=''}
+$('#chatSend').onclick=ask;
+$('#chatIn').addEventListener('keydown',function(e){if(e.key==='Enter')ask()});
 
-if(visitor)$('#vn').value=visitor;
-resolveImgs(document.querySelector('#intro'));
-setLang(lang);route();
+/* contact tools */
+$('#copyEmail').onclick=function(){var t='jihad7840296682005@gmail.com';if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){kaiSay(curLang==='ar'?'تم نسخ البريد ✓':'Email copied ✓')})}else{prompt(curLang==='ar'?'انسخ البريد:':'Copy email:',t)}};
+$('#vcard').onclick=function(){
+  var v='BEGIN:VCARD\nVERSION:3.0\nFN:Jihad Mohammed Sinan Al-Wosabi\nTEL:+967784029668\nEMAIL:jihad7840296682005@gmail.com\nURL:https://jihad-cis.github.io/jihad/\nNOTE:CIS student - Sheba Region University - Marib, Yemen\nEND:VCARD';
+  var b=new Blob([v],{type:'text/vcard'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='Jihad-Al-Wosabi.vcf';a.click();
+};
+$('#shareBtn').onclick=function(){
+  var d={title:'Jihad Al-Wosabi',text:'CIS student - Marib, Yemen',url:'https://jihad-cis.github.io/jihad/'};
+  if(navigator.share)navigator.share(d).catch(function(){});else{navigator.clipboard.writeText(d.url);kaiSay(curLang==='ar'?'تم نسخ الرابط ✓':'Link copied ✓')}
+};
+$('#cvBtn').onclick=function(){window.print()};
+$('#cform').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=$('#fn').value,m=$('#fm').value;
+  location.href='mailto:jihad7840296682005@gmail.com?subject='+encodeURIComponent('Message from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n);
+  $('#fnote').textContent=curLang==='ar'?'فتحنا تطبيق البريد عندك والرسالة جاهزة — اضغط إرسال من داخل البريد حتى توصل. لا شيء أُرسل تلقائيًا.':'Your email app opened with the message ready — press send inside the app. Nothing was sent automatically.';
+});
+
+/* keyboard arrows (RTL aware) */
+document.addEventListener('keydown',function(e){
+  if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+  var i=VIEWS.indexOf(curView),rtl=document.documentElement.dir==='rtl';
+  var nx=(e.key==='ArrowLeft')==(rtl)?1:-1;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){location.hash='#/'+VIEWS[(i+nx+VIEWS.length)%VIEWS.length]}
+});
+
+applyLang();
+route(false);
 </script>
 </body>
 </html>
-```
-
-## ربط عدّاد الزوار (اختياري، مجاني)
-1. ادخل **supabase.com** ← **New project**.
-2. من القائمة **SQL Editor** والصق هذا ثم **Run**:
-
-```sql
-create table visits(
-  id bigint generated always as identity primary key,
-  created_at timestamptz default now(),
-  name text check (length(name) <= 60),
-  page text check (length(page) <= 60),
-  lang text check (length(lang) <= 5),
-  referrer text check (length(referrer) <= 200),
-  device text check (length(device) <= 10)
-);
-alter table visits enable row level security;
-create policy "anyone can insert" on visits for insert to anon with check (true);
-create function visit_count() returns bigint language sql security definer as $$ select count(*) from visits $$;
-grant execute on function visit_count() to anon;
