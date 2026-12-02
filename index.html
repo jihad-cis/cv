@@ -1,4 +1,4 @@
- <!-- <!DOCTYPE html> -->
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -249,6 +249,62 @@ body{background:#fff;color:#000}
 details p{display:block}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== v9: project details (arrow) ===== */
+#v-projects .g2{align-items:start}
+.pd{margin-top:16px;border-top:1px solid var(--line);padding-top:6px}
+.pdb{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 2px;background:none;border:0;color:var(--gold);font-weight:700;font-size:.95rem;text-align:start}
+.pdb:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
+.pdb .m2{display:none}
+.pd.open .pdb .m1{display:none}
+.pd.open .pdb .m2{display:inline}
+.chev{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .3s}
+.chev svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pdb:hover .chev{background:rgba(214,179,106,.14)}
+.pd.open .chev{transform:rotate(180deg);background:rgba(214,179,106,.14)}
+.pdw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.pd.open .pdw{grid-template-rows:1fr}
+.pdi{overflow:hidden;min-height:0}
+.pdi>div{padding:8px 2px 4px;opacity:0;transform:translateY(-8px);transition:opacity .45s .1s,transform .45s .1s}
+.pd.open .pdi>div{opacity:1;transform:none}
+.pds{line-height:1.9;margin:4px 0 14px}
+.pdl{display:grid;grid-template-columns:max-content 1fr;gap:10px 16px;font-size:.92rem;line-height:1.85}
+.pdl b{color:var(--gold)}
+.pdl span{color:var(--mut)}
+@media(max-width:560px){.pdl{grid-template-columns:1fr;gap:2px}.pdl span{margin-bottom:10px}}
+
+/* ===== v9: skills ===== */
+.skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:720px){.skg{grid-template-columns:1fr}}
+.sk{position:relative;overflow:hidden;height:100%;border-radius:24px;padding:26px 24px 24px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s,box-shadow .5s}
+.sk:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 26px 50px -26px rgba(214,179,106,.45)}
+.sk::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,0%),rgba(214,179,106,.17),transparent 62%)}
+.sk:hover::before{opacity:1}
+.sk::after{content:"";position:absolute;bottom:0;inset-inline-start:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),transparent);transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.sk:hover::after{width:100%}
+.skn{position:absolute;top:10px;inset-inline-end:20px;font:700 66px/1 'Playfair Display',serif;color:var(--gold);opacity:.13;user-select:none}
+.ski{position:relative;width:54px;height:54px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:var(--btx);margin-bottom:18px;box-shadow:0 10px 24px -10px rgba(214,179,106,.6)}
+.ski svg{width:26px;height:26px}
+.sk h3{position:relative;color:var(--gold2);font-size:1.25rem;margin-bottom:8px}
+.sk p{position:relative;color:var(--mut);line-height:1.95;margin-bottom:18px}
+.skt{position:relative;display:flex;flex-wrap:wrap;gap:8px}
+.skt span{font-size:.8rem;padding:4px 13px;border-radius:999px;border:1px solid var(--line);color:var(--gold);background:rgba(214,179,106,.06)}
+
+/* ===== v9: gallery ===== */
+.gi img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.gi.has:hover img{transform:scale(1.07)}
+#gempty{border:1px dashed var(--line);border-radius:var(--r);background:var(--card);max-width:560px;margin:10px auto 0}
+#gempty .gic{font-size:2rem;color:var(--gold);margin-bottom:6px}
+#gempty p{line-height:1.9}
+
+/* ===== v9: print ===== */
+@media print{
+.pdb{display:none}
+.pdw{grid-template-rows:1fr!important}
+.pdi>div{opacity:1!important;transform:none!important}
+.sk{background:#fff!important;border:1px solid #bbb;color:#000;backdrop-filter:none}
+.sk h3,.sk p{color:#000}
+}
 </style>
 </head>
 <body>
@@ -256,7 +312,6 @@ details p{display:block}
 <div id="glow"></div>
 <div id="sp"></div>
 <div id="wipe"><i></i><i></i><i></i><i></i><i></i></div>
-
 <!-- INTRO -->
 <div id="intro" class="play">
  <i class="curt l"></i><i class="curt r"></i>
@@ -283,7 +338,6 @@ details p{display:block}
   </div>
  </div>
 </div>
-
 <nav id="nav">
  <a class="lg" href="#/home">J·W</a>
  <a href="#/home" data-v="home" data-ar="الرئيسية" data-en="Home"></a>
@@ -298,11 +352,9 @@ details p{display:block}
  <button id="tb" type="button" aria-label="Theme"></button>
  <button id="sb" class="sndb" type="button" aria-label="Sound">🔊</button>
 </nav>
-
 <div class="dots" id="dots">
  <a href="#/home" data-v="home"></a><a href="#/about" data-v="about"></a><a href="#/skills" data-v="skills"></a><a href="#/projects" data-v="projects"></a><a href="#/education" data-v="education"></a><a href="#/trips" data-v="trips"></a><a href="#/gallery" data-v="gallery"></a><a href="#/contact" data-v="contact"></a>
 </div>
-
 <main>
 <!-- HOME -->
 <section class="view" id="v-home">
@@ -334,7 +386,6 @@ details p{display:block}
  </div>
  <div class="mq rv"><div class="mt"><span>CIS ✦ SHEBA REGION UNIVERSITY ✦ MARIB ✦ YEMEN ✦ DESIGNED WITH INTENTION ✦ BUILT FOR IDEAS ✦</span><span>CIS ✦ SHEBA REGION UNIVERSITY ✦ MARIB ✦ YEMEN ✦ DESIGNED WITH INTENTION ✦ BUILT FOR IDEAS ✦</span></div></div>
 </section>
-
 <!-- ABOUT -->
 <section class="view" id="v-about">
  <h2 class="t gt rv" data-ar="من أنا" data-en="About me"></h2>
@@ -356,31 +407,104 @@ details p{display:block}
   </div>
  </div>
 </section>
-
 <!-- SKILLS -->
 <section class="view" id="v-skills">
  <h2 class="t gt rv" data-ar="المهارات ومجالات الاهتمام" data-en="Skills & areas of interest"></h2>
  <p class="lead rv" data-ar="المجالات التي أدرسها وأعمل عليها." data-en="The fields I study and work in."></p>
- <div class="rv">
-  <details open><summary data-ar="قواعد البيانات" data-en="Databases"></summary><p data-ar="تصميم نماذج قواعد البيانات وعلاقاتها، كما في المشاريع المعروضة." data-en="Designing database models and their relations, as shown in the featured projects."></p></details>
-  <details><summary data-ar="تحليل وتصميم النظم" data-en="Systems analysis & design"></summary><p data-ar="نماذج أنظمة لفندق ومستشفى وكافيه." data-en="System models for a hotel, a hospital and a café."></p></details>
-  <details><summary data-ar="تطوير الويب" data-en="Web development"></summary><p data-ar="هذا الموقع مبني بـ HTML وCSS وJavaScript." data-en="This site is built with HTML, CSS and JavaScript."></p></details>
-  <details><summary data-ar="اللغة والحاسوب" data-en="Language & computing"></summary><p data-ar="دبلوم اللغة الإنجليزية وشهادة ICDL مدرجان في صفحة التعليم، ووثائقهما قيد الإضافة." data-en="An English diploma and ICDL are listed on the Education page; their documents are pending."></p></details>
+ <div class="skg">
+  <div class="rv"><div class="sk">
+   <span class="skn">01</span>
+   <div class="ski"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+   <h3 data-ar="قواعد البيانات" data-en="Databases"></h3>
+   <p data-ar="تصميم نماذج قواعد البيانات وعلاقاتها، كما في المشاريع المعروضة." data-en="Designing database models and their relations, as shown in the featured projects."></p>
+   <div class="skt"><span data-ar="نمذجة البيانات" data-en="Data modeling"></span><span data-ar="العلاقات" data-en="Relationships"></span><span data-ar="المفاتيح" data-en="Keys"></span><span data-ar="سلامة البيانات" data-en="Data integrity"></span></div>
+  </div></div>
+  <div class="rv"><div class="sk">
+   <span class="skn">02</span>
+   <div class="ski"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7.5l2.5 8M16 7.5l-2.5 8M8.5 6h7"/></svg></div>
+   <h3 data-ar="تحليل وتصميم النظم" data-en="Systems analysis & design"></h3>
+   <p data-ar="نماذج أنظمة لفندق ومستشفى وكافيه." data-en="System models for a hotel, a hospital and a café."></p>
+   <div class="skt"><span data-ar="تحليل المتطلبات" data-en="Requirements"></span><span data-ar="المستخدمون" data-en="Users"></span><span data-ar="الوظائف" data-en="Functions"></span><span data-ar="التصميم" data-en="Design"></span></div>
+  </div></div>
+  <div class="rv"><div class="sk">
+   <span class="skn">03</span>
+   <div class="ski"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"/></svg></div>
+   <h3 data-ar="تطوير الويب" data-en="Web development"></h3>
+   <p data-ar="هذا الموقع مبني بـ HTML وCSS وJavaScript." data-en="This site is built with HTML, CSS and JavaScript."></p>
+   <div class="skt"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+  </div></div>
+  <div class="rv"><div class="sk">
+   <span class="skn">04</span>
+   <div class="ski"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div>
+   <h3 data-ar="اللغة والحاسوب" data-en="Language & computing"></h3>
+   <p data-ar="دبلوم اللغة الإنجليزية وشهادة ICDL مدرجان في صفحة التعليم، ووثائقهما قيد الإضافة." data-en="An English diploma and ICDL are listed on the Education page; their documents are pending."></p>
+   <div class="skt"><span data-ar="اللغة الإنجليزية" data-en="English"></span><span>ICDL</span><span data-ar="الحاسوب" data-en="Computing"></span></div>
+  </div></div>
  </div>
 </section>
-
 <!-- PROJECTS -->
 <section class="view" id="v-projects">
  <h2 class="t gt rv" data-ar="المشاريع" data-en="Projects"></h2>
  <p class="lead rv" data-ar="نماذج وأعمال في مجال نظم المعلومات." data-en="Models and work in the field of information systems."></p>
  <div class="g2">
-  <article class="card pj rv"><div class="ph" data-img="p-hotel" data-alt="Hotel"><span>✦</span></div><h3 data-ar="نظام فندق" data-en="Hotel system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة فندق." data-en="An analysis and design model for a hotel management system."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-hospital" data-alt="Hospital"><span>✦</span></div><h3 data-ar="نظام مستشفى" data-en="Hospital system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة مستشفى." data-en="An analysis and design model for a hospital management system."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-cafe" data-alt="Cafe"><span>✦</span></div><h3 data-ar="نظام كافيه" data-en="Café system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة كافيه." data-en="An analysis and design model for a café management system."></p><span class="tag">CIS</span></article>
-  <article class="card pj rv"><div class="ph" data-img="p-database" data-alt="Database"><span>✦</span></div><h3 data-ar="نماذج قواعد البيانات" data-en="Database models"></h3><p class="mut" data-ar="تصميم نماذج قواعد البيانات وعلاقاتها." data-en="Design of database models and their relations."></p><span class="tag">Database</span></article>
+  <article class="card pj rv"><div class="ph" data-img="p-hotel" data-alt="Hotel"><span>✦</span></div><h3 data-ar="نظام فندق" data-en="Hotel system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة فندق." data-en="An analysis and design model for a hotel management system."></p><span class="tag">CIS</span>
+   <div class="pd">
+    <button type="button" class="pdb" aria-expanded="false"><span><span class="m1" data-ar="تفاصيل المشروع" data-en="Project details"></span><span class="m2" data-ar="إخفاء التفاصيل" data-en="Hide details"></span></span><span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></button>
+    <div class="pdw"><div class="pdi"><div>
+     <p class="pds" data-ar="نموذج تحليل وتصميم لنظام يدير عمل الفندق من حجز الغرفة حتى إصدار الفاتورة." data-en="An analysis and design model for a system that runs hotel operations, from room booking to the final invoice."></p>
+     <div class="pdl">
+      <b data-ar="الهدف" data-en="Goal"></b><span data-ar="تقليل العمل اليدوي وتوحيد بيانات النزلاء والحجوزات في مكان واحد." data-en="Reduce manual work and keep guest and booking data in one place."></span>
+      <b data-ar="ما يغطيه" data-en="Scope"></b><span data-ar="الغرف وأنواعها وحالتها، تسجيل النزلاء، الحجز وتسجيل الدخول والمغادرة، الفواتير والمدفوعات، والتقارير." data-en="Rooms, types and status, guest registration, reservations with check-in and check-out, billing and payments, and reports."></span>
+      <b data-ar="المستخدمون" data-en="Users"></b><span data-ar="موظف الاستقبال، المدير، المحاسب." data-en="Receptionist, manager, accountant."></span>
+      <b data-ar="القيمة" data-en="Value"></b><span data-ar="وضوح في حالة الغرف والإيرادات، وخدمة أسرع للنزيل." data-en="A clear view of room status and revenue, and faster guest service."></span>
+     </div>
+    </div></div></div>
+   </div>
+  </article>
+  <article class="card pj rv"><div class="ph" data-img="p-hospital" data-alt="Hospital"><span>✦</span></div><h3 data-ar="نظام مستشفى" data-en="Hospital system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة مستشفى." data-en="An analysis and design model for a hospital management system."></p><span class="tag">CIS</span>
+   <div class="pd">
+    <button type="button" class="pdb" aria-expanded="false"><span><span class="m1" data-ar="تفاصيل المشروع" data-en="Project details"></span><span class="m2" data-ar="إخفاء التفاصيل" data-en="Hide details"></span></span><span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></button>
+    <div class="pdw"><div class="pdi"><div>
+     <p class="pds" data-ar="نموذج تحليل وتصميم لنظام يربط المرضى بالأقسام والأطباء ضمن مسار منظم." data-en="An analysis and design model for a system that connects patients with departments and doctors in an organized flow."></p>
+     <div class="pdl">
+      <b data-ar="الهدف" data-en="Goal"></b><span data-ar="تنظيم سجلات المرضى والمواعيد وتسهيل الوصول إلى المعلومة." data-en="Organize patient records and appointments and make information easy to reach."></span>
+      <b data-ar="ما يغطيه" data-en="Scope"></b><span data-ar="تسجيل المرضى والملفات الطبية، المواعيد، الأطباء والأقسام، الصيدلية والمختبر، الفواتير، والتقارير." data-en="Patient registration and medical files, appointments, doctors and departments, pharmacy and lab, billing, and reports."></span>
+      <b data-ar="المستخدمون" data-en="Users"></b><span data-ar="موظف الاستقبال، الطبيب، الإدارة." data-en="Receptionist, doctor, administration."></span>
+      <b data-ar="القيمة" data-en="Value"></b><span data-ar="دقة في السجلات، وتقليل الازدحام وضياع الملفات." data-en="Accurate records, less crowding and fewer lost files."></span>
+     </div>
+    </div></div></div>
+   </div>
+  </article>
+  <article class="card pj rv"><div class="ph" data-img="p-cafe" data-alt="Cafe"><span>✦</span></div><h3 data-ar="نظام كافيه" data-en="Café system"></h3><p class="mut" data-ar="نموذج تحليل وتصميم لنظام إدارة كافيه." data-en="An analysis and design model for a café management system."></p><span class="tag">CIS</span>
+   <div class="pd">
+    <button type="button" class="pdb" aria-expanded="false"><span><span class="m1" data-ar="تفاصيل المشروع" data-en="Project details"></span><span class="m2" data-ar="إخفاء التفاصيل" data-en="Hide details"></span></span><span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></button>
+    <div class="pdw"><div class="pdi"><div>
+     <p class="pds" data-ar="نموذج تحليل وتصميم لنظام كافيه يجمع الطلبات والمخزون والمبيعات في مكان واحد." data-en="An analysis and design model for a café system that brings orders, inventory and sales together."></p>
+     <div class="pdl">
+      <b data-ar="الهدف" data-en="Goal"></b><span data-ar="تسريع تسجيل الطلبات ومتابعة المبيعات والمخزون بدقة." data-en="Speed up order entry and track sales and stock accurately."></span>
+      <b data-ar="ما يغطيه" data-en="Scope"></b><span data-ar="قائمة المنتجات والأصناف، الطلبات (داخل المكان أو سفري)، المخزون، الفواتير، والتقارير اليومية." data-en="Menu and categories, orders (dine-in or takeaway), inventory, invoices, and daily reports."></span>
+      <b data-ar="المستخدمون" data-en="Users"></b><span data-ar="الكاشير، النادل، المدير." data-en="Cashier, waiter, manager."></span>
+      <b data-ar="القيمة" data-en="Value"></b><span data-ar="خدمة أسرع للزبائن، ومعرفة واضحة بالأصناف الأكثر مبيعاً والمخزون المتبقي." data-en="Faster service, and clear insight into best sellers and remaining stock."></span>
+     </div>
+    </div></div></div>
+   </div>
+  </article>
+  <article class="card pj rv"><div class="ph" data-img="p-database" data-alt="Database"><span>✦</span></div><h3 data-ar="نماذج قواعد البيانات" data-en="Database models"></h3><p class="mut" data-ar="تصميم نماذج قواعد البيانات وعلاقاتها." data-en="Design of database models and their relations."></p><span class="tag">Database</span>
+   <div class="pd">
+    <button type="button" class="pdb" aria-expanded="false"><span><span class="m1" data-ar="تفاصيل المشروع" data-en="Project details"></span><span class="m2" data-ar="إخفاء التفاصيل" data-en="Hide details"></span></span><span class="chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></button>
+    <div class="pdw"><div class="pdi"><div>
+     <p class="pds" data-ar="تصميم نماذج قواعد بيانات منظمة تضمن ترابط المعلومات ودقتها." data-en="Designing organized database models that keep information connected and accurate."></p>
+     <div class="pdl">
+      <b data-ar="الهدف" data-en="Goal"></b><span data-ar="بناء هيكل بيانات واضح يمنع التكرار ويسهّل التخزين والاسترجاع." data-en="Build a clear data structure that avoids duplication and simplifies storage and retrieval."></span>
+      <b data-ar="ما يغطيه" data-en="Scope"></b><span data-ar="الكيانات وخصائصها، العلاقات بين الجداول، المفاتيح الأساسية والأجنبية." data-en="Entities and their attributes, relationships between tables, primary and foreign keys."></span>
+      <b data-ar="الضوابط" data-en="Rules"></b><span data-ar="قواعد سلامة البيانات لتفادي التكرار والتعارض." data-en="Data integrity rules to avoid redundancy and conflicts."></span>
+      <b data-ar="القيمة" data-en="Value"></b><span data-ar="أساس متين يمكن بناء الأنظمة عليه وتطويره لاحقاً." data-en="A solid foundation that systems can be built on and extended later."></span>
+     </div>
+    </div></div></div>
+   </div>
+  </article>
  </div>
 </section>
-
 <!-- EDUCATION -->
 <section class="view" id="v-education">
  <h2 class="t gt rv" data-ar="التعليم والشهادات" data-en="Education & certificates"></h2>
@@ -392,25 +516,24 @@ details p{display:block}
   <div class="card rv"><div><h3 data-ar="دبلوم الكهرباء" data-en="Electricity diploma"></h3></div><span class="bd" data-ar="الوثيقة قيد الإضافة" data-en="Document pending"></span></div>
  </div>
 </section>
-
 <!-- TRIPS -->
 <section class="view" id="v-trips">
  <h2 class="t gt rv" data-ar="رحلاتي" data-en="My trips"></h2>
  <p class="lead rv" data-ar="محطات زرتها في اليمن والسعودية. اضغط على أي مقطع لتكبيره وتشغيل الصوت." data-en="Places I have visited in Yemen and Saudi Arabia. Tap any clip to enlarge it and hear the sound."></p>
  <div id="tripList"></div>
 </section>
-
 <!-- GALLERY -->
 <section class="view" id="v-gallery">
  <h2 class="t gt rv" data-ar="المعرض" data-en="Gallery"></h2>
- <p class="lead rv" data-ar="لقطات مختارة." data-en="Selected shots."></p>
+ <p class="lead rv" data-ar="لقطات من دراستي وأيامي ونشاطاتي. اضغط على أي صورة لتكبيرها." data-en="Moments from my studies, my days and my activities. Tap any photo to enlarge it."></p>
  <div class="g3" id="gal">
   <div class="ph gi" data-img="g1"></div><div class="ph gi" data-img="g2"></div><div class="ph gi" data-img="g3"></div>
   <div class="ph gi" data-img="g4"></div><div class="ph gi" data-img="g5"></div><div class="ph gi" data-img="g6"></div>
+  <div class="ph gi" data-img="g7"></div><div class="ph gi" data-img="g8"></div><div class="ph gi" data-img="g9"></div>
+  <div class="ph gi" data-img="g10"></div><div class="ph gi" data-img="g11"></div><div class="ph gi" data-img="g12"></div>
  </div>
- <div id="gempty" data-ar="الصور ستضاف قريباً." data-en="Photos coming soon."></div>
+ <div id="gempty"><div class="gic">✦</div><p data-ar="المعرض قيد التجهيز. قريباً ستجد هنا لقطات من الدراسة والرحلات والفعاليات." data-en="The gallery is being prepared. Soon you will find moments from studies, trips and events here."></p></div>
 </section>
-
 <!-- CONTACT -->
 <section class="view" id="v-contact">
  <h2 class="t gt rv" data-ar="لنتواصل" data-en="Let's connect"></h2>
@@ -437,17 +560,13 @@ details p{display:block}
   </form>
  </div>
 </section>
-
 <div class="pager" id="pager"></div>
 </main>
-
 <footer>
  © 2026–2027 JIHAD AL-WOSABI · DESIGNED WITH INTENTION · BUILT FOR IDEAS · MARIB / YEMEN
  <button id="rp" type="button" data-ar="إعادة المقدمة" data-en="Replay intro"></button>
 </footer>
-
 <div id="lbx"><button id="lbxX" type="button" aria-label="Close">×</button><div id="lbxC"></div></div>
-
 <!-- KAI -->
 <div id="kai">
  <div id="kb"></div>
@@ -466,7 +585,6 @@ details p{display:block}
  <form id="cf" autocomplete="off"><input id="ci" maxlength="300" data-ph-ar="اكتب سؤالك..." data-ph-en="Type your question..."><button type="submit">↑</button></form>
  <p class="cnote" id="cnote"></p>
 </div>
-
 <script>
 (function(){
 'use strict';
@@ -486,6 +604,7 @@ var TR=[
  {ar:'المملكة العربية السعودية',en:'Saudi Arabia',p:[['makkah','مكة المكرمة','Makkah'],['madinah','المدينة المنورة','Madinah'],['jeddah','جدة','Jeddah'],['riyadh','الرياض','Riyadh'],['jazan','جازان','Jazan'],['abha','أبها','Abha'],['taif','الطائف','Taif']]}
 ];
 var PLN=0;TR.forEach(function(c){PLN+=c.p.length});
+var GN=12;
 /* ---------- theme ---------- */
 function setTh(t){t=t==='light'?'light':'dark';document.documentElement.setAttribute('data-th',t);ls('jw8_th',t);$('#tb').textContent=t==='light'?'☾':'☀';var m=$('meta[name=theme-color]');if(m)m.content=t==='light'?'#f6f1e6':'#0a0a0b'}
 $('#tb').onclick=function(){setTh(document.documentElement.getAttribute('data-th')==='light'?'dark':'light')};
@@ -518,7 +637,7 @@ function mountVideo(el,u,n){var v=document.createElement('video');v.muted=true;v
  v.addEventListener('error',function(){if(v.getAttribute('src')){v.remove();el.classList.remove('ld')}});
  el.appendChild(v);
  if(vio)vio.observe(v);else{v.src=u+'#t=0.1';var p=v.play();if(p&&p.catch)p.catch(function(){})}}
-function galCheck(){if($('#gal')){$('#gempty').style.display=$$('#gal .miss').length===6?'block':'none'}}
+function galCheck(){if($('#gal')){$('#gempty').style.display=$$('#gal .miss').length===GN?'block':'none'}}
 function hydrate(root){if(!root)return;$$('[data-img]',root).forEach(function(el){if(el._h)return;el._h=1;var n=el.getAttribute('data-img');
  function asImg(){probe(n,function(u){if(u){var im=document.createElement('img');im.alt=el.getAttribute('data-alt')||'';im.src=u;el.appendChild(im);el.classList.add('has')}else{el.classList.add('miss')}galCheck()})}
  if(/^t-/.test(n)){probeVid(n,function(u){if(u)mountVideo(el,u,n);else asImg()})}else asImg()})}
@@ -573,6 +692,10 @@ if('IntersectionObserver' in window){io=new IntersectionObserver(function(es){es
 function observe(){$$('.rv').forEach(function(e){if(io)io.observe(e);else e.classList.add('in')})}
 window.addEventListener('scroll',function(){var h=document.documentElement,m=h.scrollHeight-innerHeight;$('#sp').style.width=(m>0?h.scrollTop/m*100:0)+'%'},{passive:true});
 if(window.matchMedia&&matchMedia('(hover:hover)').matches&&!RM){var gl=$('#glow'),gx=0,gy=0,gt=false;window.addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY;if(!gt){gt=true;requestAnimationFrame(function(){gl.style.transform='translate('+(gx-250)+'px,'+(gy-250)+'px)';gt=false})}})}
+/* skill cards glow follows the mouse */
+document.addEventListener('mousemove',function(e){var c=e.target.closest&&e.target.closest('.sk');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+/* project details toggle */
+$$('.pdb').forEach(function(b){b.onclick=function(){var p=b.parentNode,o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')}});
 /* ---------- visitors (optional) ---------- */
 function hdr(){return{'apikey':CFG.SUPABASE_ANON_KEY,'Authorization':'Bearer '+CFG.SUPABASE_ANON_KEY,'Content-Type':'application/json'}}
 function loadCount(){if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY)return;
@@ -600,7 +723,7 @@ function setPose(k,ms){clearTimeout(pT);var u=POSES[k]||POSES[FB[k]]||POSES.idle
  if(u){if(im.getAttribute('src')!==u){im.src=u;im.classList.remove('pop');void im.offsetWidth;im.classList.add('pop')}$('#kai').classList.add('img')}else{$('#kai').classList.remove('img')}
  if(ms)pT=setTimeout(function(){setPose('idle')},ms)}
 function say(t,ms){if($('#chat').classList.contains('on'))return;var b=$('#kb');b.textContent=t;b.classList.add('on');clearTimeout(bT);bT=setTimeout(function(){b.classList.remove('on')},ms||5000)}
-var TIPS={home:['اضغط عليّ وإسألني أي شي عن جهاد.','Tap me and ask anything about Jihad.'],about:['ذا تعريف سريع بجهاد.','A quick intro to Jihad.'],skills:['ذي مجالات دراسته واهتمامه.','These are his study and interest areas.'],projects:['أربعة مشاريع تنتظرك.','Four projects are waiting for you.'],education:['دراسته وشهاداته هنا.','His studies and certificates are here.'],trips:['جهاد زار '+PLN+' مكان بين اليمن والسعودية!','Jihad has visited '+PLN+' places across Yemen and Saudi Arabia!'],gallery:['معرض اللقطات.','The photo gallery.'],contact:['تقدر تتواصل معه من هنا.','You can reach him from here.']};
+var TIPS={home:['اضغط عليّ وإسألني أي شي عن جهاد.','Tap me and ask anything about Jihad.'],about:['ذا تعريف سريع بجهاد.','A quick intro to Jihad.'],skills:['ذي مجالات دراسته واهتمامه.','These are his study and interest areas.'],projects:['أربعة مشاريع، اضغط السهم تحت كل مشروع لتشوف تفاصيله.','Four projects. Tap the arrow under each one for details.'],education:['دراسته وشهاداته هنا.','His studies and certificates are here.'],trips:['جهاد زار '+PLN+' مكان بين اليمن والسعودية!','Jihad has visited '+PLN+' places across Yemen and Saudi Arabia!'],gallery:['معرض اللقطات.','The photo gallery.'],contact:['تقدر تتواصل معه من هنا.','You can reach him from here.']};
 var tipT;function tip(v){clearTimeout(tipT);tipT=setTimeout(function(){if(intro.classList.contains('off'))say(TIPS[v][lang==='ar'?0:1],4500)},1300)}
 function greet(){var n=ss('jw8_name'),t=lang==='ar'?'يا هلا '+(n?n+' ':'')+'ومرحبا! أنا '+CFG.BOT_NAME+'، اضغط عليّ وإسألني أي شي.':'Hi '+(n?n+', ':'')+'welcome! I am '+CFG.BOT_NAME+'. Tap me and ask away.';
  setTimeout(function(){setPose('hello',3800);say(t,6000)},900)}
@@ -617,7 +740,7 @@ function norm(s){return s.toLowerCase().replace(/[\u064B-\u065F\u0640]/g,'').rep
 function tripNames(l){return TR.map(function(c){return (l==='ar'?c.ar:c.en)+': '+c.p.map(function(p){return p[l==='ar'?1:2]}).join(l==='ar'?'، ':', ')}).join('\n\n')}
 function R(k,l){var a=l==='ar';var m={
  about:a?'جهاد محمد سنان الوصابي، طالب نظم معلومات حاسوبية (CIS) في المستوى الثالث بكلية الحاسوب، جامعة إقليم سبأ في مأرب، اليمن.':'Jihad Mohammed Sinan Al-Wosabi is a Computer Information Systems (CIS) student, Level 3, at the College of Computer, Sheba Region University, Marib, Yemen.',
- projects:a?'عنده أربعة مشاريع معروضة: نظام فندق، نظام مستشفى، نظام كافيه، ونماذج قواعد بيانات. تلقى تفاصيلها في صفحة المشاريع.':'Four projects are shown: a hotel system, a hospital system, a café system and database models. See the Projects page.',
+ projects:a?'عنده أربعة مشاريع معروضة: نظام فندق، نظام مستشفى، نظام كافيه، ونماذج قواعد بيانات. تلقى تفاصيلها في صفحة المشاريع، اضغط سهم "تفاصيل المشروع" تحت كل مشروع.':'Four projects are shown: a hotel system, a hospital system, a café system and database models. On the Projects page, tap the "Project details" arrow under each one.',
  skills:a?'مجالاته: قواعد البيانات، وتحليل وتصميم النظم، وتطوير الويب. تلقى التفاصيل في صفحة المهارات.':'His areas: databases, systems analysis and design, and web development. See the Skills page.',
  education:a?'يدرس نظم المعلومات الحاسوبية (CIS) المستوى الثالث، والدراسة جارية. شهادة ICDL ودبلوم اللغة الإنجليزية ودبلوم الكهرباء مدرجة، ووثائقها لسا قيد الإضافة.':'He studies CIS, Level 3, and studies are in progress. ICDL, an English diploma and an Electricity diploma are listed, with documents pending.',
  contact:a?'تقدر تتواصل معه من هنا:\nالبريد: '+EMAIL+'\nالهاتف: +967 784 029 668\nتلجرام: @ji7840\nانستغرام: @Ji.20h':'You can reach him here:\nEmail: '+EMAIL+'\nPhone: +967 784 029 668\nTelegram: @ji7840\nInstagram: @Ji.20h',
